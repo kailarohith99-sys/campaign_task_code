@@ -1,0 +1,166 @@
+{
+ "case_id": "case_140",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_140"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4618,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_140\",\"campaign_id\":\"campaign_24\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first published working projects? Use delivery_2035 as the reference extract for this review. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-08\",\"decision_deadline\":\"2026-02-11\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:lovable\",\"text\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1132\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1133\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1134\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_113\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_114\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_115\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-35s-1553684446562893.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_116\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_179\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_180\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":\"Learn More\",\"media_path\":\"media/lovable/tools-that-fit-15s"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_140"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6056,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1132\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_113\",\"deliveries\":[{\"delivery_id\":\"delivery_2035\",\"scope_id\":\"scope_1132\",\"delivery_date\":\"2026-01-07\",\"impressions\":37980,\"clicks\":708,\"interactions\":1560,\"video_starts\":9432,\"spend_usd\":435.24,\"ad_id\":\"ad_113\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4276\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":84,\"reported_on\":\"2026-01-08\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-01-01 through 2026-01-07.\"},{\"report_id\":\"outcome-report_4277\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":2778,\"reported_on\":\"2026-01-08\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":435.24,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1133\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_113\",\"deliveries\":[{\"delivery_id\":\"delivery_2032\",\"scope_id\":\"scope_1133\",\"delivery_date\":\"2026-01-28\",\"impressions\":43908,\"clicks\":876,\"interactions\":1308,\"video_starts\":10800,\"spend_usd\":460.86,\"ad_id\":\"ad_113\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4275\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":876,\"reported_on\":\"2026-01-29\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-01-22 through 2026-01-28.\"},{\"report_id\":\"outcome-report_4269\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":246,\"reported_on\":\"2026-01-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4270\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":102,\"reported_on\":\"2026-02-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4270\",\"count\":102,\"reported_on\":\"2026-02-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2092\",\"numerator\":18,\"denominator\":246,\"window_days\":3,\"reported_on\":\"2026-02-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":460.86,\"qualifying_outcomes\":102,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.52,\"outcomes_per_100usd\":22.13,\"net_value\":null,\"secondary_numerator\":18,\"secondary_denominator\":246,\"secondary_rate_pct\":7.32,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_114\",\"deliveries\":[{\"delivery_id\":\"delivery_2033\",\"scope_id\":\"scope_1133\",\"delivery_date\":\"2026-01-28\",\"impressions\":29900,\"clicks\":1140,\"interactions\":1328,\"video_starts\":10914,\"spend_usd\":460.86,\"ad_id\":\"ad_114\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4271\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":282,\"reported_on\":\"2026-01-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4272\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-02-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4272\",\"count\":78,\"reported_on\":\"2026-02-01\",\"settles_on\":null},\"secondary_report\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_140"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_140"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_2035",
+    "case_id": "case_140"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1451,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2035\",\"scope_id\":\"scope_1132\",\"delivery_date\":\"2026-01-07\",\"impressions\":37980,\"clicks\":708,\"interactions\":1560,\"video_starts\":9432,\"spend_usd\":435.24,\"ad_id\":\"ad_113\"}],\"scope\":[{\"scope_id\":\"scope_1132\",\"case_id\":\"case_140\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time builders getting a project ready to publish\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_113\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4276\",\"delivery_id\":\"delivery_2035\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":84,\"reported_on\":\"2026-01-08\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-01-01 through 2026-01-07.\"},{\"report_id\":\"outcome-report_4277\",\"delivery_id\":\"delivery_2035\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":2778,\"reported_on\":\"2026-01-08\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_140",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 647,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_1133\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.52,\"allocated_usd\":145.0},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_1133\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.91,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_1132\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_1134\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1133\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1133",
+      "ad_variant_id": "ad_113",
+      "allocation_usd": 145
+     }
+    ],
+    "rationale": "Delivery 2035 in scope_1132 is not a usable benchmark because its scope is ineligible and it lacks primary outcome data (verified first published projects). We allocate the full $145 budget to ad_113 in eligible scope_1133, which achieved 102 verified projects at $4.52 per outcome and a 7.32% secondary failure rate (passing the 10.0% limit). Ad_114 is less efficient at $5.91 per outcome. Unallocated budget is $0.00.",
+    "comparisons": [],
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_140",
+      "detail": "Case context with budget and objective"
+     },
+     {
+      "detail": "Reference extract delivery_2035 has ineligible scope and lacks primary outcome reports",
+      "source_id": "delivery_2035"
+     },
+     {
+      "detail": "Scope 1133 is eligible with max spend 145 USD",
+      "source_id": "scope_1133"
+     },
+     {
+      "source_id": "outcome-report_4270",
+      "detail": "Ad 113 performance in scope 1133: 102 outcomes, $4.52 cost per outcome, 7.32% secondary failure rate meeting limit"
+     },
+     {
+      "source_id": "secondary-report_2092",
+      "detail": "Secondary report for ad 113 in scope 1133"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1133",
+      "ad_variant_id": "ad_113",
+      "allocation_usd": 145
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_140",
+      "detail": "Case context with budget and objective"
+     },
+     {
+      "detail": "Reference extract delivery_2035 has ineligible scope and lacks primary outcome reports",
+      "source_id": "delivery_2035"
+     },
+     {
+      "detail": "Scope 1133 is eligible with max spend 145 USD",
+      "source_id": "scope_1133"
+     },
+     {
+      "source_id": "outcome-report_4270",
+      "detail": "Ad 113 performance in scope 1133: 102 outcomes, $4.52 cost per outcome, 7.32% secondary failure rate meeting limit"
+     },
+     {
+      "source_id": "secondary-report_2092",
+      "detail": "Secondary report for ad 113 in scope 1133"
+     }
+    ],
+    "rationale": "Delivery 2035 in scope_1132 is not a usable benchmark because its scope is ineligible and it lacks primary outcome data (verified first published projects). We allocate the full $145 budget to ad_113 in eligible scope_1133, which achieved 102 verified projects at $4.52 per outcome and a 7.32% secondary failure rate (passing the 10.0% limit). Ad_114 is less efficient at $5.91 per outcome. Unallocated budget is $0.00."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_140",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1133\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1133\"},\"spend_usd\":460.86,\"qualifying_outcomes\":102,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.52,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1133\"},\"spend_usd\":460.86,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.91,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_140\",\"detail\":\"Case context with budget and objective\"},{\"detail\":\"Reference extract delivery_2035 has ineligible scope and lacks primary outcome reports\",\"source_id\":\"delivery_2035\"},{\"detail\":\"Scope 1133 is eligible with max spend 145 USD\",\"source_id\":\"scope_1133\"},{\"source_id\":\"outcome-report_4270\",\"detail\":\"Ad 113 performance in scope 1133: 102 outcomes, $4.52 cost per outcome, 7.32% secondary failure rate meeting limit\"},{\"source_id\":\"secondary-report_2092\",\"detail\":\"Secondary report for ad 113 in scope 1133\"}]",
+  "rationale": "Delivery 2035 in scope_1132 is not a usable benchmark because its scope is ineligible and it lacks primary outcome data (verified first published projects). We allocate the full $145 budget to ad_113 in eligible scope_1133, which achieved 102 verified projects at $4.52 per outcome and a 7.32% secondary failure rate (passing the 10.0% limit). Ad_114 is less efficient at $5.91 per outcome. Unallocated budget is $0.00."
+ }
+}

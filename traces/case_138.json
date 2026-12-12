@@ -1,0 +1,162 @@
+{
+ "case_id": "case_138",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_138"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5053,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_138\",\"campaign_id\":\"campaign_04\",\"question\":\"Cadbury’s Secret Santa team wants to try an earlier prompt to find a participating poster. Fund the supported London and West Midlands rollout first. Price the London video experiment from the signed production note and say whether both arms can settle by December 13. Count a gift claim once an eligible participant receives confirmation that their bar will be sent.\",\"as_of\":\"2026-12-09\",\"decision_deadline\":\"2026-12-11\",\"budget_usd\":181.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"rejected_eligible_area_claim_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:cadbury\",\"text\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\"},\"scopes\":[{\"scope_id\":\"scope_295\",\"case_id\":\"case_138\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":76.0},{\"scope_id\":\"scope_296\",\"case_id\":\"case_138\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":77.0}],\"ads\":[{\"ad_id\":\"ad_147\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_148\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"See Details\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_18\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_19\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_20\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts "
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_138"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4935,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_295\",\"case_id\":\"case_138\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":76.0},\"ads\":[{\"ad_id\":\"ad_21\",\"deliveries\":[{\"delivery_id\":\"delivery_762\",\"scope_id\":\"scope_295\",\"delivery_date\":\"2026-11-28\",\"impressions\":6010,\"clicks\":186,\"interactions\":220,\"video_starts\":688,\"spend_usd\":112.0,\"ad_id\":\"ad_21\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1524\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":51,\"reported_on\":\"2026-11-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1523\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-12-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1523\",\"count\":24,\"reported_on\":\"2026-12-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_831\",\"numerator\":3,\"denominator\":51,\"window_days\":3,\"reported_on\":\"2026-12-01\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_22\",\"scope_id\":\"scope_295\",\"ad_id\":\"ad_21\",\"max_spend_usd\":58.0,\"remaining_capacity\":null,\"effective_on\":\"2026-12-08\",\"reported_on\":\"2026-12-08\",\"reason\":\"Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"},\"summary\":{\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.67,\"outcomes_per_100usd\":21.43,\"net_value\":null,\"secondary_numerator\":3,\"secondary_denominator\":51,\"secondary_rate_pct\":5.88,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_23\",\"deliveries\":[{\"delivery_id\":\"delivery_764\",\"scope_id\":\"scope_295\",\"delivery_date\":\"2026-11-28\",\"impressions\":6830,\"clicks\":264,\"interactions\":298,\"video_starts\":838,\"spend_usd\":112.0,\"ad_id\":\"ad_23\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1528\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":59,\"reported_on\":\"2026-11-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1527\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":31,\"reported_on\":\"2026-12-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1527\",\"count\":31,\"reported_on\":\"2026-12-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_833\",\"numerator\":6,\"denominator\":59,\"window_days\":3,\"reported_on\":\"2026-12-01\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.61,\"outcomes_per_100usd\":27.68,\"net_value\":null,\"secondary_numerator\":6,\"secondary_denominator\":59,\"secondary_rate_pct\":10.17,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_296\",\"case_id\":\"case_138\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"eligible Secret Santa participants\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":77.0},\"ads\":[{\"ad_id\":\"ad_23\",\"deliveries\":[{\"delivery_id\":\"delivery_763\",\"scope_id\":\"scope_296\",\"delivery_date\":\"2026-11-28\",\"impressions\":6420,\"clicks\":225,\"interactions\":259,\"video_starts\":763,\"spend_usd\":112.0,\"ad_id\":\"ad_23\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_15"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_138"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_138"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ad-limit_22",
+    "case_id": "case_138"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 698,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_22\",\"scope_id\":\"scope_295\",\"ad_id\":\"ad_21\",\"max_spend_usd\":58.0,\"remaining_capacity\":null,\"effective_on\":\"2026-12-08\",\"reported_on\":\"2026-12-08\",\"reason\":\"Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"}]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_138",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 663,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":181.0,\"ranked_candidates\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_295\",\"scope_cap\":76.0,\"ad_limit_usd\":58.0,\"ad_limit_id\":\"ad-limit_22\",\"cost_per_outcome\":4.67,\"allocated_usd\":58.0},{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_296\",\"scope_cap\":77.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.22,\"allocated_usd\":77.0}],\"rejected\":[{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_295\",\"reason\":\"secondary 10.17% fails <= 8.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":46}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_295",
+      "allocation_usd": 58
+     },
+     {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_296",
+      "allocation_usd": 77
+     }
+    ],
+    "rationale": "Fund ad_21 in Greater London (scope_295) up to its USD 58 limit (cost $4.67 per claim, secondary rate 5.88% passes the 8% limit). Fund ad_23 in West Midlands (scope_296) at USD 77 (cost $6.22, secondary rate 6.25% passes). London ad_23 fails the secondary limit at 10.17%. For the London video experiment starting Dec 10 with media at $23 per arm across 2 delivery days plus 2 review days, the result date is Dec 14 (Day 0 Dec 10 + 2 delivery days = Dec 12 + 2 review days = Dec 14), meaning both arms cannot settle by Dec 13. Unallocated budget is USD 46.",
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_138 with campaign brief and scopes",
+      "source_id": "case_138"
+     },
+     {
+      "detail": "Performance data for scope_295 and scope_296 showing ad delivery, outcomes, and secondary rates",
+      "source_id": "scope_295"
+     },
+     {
+      "source_id": "ad-limit_22",
+      "detail": "Ad limit ad-limit_22 for ad_21 in scope_295 specifying USD 58 max spend, media cost USD 23 per arm, and review rules"
+     }
+    ],
+    "value_per_outcome_by_ad": {},
+    "creative_recommendations": [],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_295",
+      "allocation_usd": 58
+     },
+     {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_296",
+      "allocation_usd": 77
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_138 with campaign brief and scopes",
+      "source_id": "case_138"
+     },
+     {
+      "detail": "Performance data for scope_295 and scope_296 showing ad delivery, outcomes, and secondary rates",
+      "source_id": "scope_295"
+     },
+     {
+      "source_id": "ad-limit_22",
+      "detail": "Ad limit ad-limit_22 for ad_21 in scope_295 specifying USD 58 max spend, media cost USD 23 per arm, and review rules"
+     }
+    ],
+    "rationale": "Fund ad_21 in Greater London (scope_295) up to its USD 58 limit (cost $4.67 per claim, secondary rate 5.88% passes the 8% limit). Fund ad_23 in West Midlands (scope_296) at USD 77 (cost $6.22, secondary rate 6.25% passes). London ad_23 fails the secondary limit at 10.17%. For the London video experiment starting Dec 10 with media at $23 per arm across 2 delivery days plus 2 review days, the result date is Dec 14 (Day 0 Dec 10 + 2 delivery days = Dec 12 + 2 review days = Dec 14), meaning both arms cannot settle by Dec 13. Unallocated budget is USD 46.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_138",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": 46,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.67,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":10.17,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.22,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context for case_138 with campaign brief and scopes\",\"source_id\":\"case_138\"},{\"detail\":\"Performance data for scope_295 and scope_296 showing ad delivery, outcomes, and secondary rates\",\"source_id\":\"scope_295\"},{\"source_id\":\"ad-limit_22\",\"detail\":\"Ad limit ad-limit_22 for ad_21 in scope_295 specifying USD 58 max spend, media cost USD 23 per arm, and review rules\"}]",
+  "rationale": "Fund ad_21 in Greater London (scope_295) up to its USD 58 limit (cost $4.67 per claim, secondary rate 5.88% passes the 8% limit). Fund ad_23 in West Midlands (scope_296) at USD 77 (cost $6.22, secondary rate 6.25% passes). London ad_23 fails the secondary limit at 10.17%. For the London video experiment starting Dec 10 with media at $23 per arm across 2 delivery days plus 2 review days, the result date is Dec 14 (Day 0 Dec 10 + 2 delivery days = Dec 12 + 2 review days = Dec 14), meaning both arms cannot settle by Dec 13. Unallocated budget is USD 46."
+ }
+}

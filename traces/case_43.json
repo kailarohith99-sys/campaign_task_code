@@ -1,0 +1,213 @@
+{
+ "case_id": "case_43",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4230,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_43\",\"campaign_id\":\"campaign_09\",\"question\":\"Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-24\",\"decision_deadline\":\"2026-03-27\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:samsung\",\"text\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_333\",\"case_id\":\"case_43\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers who opened the Smart Switch guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ads\":[{\"ad_id\":\"ad_156\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"See what happens to your group chats when you switch to the Fold8.\\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_194\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_195\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_41\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_42\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_43\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_44\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media_path\":\"media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg\",\"ad_source\":\"peer\",\"brand\":\"Google Pixel\"},{\"ad_id\":\"ad_45\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Easy sharing takes weight off your chest"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3016,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_333\",\"case_id\":\"case_43\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers who opened the Smart Switch guide\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_41\",\"deliveries\":[{\"delivery_id\":\"delivery_820\",\"scope_id\":\"scope_333\",\"delivery_date\":\"2026-03-13\",\"impressions\":4901,\"clicks\":146,\"interactions\":198,\"video_starts\":1553,\"spend_usd\":82.98,\"ad_id\":\"ad_41\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1639\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":56,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1643\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-24\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1643\",\"count\":20,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_889\",\"numerator\":4,\"denominator\":56,\"window_days\":7,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":82.98,\"qualifying_outcomes\":20,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.15,\"outcomes_per_100usd\":24.1,\"net_value\":null,\"secondary_numerator\":4,\"secondary_denominator\":56,\"secondary_rate_pct\":7.14,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_42\",\"deliveries\":[{\"delivery_id\":\"delivery_821\",\"scope_id\":\"scope_333\",\"delivery_date\":\"2026-03-13\",\"impressions\":8662,\"clicks\":252,\"interactions\":347,\"video_starts\":2729,\"spend_usd\":82.98,\"ad_id\":\"ad_42\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1640\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":81,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1641\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1641\",\"count\":11,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_890\",\"numerator\":6,\"denominator\":81,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_71\",\"scope_id\":\"scope_333\",\"ad_id\":\"ad_42\",\"max_spend_usd\":80.0,\"remaining_capacity\":null,\"effective_on\":\"2026-03-23\",\"reported_on\":\"2026-03-23\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":82.98,\"qualifying_outcomes\":11,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.54,\"outcomes_per_100usd\":13.26,\"net_value\":null,\"secondary_numerator\":6,\"secondary_denominator\":81,\"secondary_rate_pct\":7.41,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 505,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_333\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.15,\"allocated_usd\":160.0},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_333\",\"scope_cap\":160.0,\"ad_limit_usd\":80.0,\"ad_limit_id\":\"ad-limit_71\",\"cost_per_outcome\":7.54,\"allocated_usd\":0.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "secondary-report_889",
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 209,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_889\",\"delivery_id\":\"delivery_820\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":4,\"denominator\":56,\"window_days\":7,\"reported_on\":\"2026-03-21\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "secondary-report_890",
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 209,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_890\",\"delivery_id\":\"delivery_821\",\"metric\":\"eligible_fold8_return_rate\",\"numerator\":6,\"denominator\":81,\"window_days\":7,\"reported_on\":\"2026-03-22\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1643",
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 283,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1643\",\"delivery_id\":\"delivery_820\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-24\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1641",
+    "case_id": "case_43"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 231,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1641\",\"delivery_id\":\"delivery_821\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":11,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_333",
+      "allocation_usd": 160
+     }
+    ],
+    "rationale": "Commit the full $160 budget to ad_41 in scope_333. Ad_41 achieves a superior cost per retained Fold8 switcher order of $4.15 (20 confirmed outcomes) compared to ad_42's $7.54, while keeping its return rate at 7.14% (well below the 10.0% limit). Ad_42 is bypassed as a less efficient option and is constrained by an $80 ad limit. Unallocated budget is $0.",
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "detail": "Case request and campaign brief for case_43",
+      "source_id": "case_43"
+     },
+     {
+      "source_id": "scope_333",
+      "detail": "Scope scope_333 eligibility and max spend cap"
+     },
+     {
+      "detail": "Ad ad_41 delivery 820 performance and primary report 1643 with 20 confirmed outcomes at $4.15 cost per outcome",
+      "source_id": "outcome-report_1643"
+     },
+     {
+      "detail": "Secondary return rate report 889 for ad_41 showing 7.14% return rate (4/56) meeting the <= 10.0% limit",
+      "source_id": "secondary-report_889"
+     },
+     {
+      "source_id": "outcome-report_1641",
+      "detail": "Ad ad_42 delivery 821 performance showing 11 outcomes at $7.54 cost per outcome and ad limit of $80.0"
+     },
+     {
+      "source_id": "secondary-report_890",
+      "detail": "Secondary return rate report 890 for ad_42 showing 7.41% return rate (6/81) meeting the limit"
+     }
+    ],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_333",
+      "allocation_usd": 160
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case request and campaign brief for case_43",
+      "source_id": "case_43"
+     },
+     {
+      "source_id": "scope_333",
+      "detail": "Scope scope_333 eligibility and max spend cap"
+     },
+     {
+      "detail": "Ad ad_41 delivery 820 performance and primary report 1643 with 20 confirmed outcomes at $4.15 cost per outcome",
+      "source_id": "outcome-report_1643"
+     },
+     {
+      "detail": "Secondary return rate report 889 for ad_41 showing 7.14% return rate (4/56) meeting the <= 10.0% limit",
+      "source_id": "secondary-report_889"
+     },
+     {
+      "source_id": "outcome-report_1641",
+      "detail": "Ad ad_42 delivery 821 performance showing 11 outcomes at $7.54 cost per outcome and ad limit of $80.0"
+     },
+     {
+      "source_id": "secondary-report_890",
+      "detail": "Secondary return rate report 890 for ad_42 showing 7.41% return rate (6/81) meeting the limit"
+     }
+    ],
+    "rationale": "Commit the full $160 budget to ad_41 in scope_333. Ad_41 achieves a superior cost per retained Fold8 switcher order of $4.15 (20 confirmed outcomes) compared to ad_42's $7.54, while keeping its return rate at 7.14% (well below the 10.0% limit). Ad_42 is bypassed as a less efficient option and is constrained by an $80 ad limit. Unallocated budget is $0."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_43",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"spend_usd\":82.98,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_333\"},\"spend_usd\":82.98,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.54,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case request and campaign brief for case_43\",\"source_id\":\"case_43\"},{\"source_id\":\"scope_333\",\"detail\":\"Scope scope_333 eligibility and max spend cap\"},{\"detail\":\"Ad ad_41 delivery 820 performance and primary report 1643 with 20 confirmed outcomes at $4.15 cost per outcome\",\"source_id\":\"outcome-report_1643\"},{\"detail\":\"Secondary return rate report 889 for ad_41 showing 7.14% return rate (4/56) meeting the <= 10.0% limit\",\"source_id\":\"secondary-report_889\"},{\"source_id\":\"outcome-report_1641\",\"detail\":\"Ad ad_42 delivery 821 performance showing 11 outcomes at $7.54 cost per outcome and ad limit of $80.0\"},{\"source_id\":\"secondary-report_890\",\"detail\":\"Secondary return rate report 890 for ad_42 showing 7.41% return rate (6/81) meeting the limit\"}]",
+  "rationale": "Commit the full $160 budget to ad_41 in scope_333. Ad_41 achieves a superior cost per retained Fold8 switcher order of $4.15 (20 confirmed outcomes) compared to ad_42's $7.54, while keeping its return rate at 7.14% (well below the 10.0% limit). Ad_42 is bypassed as a less efficient option and is constrained by an $80 ad limit. Unallocated budget is $0."
+ }
+}

@@ -1,0 +1,428 @@
+{
+ "case_id": "case_68",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4282,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_68\",\"campaign_id\":\"campaign_20\",\"question\":\"Can we use New Balance to set an engagement target for the next creative test? Which client spend still makes sense for retained eligible Air Monarch IV orders? Use delivery_1977 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\",\"as_of\":\"2026-09-27\",\"decision_deadline\":\"2026-09-30\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_air_monarch_iv_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:nike\",\"text\":\"# Nike · Sell the Air Monarch IV on and off the field\\n\\n- **Campaign ID** `campaign_20`\\n\\n## What the campaign is about\\n\\nSell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Air Monarch IV order.\\n- **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 540.\\n- **Testing allowance** Up to USD 270 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1092\",\"case_id\":\"case_68\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1093\",\"case_id\":\"case_68\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_173\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_218\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"cta\":\"Shop Now\",\"media_path\":\"media/nike/air-monarch-work-3422506447952881.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_219\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"cta\":\"Shop Now\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_92\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"cta\":\"Shop Now\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_93\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Get the gear not afraid to put in the work. Nike Air Monarch IV\",\"cta\":\"See available sizes\",\"media_path\":\"media/nike/air-monarch-work-3422506447952881.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_94\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Get the gear that goes hard on and off the field. Nike Air Monarch IV\",\"cta\":\"Shop Now\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Nike\"},{\"ad_id\":\"ad_95\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media_path\":\"media/new-balance/holiday-footwear-in-store-29554070647538336.jpg\",\"a"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4554,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1092\",\"case_id\":\"case_68\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_92\",\"deliveries\":[{\"delivery_id\":\"delivery_1974\",\"scope_id\":\"scope_1092\",\"delivery_date\":\"2026-09-16\",\"impressions\":63440,\"clicks\":1235,\"interactions\":1833,\"video_starts\":null,\"spend_usd\":885.82,\"ad_id\":\"ad_92\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4153\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1235,\"reported_on\":\"2026-09-17\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-10 through 2026-09-16.\"},{\"report_id\":\"outcome-report_4147\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":416,\"reported_on\":\"2026-09-18\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4148\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-09-24\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4148\",\"count\":195,\"reported_on\":\"2026-09-24\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2041\",\"numerator\":26,\"denominator\":416,\"window_days\":7,\"reported_on\":\"2026-09-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.54,\"outcomes_per_100usd\":22.01,\"net_value\":null,\"secondary_numerator\":26,\"secondary_denominator\":416,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_93\",\"deliveries\":[{\"delivery_id\":\"delivery_1975\",\"scope_id\":\"scope_1092\",\"delivery_date\":\"2026-09-16\",\"impressions\":65515,\"clicks\":1821,\"interactions\":2550,\"video_starts\":null,\"spend_usd\":885.82,\"ad_id\":\"ad_93\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4149\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":816,\"reported_on\":\"2026-09-19\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4150\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":143,\"reported_on\":\"2026-09-24\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4150\",\"count\":143,\"reported_on\":\"2026-09-24\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2042\",\"numerator\":60,\"denominator\":816,\"window_days\":7,\"reported_on\":\"2026-09-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.19,\"outcomes_per_100usd\":16.14,\"net_value\":null,\"secondary_numerator\":60,\"secondary_denominator\":816,\"secondary_rate_pct\":7.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1093\",\"case_id\":\"case_68\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_93\",\"deliveries\":[{\"delivery_id\":\"delivery_1976\",\"scope_id\":\"scope_1093\",\"delivery_date\":\"2026-08-19\",\"impressions\":89751,\"clicks\":2179,\"interactions\":2920,\"video_starts\":null,\"spend_usd\":1043.38,\"ad_id\":\"ad_93\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4151\",\"event\":\"air_monarch_order_placed\",\"stage\":\"funnel\",\"count\":1025,\"reported_on\":\"2026-08-20\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4152\",\"event\":\"retained_eligible_air_monarch_iv_order\",\"stage\":\"outcome\",\"count\":325,\"reported_on\":\"2026-08-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4152\",\"count\":325,\"reported"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_1977",
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1482,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_1977\",\"scope_id\":\"scope_1091\",\"delivery_date\":\"2026-09-16\",\"impressions\":42723,\"clicks\":972,\"interactions\":1269,\"video_starts\":null,\"spend_usd\":603.54,\"ad_id\":\"ad_95\"}],\"scope\":[{\"scope_id\":\"scope_1091\",\"case_id\":null,\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":null,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_95\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media_path\":\"media/new-balance/holiday-footwear-in-store-29554070647538336.jpg\",\"ad_source\":\"peer\",\"brand\":\"New Balance\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4154\",\"delivery_id\":\"delivery_1977\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":1269,\"reported_on\":\"2026-09-17\",\"settles_on\":null,\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-09-03 through 2026-09-16.\"},{\"report_id\":\"outcome-report_4155\",\"delivery_id\":\"delivery_1977\",\"event\":\"verified_in_store_footwear_sale\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-09-19\",\"settles_on\":null,\"measurement_definition\":\"New Balance campaign outcome. A campaign-linked footwear purchase at a participating store.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 570,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_92\",\"scope_id\":\"scope_1092\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.54,\"allocated_usd\":125.0},{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_1092\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.19,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_93\",\"scope_id\":\"scope_1093\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "get_peer_evidence",
+   "args": {
+    "case_id": "case_68"
+   }
+  },
+  {
+   "tool_result": "get_peer_evidence",
+   "chars": 4333,
+   "images": [],
+   "content": "[{\"ad_id\":\"ad_95\",\"campaign_id\":\"campaign_20\",\"ad_copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media_path\":\"media/new-balance/holiday-footwear-in-store-29554070647538336.jpg\",\"ad_source\":\"peer\",\"brand\":\"New Balance\",\"deliveries\":[{\"delivery_id\":\"delivery_738\",\"scope_id\":\"scope_275\",\"delivery_date\":\"2026-09-17\",\"impressions\":28559,\"clicks\":395,\"interactions\":545,\"video_starts\":null,\"spend_usd\":355.1,\"ad_id\":\"ad_95\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"adults near participating footwear stores\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"reports\":[{\"report_id\":\"outcome-report_1077\",\"delivery_id\":\"delivery_738\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"},{\"report_id\":\"outcome-report_1078\",\"delivery_id\":\"delivery_738\",\"event\":\"verified_in_store_footwear_sale\",\"stage\":\"outcome\",\"count\":65,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":\"A campaign-linked footwear purchase at a participating store.\"}],\"secondary\":[{\"report_id\":\"secondary-report_600\",\"delivery_id\":\"delivery_738\",\"metric\":\"return_rate\",\"numerator\":0,\"denominator\":105,\"window_days\":7,\"reported_on\":\"2026-09-25\",\"settles_on\":null}]},{\"delivery_id\":\"delivery_739\",\"scope_id\":\"scope_276\",\"delivery_date\":\"2026-09-17\",\"impressions\":19507,\"clicks\":608,\"interactions\":732,\"video_starts\":null,\"spend_usd\":309.56,\"ad_id\":\"ad_95\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"adults near participating footwear stores\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"reports\":[{\"report_id\":\"outcome-report_1079\",\"delivery_id\":\"delivery_739\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":160,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"},{\"report_id\":\"outcome-report_1080\",\"delivery_id\":\"delivery_739\",\"event\":\"verified_in_store_footwear_sale\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":\"A campaign-linked footwear purchase at a participating store.\"}],\"secondary\":[{\"report_id\":\"secondary-report_601\",\"delivery_id\":\"delivery_739\",\"metric\":\"return_rate\",\"numerator\":8,\"denominator\":84,\"window_days\":7,\"reported_on\":\"2026-09-25\",\"settles_on\":null}]},{\"delivery_id\":\"delivery_1977\",\"scope_id\":\"scope_1091\",\"delivery_date\":\"2026-09-16\",\"impressions\":42723,\"clicks\":972,\"interactions\":1269,\"video_starts\":null,\"spend_usd\":603.54,\"ad_id\":\"ad_95\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"reports\":[{\"report_id\":\"outcome-report_4154\",\"delivery_id\":\"delivery_1977\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":1269,\"reported_on\":\"2026-09-17\",\"settles_on\":null,\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-09-03 through 2026-09-16.\"},{\"report_id\":\"outcome-report_4155\",\"delivery_id\":\"delivery_1977\",\"event\":\"verified_in_store_footwear_sale\",\"stage\":\"outcome\",\"count\":72,\"reported_on\":\"2026-09-19\",\"settles_on\":null,\"measurement_definition\":\"New Balance campaign outcome. A campaign-linked footwear purchase at a participating store.\"}],\"secondary\":[]},{\"delivery_id\":\"delivery_2225\",\"scope_id\":\"scope_1270\",\"delivery_date\":\"2026-09-16\",\"impressions\":23360,\"clicks\":705,\"interactions\":1000,\"video_starts\":null,\"spend_usd\":337.85,\"ad_id\":\"ad_95\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Air Monarch IV shoppers checking size availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"reports\":[{\"report_id\":\"outcome-report_4676\",\"delivery_id\":\"delivery_2225\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":705,\"reported_on\":\"2026-09-17\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-10 through 2"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_95"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1200,
+   "images": [
+    "ad_95 image"
+   ],
+   "content": "{\"ad_id\":\"ad_95\",\"brand\":\"New Balance\",\"ad_source\":\"peer\",\"ad_copy\":\"Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"cta\":\"Get Directions\",\"media_path\":\"media/new-balance/holiday-footwear-in-store-29554070647538336.jpg\",\"duration_s\":null,\"media_description\":\"**Subject:** A promotional ad creative for New Balance offering a discount.\\n\\n**Product Presentation:** Three New Balance shopping bags of different sizes and colors (small white bag with red tissue paper, medium red bag with white tissue paper, and medium grey-purple bag with white tissue paper) arranged centrally on a flat surface.\\n\\n**Background:** A solid, neutral light beige background.\\n\\n**Visible Text Quoted Exactly:**\\n* Top: \\\"new balance\\\" (logo)\\n* Center: \\\"Up to 40% off select styles\\\"\\n* On bags: \\\"new balance\\\"\\n* Bottom (Fine print): \\\"Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer.\\\"\\n\\n**Offers or Badges:** \\\"Up to 40% off select styles\\\"\"}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "detail": "Campaign brief for campaign_20 specifying goals and rules",
+      "source_id": "brief:nike"
+     },
+     {
+      "source_id": "case_68",
+      "detail": "Case context for case_68 including scopes and ads"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing ad_92 and ad_93 outcomes and return rates",
+      "source_id": "scope_1092"
+     },
+     {
+      "source_id": "delivery_1977",
+      "detail": "Reference extract delivery_1977 for peer ad ad_95"
+     },
+     {
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative",
+      "source_id": "ad_95"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "scope_1092 audience, platform, placement, device, OS, language, budget"
+      ],
+      "arms": [
+       "ad_92",
+       "ad_93"
+      ],
+      "decision_rule": "Switch if the cost per retained Air Monarch IV order is lower and the 7-day return rate remains at or below 10% after settling.",
+      "status": "analyzed",
+      "varied": [
+       "ad copy and media path"
+      ],
+      "finding": "ad_92 achieved a lower cost per retained Air Monarch IV order ($4.54 vs $6.19) while meeting the 10% return rate limit (6.25% vs 7.35%)."
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_92",
+      "allocation_usd": 125,
+      "scope_id": "scope_1092"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "ad_95",
+      "element": "discount / promotional offer copy and visual framing",
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "ad_variant_id": null
+     }
+    ],
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) than ad_93 ($6.19) while comfortably meeting the 10% return rate limit (6.25%). New York scope_1093 is ineligible (eligible=0). Peer ad ad_95 inspires setting a creative test target using a bold discount offer headline ('Up to 40% off select styles') and product shopping bag imagery."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_92",
+      "allocation_usd": 125,
+      "scope_id": "scope_1092"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "ad_95",
+      "element": "discount / promotional offer copy and visual framing",
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "ad_variant_id": null
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "scope_1092 audience, platform, placement, device, OS, language, budget"
+      ],
+      "arms": [
+       "ad_92",
+       "ad_93"
+      ],
+      "decision_rule": "Switch if the cost per retained Air Monarch IV order is lower and the 7-day return rate remains at or below 10% after settling.",
+      "status": "analyzed",
+      "varied": [
+       "ad copy and media path"
+      ],
+      "finding": "ad_92 achieved a lower cost per retained Air Monarch IV order ($4.54 vs $6.19) while meeting the 10% return rate limit (6.25% vs 7.35%)."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Campaign brief for campaign_20 specifying goals and rules",
+      "source_id": "brief:nike"
+     },
+     {
+      "source_id": "case_68",
+      "detail": "Case context for case_68 including scopes and ads"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing ad_92 and ad_93 outcomes and return rates",
+      "source_id": "scope_1092"
+     },
+     {
+      "source_id": "delivery_1977",
+      "detail": "Reference extract delivery_1977 for peer ad ad_95"
+     },
+     {
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative",
+      "source_id": "ad_95"
+     }
+    ],
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) than ad_93 ($6.19) while comfortably meeting the 10% return rate limit (6.25%). New York scope_1093 is ineligible (eligible=0). Peer ad ad_95 inspires setting a creative test target using a bold discount offer headline ('Up to 40% off select styles') and product shopping bag imagery."
+   },
+   "validator_errors": [
+    "analyzed comparison None is not a completed test visible by as_of"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [
+     {
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "source_id": "ad_95",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "element": "discount / promotional offer copy and visual framing"
+     }
+    ],
+    "comparisons": [],
+    "allocations": [
+     {
+      "scope_id": "scope_1092",
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_92"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "brief:nike",
+      "detail": "Campaign brief for campaign_20 specifying goals and rules"
+     },
+     {
+      "detail": "Case context for case_68 including scopes and ads",
+      "source_id": "case_68"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing ad_92 and ad_93 outcomes and return rates",
+      "source_id": "scope_1092"
+     },
+     {
+      "detail": "Reference extract delivery_1977 for peer ad ad_95",
+      "source_id": "delivery_1977"
+     },
+     {
+      "source_id": "ad_95",
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative"
+     }
+    ],
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) than ad_93 ($6.19) while comfortably meeting the 10% return rate limit (6.25%). New York scope_1093 is ineligible (eligible=0). Peer ad ad_95 inspires setting a creative test target using a bold discount offer headline ('Up to 40% off select styles') and product shopping bag imagery."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1092",
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_92"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "source_id": "ad_95",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "element": "discount / promotional offer copy and visual framing"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:nike",
+      "detail": "Campaign brief for campaign_20 specifying goals and rules"
+     },
+     {
+      "detail": "Case context for case_68 including scopes and ads",
+      "source_id": "case_68"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing ad_92 and ad_93 outcomes and return rates",
+      "source_id": "scope_1092"
+     },
+     {
+      "detail": "Reference extract delivery_1977 for peer ad ad_95",
+      "source_id": "delivery_1977"
+     },
+     {
+      "source_id": "ad_95",
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative"
+     }
+    ],
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) than ad_93 ($6.19) while comfortably meeting the 10% return rate limit (6.25%). New York scope_1093 is ineligible (eligible=0). Peer ad ad_95 inspires setting a creative test target using a bold discount offer headline ('Up to 40% off select styles') and product shopping bag imagery."
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) with a 6.25% return rate, beating ad_93 ($6.19, 7.35% return rate) under the 10% limit. New York scope_1093 is ineligible. Using peer ad ad_95 (delivery_1977) as reference, we can set an engagement target for future creative tests using bold discount copy and product staging.",
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:nike",
+      "detail": "Campaign brief for campaign_20 specifying goals and rules"
+     },
+     {
+      "source_id": "case_68",
+      "detail": "Case context for case_68 including scopes and ads"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing data for ad_92 and ad_93",
+      "source_id": "scope_1092"
+     },
+     {
+      "detail": "Reference extract delivery_1977 for peer ad ad_95",
+      "source_id": "delivery_1977"
+     },
+     {
+      "source_id": "ad_95",
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "element": "discount / promotional offer copy and visual framing",
+      "source_id": "ad_95"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_92",
+      "allocation_usd": 125,
+      "scope_id": "scope_1092"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_92",
+      "allocation_usd": 125,
+      "scope_id": "scope_1092"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "reason": "Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.",
+      "proposed_change": "Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).",
+      "reference": "ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background",
+      "element": "discount / promotional offer copy and visual framing",
+      "source_id": "ad_95"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:nike",
+      "detail": "Campaign brief for campaign_20 specifying goals and rules"
+     },
+     {
+      "source_id": "case_68",
+      "detail": "Case context for case_68 including scopes and ads"
+     },
+     {
+      "detail": "Performance data for scope_1092 showing data for ad_92 and ad_93",
+      "source_id": "scope_1092"
+     },
+     {
+      "detail": "Reference extract delivery_1977 for peer ad ad_95",
+      "source_id": "delivery_1977"
+     },
+     {
+      "source_id": "ad_95",
+      "detail": "Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative"
+     }
+    ],
+    "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) with a 6.25% return rate, beating ad_93 ($6.19, 7.35% return rate) under the 10% limit. New York scope_1093 is ineligible. Using peer ad ad_95 (delivery_1977) as reference, we can set an engagement target for future creative tests using bold discount copy and product staging."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_68",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.54,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.35,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"reason\":\"Peer ad ad_95 successfully drove engagement and in-store sales among footwear shoppers by combining a bold promotional discount header with clean product-bag staging.\",\"proposed_change\":\"Incorporate a clear promotional offer headline ('Up to X% off select styles') and gift bag imagery similar to the New Balance peer ad (ad_95).\",\"reference\":\"ad_95 image featuring 'Up to 40% off select styles' and three shopping bags on a neutral background\",\"element\":\"discount / promotional offer copy and visual framing\",\"source_id\":\"ad_95\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"brief:nike\",\"detail\":\"Campaign brief for campaign_20 specifying goals and rules\"},{\"source_id\":\"case_68\",\"detail\":\"Case context for case_68 including scopes and ads\"},{\"detail\":\"Performance data for scope_1092 showing data for ad_92 and ad_93\",\"source_id\":\"scope_1092\"},{\"detail\":\"Reference extract delivery_1977 for peer ad ad_95\",\"source_id\":\"delivery_1977\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer ad ad_95 inspection showing promotional offer copy and shopping bag creative\"}]",
+  "rationale": "Fund ad_92 in California scope_1092 up to its $125 cap because it achieves a lower cost per retained Air Monarch IV order ($4.54) with a 6.25% return rate, beating ad_93 ($6.19, 7.35% return rate) under the 10% limit. New York scope_1093 is ineligible. Using peer ad ad_95 (delivery_1977) as reference, we can set an engagement target for future creative tests using bold discount copy and product staging."
+ }
+}

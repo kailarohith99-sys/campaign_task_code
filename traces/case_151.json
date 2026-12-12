@@ -1,0 +1,148 @@
+{
+ "case_id": "case_151",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_151"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3610,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_151\",\"campaign_id\":\"campaign_26\",\"question\":\"Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\",\"as_of\":\"2026-06-21\",\"decision_deadline\":\"2026-06-24\",\"budget_usd\":155.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_coastal_collection_order\",\"outcome_value_usd\":42.0,\"incentive_cost_usd\":null,\"secondary_metric\":\"coastal_collection_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:bose\",\"text\":\"# Bose · Sell the Bose Coastal Collection before it sells out\\n\\n- **Campaign ID** `campaign_26`\\n\\n## What the campaign is about\\n\\nSell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from eligible orders after returns and ad spend.\\n- **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\\n\\n## Budget\\n\\n- **Total budget** USD 690.\\n- **Testing allowance** Up to USD 340 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation.\\n\"},\"scopes\":[{\"scope_id\":\"scope_394\",\"case_id\":\"case_151\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Shoppers looking for Bose Coastal Collection stock\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_395\",\"case_id\":\"case_151\",\"country\":\"US\",\"region\":\"Massachusetts\",\"audience\":\"Shoppers looking for Bose Coastal Collection stock\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_123\",\"campaign_id\":\"campaign_26\",\"ad_copy\":\"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"cta\":\"Shop Now\",\"media_path\":\"media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Bose\"},{\"ad_id\":\"ad_124\",\"campaign_id\":\"campaign_26\",\"ad_copy\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Check availability\",\"media_path\":\"media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Bose\"},{\"ad_id\":\"ad_125\",\"campaign_id\":\"campaign_26\",\"ad_copy\":\"Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Shop Now\",\"media_path\":\"media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Bose\"},{\"ad_id\":\"ad_126\",\"campaign_id\":\"campaign_26\",\"ad_copy\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"cta\":\"Shop Now\",\"media_path\":\"media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Bose\"},{\"ad_id\":\"ad_182\",\"campaign_id\":\"campaign_26\",\"ad_copy\":\"Check availability for the Coastal Collection open earbuds first.\\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"cta\":\"Shop Now\",\"media_path\":\"media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Bose\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_151"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4329,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_394\",\"case_id\":\"case_151\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"Shoppers looking for Bose Coastal Collection stock\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":155.0},\"ads\":[{\"ad_id\":\"ad_123\",\"deliveries\":[{\"delivery_id\":\"delivery_914\",\"scope_id\":\"scope_394\",\"delivery_date\":\"2026-06-07\",\"impressions\":51119,\"clicks\":1081,\"interactions\":1427,\"video_starts\":null,\"spend_usd\":541.24,\"ad_id\":\"ad_123\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1858\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":432,\"reported_on\":\"2026-06-10\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1859\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":112,\"reported_on\":\"2026-06-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1859\",\"count\":112,\"reported_on\":\"2026-06-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_983\",\"numerator\":36,\"denominator\":400,\"window_days\":7,\"reported_on\":\"2026-06-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":541.24,\"qualifying_outcomes\":112,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.83,\"outcomes_per_100usd\":20.69,\"net_value\":4162.76,\"secondary_numerator\":36,\"secondary_denominator\":400,\"secondary_rate_pct\":9.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false}},{\"ad_id\":\"ad_124\",\"deliveries\":[{\"delivery_id\":\"delivery_915\",\"scope_id\":\"scope_394\",\"delivery_date\":\"2026-06-07\",\"impressions\":31673,\"clicks\":944,\"interactions\":1079,\"video_starts\":12824,\"spend_usd\":541.24,\"ad_id\":\"ad_124\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1860\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":343,\"reported_on\":\"2026-06-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1861\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":77,\"reported_on\":\"2026-06-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1861\",\"count\":77,\"reported_on\":\"2026-06-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_984\",\"numerator\":18,\"denominator\":300,\"window_days\":7,\"reported_on\":\"2026-06-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":541.24,\"qualifying_outcomes\":77,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.03,\"outcomes_per_100usd\":14.23,\"net_value\":2692.76,\"secondary_numerator\":18,\"secondary_denominator\":300,\"secondary_rate_pct\":6.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_395\",\"case_id\":\"case_151\",\"country\":\"US\",\"region\":\"Massachusetts\",\"audience\":\"Shoppers looking for Bose Coastal Collection stock\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_123\",\"deliveries\":[{\"delivery_id\":\"delivery_916\",\"scope_id\":\"scope_395\",\"delivery_date\":\"2026-05-26\",\"impressions\":58451,\"clicks\":1725,\"interactions\":2406,\"video_starts\":null,\"spend_usd\":676.55,\"ad_id\":\"ad_123\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1862\",\"event\":\"coastal_order_placed\",\"stage\":\"funnel\",\"count\":603,\"reported_on\":\"2026-05-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1863\",\"event\":\"retained_eligible_coastal_collection_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-06-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1863\",\"count\":154,\"reported_on\":\"2026-06-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_985\",\"numerator\":42,\"denominator\":600,\"window_days\":7,\"reported_on\":\"2026-06-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":fal"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_151"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_151"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "net_value",
+    "value_per_outcome_by_ad": {
+     "ad_124": 42
+    },
+    "case_id": "case_151"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 516,
+   "images": [],
+   "content": "{\"objective\":\"net_value\",\"budget_usd\":155.0,\"ranked_candidates\":[{\"ad_id\":\"ad_124\",\"scope_id\":\"scope_394\",\"scope_cap\":155.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"net_value\":2692.76,\"net_per_usd\":4.98,\"allocated_usd\":155.0}],\"rejected\":[{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_394\",\"reason\":\"secondary 9.0% fails <= 8.0\"},{\"ad_id\":\"ad_123\",\"scope_id\":\"scope_395\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_394\"},\"allocation_usd\":155}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "detail": "The primary metric is net contribution from retained Coastal Collection orders. The secondary limit is a return rate <= 8%. scope_394 is the only eligible scope. ad_124 meets the return rate limit (6%), while ad_123 fails (9%).",
+      "source_id": "case_151"
+     },
+     {
+      "source_id": "outcome-report_1861",
+      "detail": "Confirmed outcomes, secondary rates, and spend for ad_123 and ad_124 in scope_394. ad_124 has a net value per dollar of $4.98."
+     },
+     {
+      "source_id": "secondary-report_984",
+      "detail": "Return rate of 6% for ad_124."
+     },
+     {
+      "detail": "Return rate of 9% for ad_123.",
+      "source_id": "secondary-report_983"
+     }
+    ],
+    "rationale": "Fund ad_124 with the full $155 in New York (scope_394). It is the only eligible creative that meets the 8% maximum return rate limit (at 6.00%). The alternative, ad_123, has a 9.00% return rate, exceeding the limit. No other ads were eligible for this scope.",
+    "creative_recommendations": [],
+    "comparisons": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_124",
+      "allocation_usd": 155,
+      "scope_id": "scope_394"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_124",
+      "allocation_usd": 155,
+      "scope_id": "scope_394"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "The primary metric is net contribution from retained Coastal Collection orders. The secondary limit is a return rate <= 8%. scope_394 is the only eligible scope. ad_124 meets the return rate limit (6%), while ad_123 fails (9%).",
+      "source_id": "case_151"
+     },
+     {
+      "source_id": "outcome-report_1861",
+      "detail": "Confirmed outcomes, secondary rates, and spend for ad_123 and ad_124 in scope_394. ad_124 has a net value per dollar of $4.98."
+     },
+     {
+      "source_id": "secondary-report_984",
+      "detail": "Return rate of 6% for ad_124."
+     },
+     {
+      "detail": "Return rate of 9% for ad_123.",
+      "source_id": "secondary-report_983"
+     }
+    ],
+    "rationale": "Fund ad_124 with the full $155 in New York (scope_394). It is the only eligible creative that meets the 8% maximum return rate limit (at 6.00%). The alternative, ad_123, has a 9.00% return rate, exceeding the limit. No other ads were eligible for this scope."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_151",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_394\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_394\"},\"spend_usd\":541.24,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":4162.76,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_394\"},\"spend_usd\":541.24,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":2692.76,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"The primary metric is net contribution from retained Coastal Collection orders. The secondary limit is a return rate <= 8%. scope_394 is the only eligible scope. ad_124 meets the return rate limit (6%), while ad_123 fails (9%).\",\"source_id\":\"case_151\"},{\"source_id\":\"outcome-report_1861\",\"detail\":\"Confirmed outcomes, secondary rates, and spend for ad_123 and ad_124 in scope_394. ad_124 has a net value per dollar of $4.98.\"},{\"source_id\":\"secondary-report_984\",\"detail\":\"Return rate of 6% for ad_124.\"},{\"detail\":\"Return rate of 9% for ad_123.\",\"source_id\":\"secondary-report_983\"}]",
+  "rationale": "Fund ad_124 with the full $155 in New York (scope_394). It is the only eligible creative that meets the 8% maximum return rate limit (at 6.00%). The alternative, ad_123, has a 9.00% return rate, exceeding the limit. No other ads were eligible for this scope."
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "case_id": "case_133",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_133"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4466,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_133\",\"campaign_id\":\"campaign_12\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2031 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.\",\"as_of\":\"2026-01-17\",\"decision_deadline\":\"2026-01-21\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"brief\":{\"source_id\":\"brief:ramp\",\"text\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1129\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1130\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1131\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_160\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_161\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"See Details\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_54\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_55\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media_path\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_56\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_133"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6002,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1129\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_2031\",\"scope_id\":\"scope_1129\",\"delivery_date\":\"2025-12-16\",\"impressions\":20856,\"clicks\":375,\"interactions\":882,\"video_starts\":null,\"spend_usd\":260.88,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4267\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":78,\"reported_on\":\"2025-12-17\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2025-12-10 through 2025-12-16.\"},{\"report_id\":\"outcome-report_4268\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":1452,\"reported_on\":\"2025-12-17\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":260.88,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1130\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_2028\",\"scope_id\":\"scope_1130\",\"delivery_date\":\"2026-01-06\",\"impressions\":20466,\"clicks\":246,\"interactions\":363,\"video_starts\":null,\"spend_usd\":276.24,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4266\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":246,\"reported_on\":\"2026-01-07\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2025-12-31 through 2026-01-06.\"},{\"report_id\":\"outcome-report_4260\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":114,\"reported_on\":\"2026-01-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4261\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-01-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4261\",\"count\":60,\"reported_on\":\"2026-01-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2089\",\"numerator\":21,\"denominator\":114,\"window_days\":3,\"reported_on\":\"2026-01-12\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":276.24,\"qualifying_outcomes\":60,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.6,\"outcomes_per_100usd\":21.72,\"net_value\":null,\"secondary_numerator\":21,\"secondary_denominator\":114,\"secondary_rate_pct\":18.42,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_55\",\"deliveries\":[{\"delivery_id\":\"delivery_2029\",\"scope_id\":\"scope_1130\",\"delivery_date\":\"2026-01-06\",\"impressions\":22527,\"clicks\":578,\"interactions\":710,\"video_starts\":null,\"spend_usd\":276.24,\"ad_id\":\"ad_55\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4262\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":102,\"reported_on\":\"2026-01-07\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4263\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":48,\"reported_on\":\"2026-01-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4263\",\"count\":48,\"reported_on\":\"2026-01-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_209"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_133"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_133"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_133",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 641,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1130\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.6,\"allocated_usd\":130.0},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1130\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.75,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1129\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1131\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_133",
+    "record_id": "delivery_2031"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1483,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2031\",\"scope_id\":\"scope_1129\",\"delivery_date\":\"2025-12-16\",\"impressions\":20856,\"clicks\":375,\"interactions\":882,\"video_starts\":null,\"spend_usd\":260.88,\"ad_id\":\"ad_54\"}],\"scope\":[{\"scope_id\":\"scope_1129\",\"case_id\":\"case_133\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Operations teams reviewing bills from supported AI providers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_54\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4267\",\"delivery_id\":\"delivery_2031\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":78,\"reported_on\":\"2025-12-17\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2025-12-10 through 2025-12-16.\"},{\"report_id\":\"outcome-report_4268\",\"delivery_id\":\"delivery_2031\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":1452,\"reported_on\":\"2025-12-17\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "allocation_usd": 130,
+      "scope_id": "scope_1130"
+     }
+    ],
+    "parcel_id": null,
+    "comparisons": [],
+    "rationale": "Delivery 2031 (`scope_1129`) measures engaged sessions rather than attended qualified demos and has unavailable primary status, so it is not a usable benchmark. In eligible `scope_1130`, allocate the USD 130 budget entirely to ad_54, which achieved a lower cost per attended demo ($4.60) than ad_55 ($5.75) while both met the <=20% no-show secondary limit.",
+    "evidence_refs": [
+     {
+      "detail": "Case context and budget for case_133",
+      "source_id": "case_133"
+     },
+     {
+      "detail": "Scope 1130 is eligible with a max spend of USD 130.0",
+      "source_id": "scope_1130"
+     },
+     {
+      "source_id": "outcome-report_4261",
+      "detail": "Ad 54 delivery 2028 confirmed primary outcomes (60 demos) and secondary rate 18.42% meeting the <=20% limit"
+     },
+     {
+      "source_id": "outcome-report_4263",
+      "detail": "Ad 55 delivery 2029 confirmed primary outcomes (48 demos) and secondary rate 15.69% meeting the limit"
+     },
+     {
+      "source_id": "delivery_2031",
+      "detail": "Reference extract delivery 2031 (ad 54 in scope 1129) lacks qualifying primary outcome data (unavailable status), so it does not provide a usable performance benchmark for attended qualified demos"
+     }
+    ],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "allocation_usd": 130,
+      "scope_id": "scope_1130"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context and budget for case_133",
+      "source_id": "case_133"
+     },
+     {
+      "detail": "Scope 1130 is eligible with a max spend of USD 130.0",
+      "source_id": "scope_1130"
+     },
+     {
+      "source_id": "outcome-report_4261",
+      "detail": "Ad 54 delivery 2028 confirmed primary outcomes (60 demos) and secondary rate 18.42% meeting the <=20% limit"
+     },
+     {
+      "source_id": "outcome-report_4263",
+      "detail": "Ad 55 delivery 2029 confirmed primary outcomes (48 demos) and secondary rate 15.69% meeting the limit"
+     },
+     {
+      "source_id": "delivery_2031",
+      "detail": "Reference extract delivery 2031 (ad 54 in scope 1129) lacks qualifying primary outcome data (unavailable status), so it does not provide a usable performance benchmark for attended qualified demos"
+     }
+    ],
+    "rationale": "Delivery 2031 (`scope_1129`) measures engaged sessions rather than attended qualified demos and has unavailable primary status, so it is not a usable benchmark. In eligible `scope_1130`, allocate the USD 130 budget entirely to ad_54, which achieved a lower cost per attended demo ($4.60) than ad_55 ($5.75) while both met the <=20% no-show secondary limit.",
+    "parcel_id": null
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_133",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.42,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":15.69,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and budget for case_133\",\"source_id\":\"case_133\"},{\"detail\":\"Scope 1130 is eligible with a max spend of USD 130.0\",\"source_id\":\"scope_1130\"},{\"source_id\":\"outcome-report_4261\",\"detail\":\"Ad 54 delivery 2028 confirmed primary outcomes (60 demos) and secondary rate 18.42% meeting the <=20% limit\"},{\"source_id\":\"outcome-report_4263\",\"detail\":\"Ad 55 delivery 2029 confirmed primary outcomes (48 demos) and secondary rate 15.69% meeting the limit\"},{\"source_id\":\"delivery_2031\",\"detail\":\"Reference extract delivery 2031 (ad 54 in scope 1129) lacks qualifying primary outcome data (unavailable status), so it does not provide a usable performance benchmark for attended qualified demos\"}]",
+  "rationale": "Delivery 2031 (`scope_1129`) measures engaged sessions rather than attended qualified demos and has unavailable primary status, so it is not a usable benchmark. In eligible `scope_1130`, allocate the USD 130 budget entirely to ad_54, which achieved a lower cost per attended demo ($4.60) than ad_55 ($5.75) while both met the <=20% no-show secondary limit."
+ }
+}

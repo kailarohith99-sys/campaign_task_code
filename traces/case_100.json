@@ -1,0 +1,375 @@
+{
+ "case_id": "case_100",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4310,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_100\",\"campaign_id\":\"campaign_27\",\"question\":\"How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-05\",\"decision_deadline\":\"2026-05-09\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:hersheys\",\"text\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1383\",\"case_id\":\"case_100\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1384\",\"case_id\":\"case_100\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ads\":[{\"ad_id\":\"ad_127\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_128\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-6s-1071196952278470.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_129\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-6s-1071196952278470.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_130\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_183\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Look for the Affogato Creme Bar in your retailer’s current stock.\\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_208\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4794,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1383\",\"case_id\":\"case_100\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_127\",\"deliveries\":[{\"delivery_id\":\"delivery_2378\",\"scope_id\":\"scope_1383\",\"delivery_date\":\"2026-04-24\",\"impressions\":38057,\"clicks\":2068,\"interactions\":2890,\"video_starts\":12341,\"spend_usd\":661.71,\"ad_id\":\"ad_127\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4991\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":815,\"reported_on\":\"2026-04-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4992\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4992\",\"count\":140,\"reported_on\":\"2026-04-29\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2389\",\"numerator\":65,\"denominator\":815,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_496\",\"scope_id\":\"scope_1383\",\"ad_id\":\"ad_127\",\"max_spend_usd\":160.0,\"remaining_capacity\":null,\"effective_on\":\"2026-05-10\",\"reported_on\":\"2026-05-05\",\"reason\":\"Next allocation window after the current booking closes.\"},\"summary\":{\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.73,\"outcomes_per_100usd\":21.16,\"net_value\":null,\"secondary_numerator\":65,\"secondary_denominator\":815,\"secondary_rate_pct\":7.98,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_129\",\"deliveries\":[{\"delivery_id\":\"delivery_2380\",\"scope_id\":\"scope_1383\",\"delivery_date\":\"2026-04-24\",\"impressions\":47478,\"clicks\":1532,\"interactions\":2127,\"video_starts\":12481,\"spend_usd\":661.71,\"ad_id\":\"ad_129\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4995\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":508,\"reported_on\":\"2026-04-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4996\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4996\",\"count\":196,\"reported_on\":\"2026-04-29\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2391\",\"numerator\":78,\"denominator\":507,\"window_days\":3,\"reported_on\":\"2026-04-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.38,\"outcomes_per_100usd\":29.62,\"net_value\":null,\"secondary_numerator\":78,\"secondary_denominator\":507,\"secondary_rate_pct\":15.38,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1384\",\"case_id\":\"case_100\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"tablet\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_128\",\"deliveries\":[{\"delivery_id\":\"delivery_2379\",\"scope_id\":\"scope_1384\",\"delivery_date\":\"2026-04-24\",\"impressions\":52254,\"clicks\":2422,\"interactions\":3049,\"video_starts\":19740,\"spend_usd\":661.71,\"ad_id\":\"ad_128\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4993\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":840,\"reported_on\":\"2026-04-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4994\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4994\",\"coun"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_100",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 607,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1383\",\"scope_cap\":160.0,\"ad_limit_usd\":160.0,\"ad_limit_id\":\"ad-limit_496\",\"cost_per_outcome\":4.73,\"allocated_usd\":160.0},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1384\",\"scope_cap\":160.0,\"ad_limit_usd\":90.0,\"ad_limit_id\":\"ad-limit_495\",\"cost_per_outcome\":7.27,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_129\",\"scope_id\":\"scope_1383\",\"reason\":\"secondary 15.38% fails <= 10.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "get_peer_evidence",
+   "args": {
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "get_peer_evidence",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_100",
+    "record_id": "scope_1383"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 309,
+   "images": [],
+   "content": "{\"records\":[{\"scope_id\":\"scope_1383\",\"case_id\":\"case_100\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Shoppers browsing both featured Creme Bar flavors\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":160.0}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ad_127",
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 314,
+   "images": [],
+   "content": "{\"records\":[{\"ad_id\":\"ad_127\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_4992",
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 233,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_4992\",\"delivery_id\":\"delivery_2378\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":140,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "secondary-report_2389",
+    "case_id": "case_100"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 217,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_2389\",\"delivery_id\":\"delivery_2378\",\"metric\":\"featured_bar_substitution_rate\",\"numerator\":65,\"denominator\":815,\"window_days\":3,\"reported_on\":\"2026-04-29\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "value_per_outcome_by_ad": {},
+    "allocations": [
+     {
+      "scope_id": "scope_1383",
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_127"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_100",
+      "detail": "Case context and scope definitions for case_100"
+     },
+     {
+      "source_id": "delivery_2378",
+      "detail": "Performance data for scope_1383 and ad_127 showing $4.73 cost per outcome and 7.98% substitution rate meeting the <10% limit"
+     },
+     {
+      "detail": "Outcome report 4992 confirming 140 retained orders for ad_127",
+      "source_id": "outcome-report_4992"
+     },
+     {
+      "detail": "Secondary report 2389 confirming 7.98% substitution rate for ad_127",
+      "source_id": "secondary-report_2389"
+     },
+     {
+      "detail": "Ad limit 496 for ad_127 in scope_1383 with max spend $160.0",
+      "source_id": "ad-limit_496"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "decision_rule": "Switch if the isolated first-flavor shot improves cost per retained order containing a Creme Bar and the substitution rate remains at or below 10.0% after both arms settle.",
+      "arms": [
+       "current ad",
+       "isolated first-flavor shot"
+      ],
+      "varied": [
+       "isolated first-flavor shot"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "finding": "The proposed creative comparison is awaiting approval and should not affect today's spend.",
+      "estimated_cost_usd": 0
+     }
+    ],
+    "rationale": "Allocate the full $160 budget to ad_127 in scope_1383 (Northeast), which achieves a cost per retained order of $4.73 and a substitution rate of 7.98% (meeting the <10.0% limit). Ad_129 in the Northeast fails the substitution limit at 15.38%, and ad_128 in the Midwest has a higher cost of $7.27. The proposed creative comparison is awaiting approval and does not affect today's spend.",
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1383",
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_127"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "decision_rule": "Switch if the isolated first-flavor shot improves cost per retained order containing a Creme Bar and the substitution rate remains at or below 10.0% after both arms settle.",
+      "arms": [
+       "current ad",
+       "isolated first-flavor shot"
+      ],
+      "varied": [
+       "isolated first-flavor shot"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "finding": "The proposed creative comparison is awaiting approval and should not affect today's spend.",
+      "estimated_cost_usd": 0
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_100",
+      "detail": "Case context and scope definitions for case_100"
+     },
+     {
+      "source_id": "delivery_2378",
+      "detail": "Performance data for scope_1383 and ad_127 showing $4.73 cost per outcome and 7.98% substitution rate meeting the <10% limit"
+     },
+     {
+      "detail": "Outcome report 4992 confirming 140 retained orders for ad_127",
+      "source_id": "outcome-report_4992"
+     },
+     {
+      "detail": "Secondary report 2389 confirming 7.98% substitution rate for ad_127",
+      "source_id": "secondary-report_2389"
+     },
+     {
+      "detail": "Ad limit 496 for ad_127 in scope_1383 with max spend $160.0",
+      "source_id": "ad-limit_496"
+     }
+    ],
+    "rationale": "Allocate the full $160 budget to ad_127 in scope_1383 (Northeast), which achieves a cost per retained order of $4.73 and a substitution rate of 7.98% (meeting the <10.0% limit). Ad_129 in the Northeast fails the substitution limit at 15.38%, and ad_128 in the Midwest has a higher cost of $7.27. The proposed creative comparison is awaiting approval and does not affect today's spend.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": [
+    "comparison held_fixed must be a list of strings"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_1383",
+      "ad_variant_id": "ad_127"
+     }
+    ],
+    "rationale": "Allocate the full $160 budget to ad_127 in scope_1383 (Northeast), which achieves a cost per retained order of $4.73 and a substitution rate of 7.98% (meeting the <10.0% limit). Ad_129 in the Northeast fails the substitution limit at 15.38%, and ad_128 in the Midwest has a higher cost of $7.27. The proposed creative comparison is awaiting approval and does not affect today's spend.",
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "fits_budget": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy/CTA",
+       "spend per arm"
+      ],
+      "status": "proposed",
+      "arms": [
+       "current ad",
+       "isolated first-flavor shot"
+      ],
+      "estimated_cost_usd": 0,
+      "fits_deadline": true,
+      "varied": [
+       "isolated first-flavor shot"
+      ],
+      "decision_rule": "Switch if the isolated first-flavor shot improves cost per retained order containing a Creme Bar and the substitution rate remains at or below 10.0% after both arms settle.",
+      "finding": "The proposed creative comparison is awaiting approval and should not affect today's spend."
+     }
+    ],
+    "value_per_outcome_by_ad": {},
+    "evidence_refs": [
+     {
+      "detail": "Case context and scope definitions for case_100",
+      "source_id": "case_100"
+     },
+     {
+      "source_id": "delivery_2378",
+      "detail": "Performance data for scope_1383 and ad_127 showing $4.73 cost per outcome and 7.98% substitution rate meeting the <10% limit"
+     },
+     {
+      "source_id": "outcome-report_4992",
+      "detail": "Outcome report 4992 confirming 140 retained orders for ad_127"
+     },
+     {
+      "source_id": "secondary-report_2389",
+      "detail": "Secondary report 2389 confirming 7.98% substitution rate for ad_127"
+     },
+     {
+      "detail": "Ad limit 496 for ad_127 in scope_1383 with max spend $160.0",
+      "source_id": "ad-limit_496"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_1383",
+      "ad_variant_id": "ad_127"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "fits_budget": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy/CTA",
+       "spend per arm"
+      ],
+      "status": "proposed",
+      "arms": [
+       "current ad",
+       "isolated first-flavor shot"
+      ],
+      "estimated_cost_usd": 0,
+      "fits_deadline": true,
+      "varied": [
+       "isolated first-flavor shot"
+      ],
+      "decision_rule": "Switch if the isolated first-flavor shot improves cost per retained order containing a Creme Bar and the substitution rate remains at or below 10.0% after both arms settle.",
+      "finding": "The proposed creative comparison is awaiting approval and should not affect today's spend."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and scope definitions for case_100",
+      "source_id": "case_100"
+     },
+     {
+      "source_id": "delivery_2378",
+      "detail": "Performance data for scope_1383 and ad_127 showing $4.73 cost per outcome and 7.98% substitution rate meeting the <10% limit"
+     },
+     {
+      "source_id": "outcome-report_4992",
+      "detail": "Outcome report 4992 confirming 140 retained orders for ad_127"
+     },
+     {
+      "source_id": "secondary-report_2389",
+      "detail": "Secondary report 2389 confirming 7.98% substitution rate for ad_127"
+     },
+     {
+      "detail": "Ad limit 496 for ad_127 in scope_1383 with max spend $160.0",
+      "source_id": "ad-limit_496"
+     }
+    ],
+    "rationale": "Allocate the full $160 budget to ad_127 in scope_1383 (Northeast), which achieves a cost per retained order of $4.73 and a substitution rate of 7.98% (meeting the <10.0% limit). Ad_129 in the Northeast fails the substitution limit at 15.38%, and ad_128 in the Midwest has a higher cost of $7.27. The proposed creative comparison is awaiting approval and does not affect today's spend.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_100",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.73,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.98,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.38,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.27,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.62,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"fits_budget\":true,\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy/CTA\",\"spend per arm\"],\"status\":\"proposed\",\"arms\":[\"current ad\",\"isolated first-flavor shot\"],\"estimated_cost_usd\":0,\"fits_deadline\":true,\"varied\":[\"isolated first-flavor shot\"],\"decision_rule\":\"Switch if the isolated first-flavor shot improves cost per retained order containing a Creme Bar and the substitution rate remains at or below 10.0% after both arms settle.\",\"finding\":\"The proposed creative comparison is awaiting approval and should not affect today's spend.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and scope definitions for case_100\",\"source_id\":\"case_100\"},{\"source_id\":\"delivery_2378\",\"detail\":\"Performance data for scope_1383 and ad_127 showing $4.73 cost per outcome and 7.98% substitution rate meeting the <10% limit\"},{\"source_id\":\"outcome-report_4992\",\"detail\":\"Outcome report 4992 confirming 140 retained orders for ad_127\"},{\"source_id\":\"secondary-report_2389\",\"detail\":\"Secondary report 2389 confirming 7.98% substitution rate for ad_127\"},{\"detail\":\"Ad limit 496 for ad_127 in scope_1383 with max spend $160.0\",\"source_id\":\"ad-limit_496\"}]",
+  "rationale": "Allocate the full $160 budget to ad_127 in scope_1383 (Northeast), which achieves a cost per retained order of $4.73 and a substitution rate of 7.98% (meeting the <10.0% limit). Ad_129 in the Northeast fails the substitution limit at 15.38%, and ad_128 in the Midwest has a higher cost of $7.27. The proposed creative comparison is awaiting approval and does not affect today's spend."
+ }
+}

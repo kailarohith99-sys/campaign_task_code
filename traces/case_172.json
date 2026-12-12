@@ -1,0 +1,172 @@
+{
+ "case_id": "case_172",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_172"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4629,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_172\",\"campaign_id\":\"campaign_17\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for attended eligible Kangoo E-Tech test drives. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.\",\"as_of\":\"2026-04-22\",\"decision_deadline\":\"2026-04-26\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"dealer_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":18.0},\"brief\":{\"source_id\":\"brief:renault\",\"text\":\"# Renault · Get small fleets to a Kangoo test drive\\n\\n- **Campaign ID** `campaign_17`\\n\\n## What the campaign is about\\n\\nGet owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended eligible test drive.\\n- **Qualifying outcome** One attended test drive in the featured trim per eligible business.\\n\\n## Budget\\n\\n- **Total budget** USD 810.\\n- **Testing allowance** Up to USD 420 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release.\\n\"},\"scopes\":[{\"scope_id\":\"scope_406\",\"case_id\":\"case_172\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":155.0},{\"scope_id\":\"scope_407\",\"case_id\":\"case_172\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_168\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"Learn More\",\"media_path\":\"media/renault/discover-kangoo-28046608111677272.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Renault\"},{\"ad_id\":\"ad_169\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"See Details\",\"media_path\":\"media/renault/discover-kangoo-28046608111677272.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Renault\"},{\"ad_id\":\"ad_75\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"cta\":\"Learn More\",\"media_path\":\"media/renault/discover-kangoo-28046608111677272.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Renault\"},{\"ad_id\":\"ad_76\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"cta\":\"Book Now\",\"media_path\":\"media/renault/kangoo-electric-test-drive-958576530566999.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Renault\"},{\"ad_id\":\"ad_77\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"cta\":\"Book Now\",\"media_path\":\"media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg\",\"ad_source\":\"peer\",\"brand\":\"Ford Pro UK\"},{\"ad_id\":\"ad_78\",\"campaign_id\":\"campaign_17\",\"ad_copy\":\"The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out mo"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_172"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4857,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_406\",\"case_id\":\"case_172\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":155.0},\"ads\":[{\"ad_id\":\"ad_75\",\"deliveries\":[{\"delivery_id\":\"delivery_932\",\"scope_id\":\"scope_406\",\"delivery_date\":\"2026-04-09\",\"impressions\":37873,\"clicks\":735,\"interactions\":856,\"video_starts\":null,\"spend_usd\":448.88,\"ad_id\":\"ad_75\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1899\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":244,\"reported_on\":\"2026-04-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1903\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-04-21\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"},{\"report_id\":\"outcome-report_1906\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-04-22\",\"settles_on\":null,\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1903\",\"count\":0,\"reported_on\":\"2026-04-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1001\",\"numerator\":38,\"denominator\":244,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":448.88,\"qualifying_outcomes\":0,\"primary_status\":\"confirmed\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":0.0,\"net_value\":null,\"secondary_numerator\":38,\"secondary_denominator\":244,\"secondary_rate_pct\":15.57,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_76\",\"deliveries\":[{\"delivery_id\":\"delivery_933\",\"scope_id\":\"scope_406\",\"delivery_date\":\"2026-04-09\",\"impressions\":41966,\"clicks\":1611,\"interactions\":1786,\"video_starts\":null,\"spend_usd\":533.04,\"ad_id\":\"ad_76\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1900\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":452,\"reported_on\":\"2026-04-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1901\",\"event\":\"attended_eligible_kangoo_e_tech_test_drive\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2026-04-17\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1901\",\"count\":44,\"reported_on\":\"2026-04-17\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1002\",\"numerator\":72,\"denominator\":452,\"window_days\":3,\"reported_on\":\"2026-04-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_88\",\"scope_id\":\"scope_406\",\"ad_id\":\"ad_76\",\"max_spend_usd\":77.0,\"remaining_capacity\":null,\"effective_on\":\"2026-04-21\",\"reported_on\":\"2026-04-21\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":533.04,\"qualifying_outcomes\":44,\"primary_status\":\"confirmed\",\"cost_per_outcome\":12.11,\"outcomes_per_100usd\":8.25,\"net_value\":null,\"secondary_numerator\":72,\"secondary_denominator\":452,\"secondary_rate_pct\":15.93,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_407\",\"case_id\":\"case_172\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Local tradespeople browsing electric vans for their next lease\",\"platform\":\"Instagram\",\"channel\":\"instagram_stories\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_75\",\"deliveries\":[{\"delivery_id\":\"delivery_934\",\"scope_id\":\"scope_407\",\"delivery_date\":\"2026-03-31\",\"impressions\":23534,\"clicks\":500,\"interactions\":579,\"video_starts\":null,\"spend_usd\":224.44,\"ad_id\":\"ad_75\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1904\",\"event\":\"test_drive_booked\",\"stage\":\"funnel\",\"count\":175,\"reported_on\":\"2026-04-03\",\"settl"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_172"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_172"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_172",
+    "only_scopes": [
+     "scope_406"
+    ],
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 509,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":155.0,\"ranked_candidates\":[{\"ad_id\":\"ad_76\",\"scope_id\":\"scope_406\",\"scope_cap\":155.0,\"ad_limit_usd\":77.0,\"ad_limit_id\":\"ad-limit_88\",\"cost_per_outcome\":12.11,\"allocated_usd\":77.0}],\"rejected\":[{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_406\",\"reason\":\"zero confirmed outcomes\"},{\"ad_id\":\"ad_75\",\"scope_id\":\"scope_407\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":78}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_172",
+      "detail": "case_172 request and campaign context."
+     },
+     {
+      "source_id": "scope_406",
+      "detail": "scope_406 is the only eligible scope for this campaign."
+     },
+     {
+      "source_id": "outcome-report_1901",
+      "detail": "ad_76 performance (44 outcomes) and adherence to the 18% no-show rate limit."
+     },
+     {
+      "source_id": "outcome-report_1903",
+      "detail": "ad_75 performance (0 outcomes) in scope_406."
+     },
+     {
+      "source_id": "ad-limit_88",
+      "detail": "ad-limit_88 limits ad_76 spend to $77 in scope_406."
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "Ad_75 has zero confirmed outcomes and a settled cohort, meeting the account note criteria for a follow-up creative test.",
+      "ad_variant_id": "ad_75",
+      "element": "full creative",
+      "proposed_change": "Retire ad_75 for this audience and initiate a new test with updated messaging emphasizing fleet-specific benefits.",
+      "source_id": "outcome-report_1903"
+     }
+    ],
+    "comparisons": [],
+    "allocations": [
+     {
+      "allocation_usd": 77,
+      "scope_id": "scope_406",
+      "ad_variant_id": "ad_76"
+     }
+    ],
+    "rationale": "Ad_76 is the only performer in the eligible scope, with a cost per attended test drive of $12.11 and a 15.93% no-show rate, well within the 18% limit. Ad_75 generated zero confirmed outcomes, fulfilling the requirement to test a follow-up creative. I am allocating the remaining $77 ad-limit for ad_76 in scope_406. The remaining $78 of the $155 budget is unallocated as no other ads qualified for funding."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 77,
+      "scope_id": "scope_406",
+      "ad_variant_id": "ad_76"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "Ad_75 has zero confirmed outcomes and a settled cohort, meeting the account note criteria for a follow-up creative test.",
+      "ad_variant_id": "ad_75",
+      "element": "full creative",
+      "proposed_change": "Retire ad_75 for this audience and initiate a new test with updated messaging emphasizing fleet-specific benefits.",
+      "source_id": "outcome-report_1903"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_172",
+      "detail": "case_172 request and campaign context."
+     },
+     {
+      "source_id": "scope_406",
+      "detail": "scope_406 is the only eligible scope for this campaign."
+     },
+     {
+      "source_id": "outcome-report_1901",
+      "detail": "ad_76 performance (44 outcomes) and adherence to the 18% no-show rate limit."
+     },
+     {
+      "source_id": "outcome-report_1903",
+      "detail": "ad_75 performance (0 outcomes) in scope_406."
+     },
+     {
+      "source_id": "ad-limit_88",
+      "detail": "ad-limit_88 limits ad_76 spend to $77 in scope_406."
+     }
+    ],
+    "rationale": "Ad_76 is the only performer in the eligible scope, with a cost per attended test drive of $12.11 and a 15.93% no-show rate, well within the 18% limit. Ad_75 generated zero confirmed outcomes, fulfilling the requirement to test a follow-up creative. I am allocating the remaining $77 ad-limit for ad_76 in scope_406. The remaining $78 of the $155 budget is unallocated as no other ads qualified for funding."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_172",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": 78,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":448.88,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"unavailable\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.57,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":533.04,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":12.11,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.93,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"Ad_75 has zero confirmed outcomes and a settled cohort, meeting the account note criteria for a follow-up creative test.\",\"ad_variant_id\":\"ad_75\",\"element\":\"full creative\",\"proposed_change\":\"Retire ad_75 for this audience and initiate a new test with updated messaging emphasizing fleet-specific benefits.\",\"source_id\":\"outcome-report_1903\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_172\",\"detail\":\"case_172 request and campaign context.\"},{\"source_id\":\"scope_406\",\"detail\":\"scope_406 is the only eligible scope for this campaign.\"},{\"source_id\":\"outcome-report_1901\",\"detail\":\"ad_76 performance (44 outcomes) and adherence to the 18% no-show rate limit.\"},{\"source_id\":\"outcome-report_1903\",\"detail\":\"ad_75 performance (0 outcomes) in scope_406.\"},{\"source_id\":\"ad-limit_88\",\"detail\":\"ad-limit_88 limits ad_76 spend to $77 in scope_406.\"}]",
+  "rationale": "Ad_76 is the only performer in the eligible scope, with a cost per attended test drive of $12.11 and a 15.93% no-show rate, well within the 18% limit. Ad_75 generated zero confirmed outcomes, fulfilling the requirement to test a follow-up creative. I am allocating the remaining $77 ad-limit for ad_76 in scope_406. The remaining $78 of the $155 budget is unallocated as no other ads qualified for funding."
+ }
+}

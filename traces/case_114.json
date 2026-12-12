@@ -1,0 +1,228 @@
+{
+ "case_id": "case_114",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_114"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3873,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_114\",\"campaign_id\":\"campaign_18\",\"question\":\"Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-01\",\"decision_deadline\":\"2026-07-05\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:amazon\",\"text\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_372\",\"case_id\":\"case_114\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New grocery customers who opened the delivery postcode checker\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":160.0}],\"ads\":[{\"ad_id\":\"ad_170\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_220\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_221\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_81\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_82\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_83\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_84\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_114"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3033,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_372\",\"case_id\":\"case_114\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New grocery customers who opened the delivery postcode checker\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_81\",\"deliveries\":[{\"delivery_id\":\"delivery_880\",\"scope_id\":\"scope_372\",\"delivery_date\":\"2026-06-20\",\"impressions\":8027,\"clicks\":139,\"interactions\":216,\"video_starts\":2347,\"spend_usd\":114.08,\"ad_id\":\"ad_81\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1779\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":76,\"reported_on\":\"2026-06-21\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1783\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-07-01\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1783\",\"count\":21,\"reported_on\":\"2026-07-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_949\",\"numerator\":6,\"denominator\":76,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":114.08,\"qualifying_outcomes\":21,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.43,\"outcomes_per_100usd\":18.41,\"net_value\":null,\"secondary_numerator\":6,\"secondary_denominator\":76,\"secondary_rate_pct\":7.89,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_82\",\"deliveries\":[{\"delivery_id\":\"delivery_881\",\"scope_id\":\"scope_372\",\"delivery_date\":\"2026-06-20\",\"impressions\":11054,\"clicks\":307,\"interactions\":406,\"video_starts\":2919,\"spend_usd\":114.08,\"ad_id\":\"ad_82\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1780\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":93,\"reported_on\":\"2026-06-22\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1781\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1781\",\"count\":12,\"reported_on\":\"2026-06-24\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_950\",\"numerator\":7,\"denominator\":93,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_80\",\"scope_id\":\"scope_372\",\"ad_id\":\"ad_82\",\"max_spend_usd\":80.0,\"remaining_capacity\":null,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":114.08,\"qualifying_outcomes\":12,\"primary_status\":\"confirmed\",\"cost_per_outcome\":9.51,\"outcomes_per_100usd\":10.52,\"net_value\":null,\"secondary_numerator\":7,\"secondary_denominator\":93,\"secondary_rate_pct\":7.53,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_114"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_114"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_114",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 505,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_372\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.43,\"allocated_usd\":160.0},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_372\",\"scope_cap\":160.0,\"ad_limit_usd\":80.0,\"ad_limit_id\":\"ad-limit_80\",\"cost_per_outcome\":9.51,\"allocated_usd\":0.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_114",
+    "record_id": "outcome-report_1783"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 283,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1783\",\"delivery_id\":\"delivery_880\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-07-01\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_114",
+    "record_id": "secondary-report_949"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 200,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_949\",\"delivery_id\":\"delivery_880\",\"metric\":\"substitution_rate\",\"numerator\":6,\"denominator\":76,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_114",
+    "record_id": "secondary-report_950"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 200,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_950\",\"delivery_id\":\"delivery_881\",\"metric\":\"substitution_rate\",\"numerator\":7,\"denominator\":93,\"window_days\":3,\"reported_on\":\"2026-06-24\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_114",
+    "record_id": "outcome-report_1781"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 231,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1781\",\"delivery_id\":\"delivery_881\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":12,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_114",
+    "record_id": "ad-limit_80"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 241,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_80\",\"scope_id\":\"scope_372\",\"ad_id\":\"ad_82\",\"max_spend_usd\":80.0,\"remaining_capacity\":null,\"effective_on\":\"2026-06-30\",\"reported_on\":\"2026-06-30\",\"reason\":\"Current approved ceiling for this delivery line.\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:amazon",
+      "detail": "Campaign brief for Amazon campaign_18 specifying Atlanta and Chicago scopes, budget, and success criteria."
+     },
+     {
+      "source_id": "case_114",
+      "detail": "Case context for case_114 including budget $160, objective cost_per_outcome, and secondary limit substitution_rate <= 10.0%."
+     },
+     {
+      "detail": "Performance metrics for ad_81 in scope_372 showing 21 confirmed qualifying outcomes, $5.43 cost per outcome, and 7.89% substitution rate (6/76), meeting the limit.",
+      "source_id": "outcome-report_1783"
+     },
+     {
+      "detail": "Substitution rate report for ad_81 showing 7.89% (6/76 numerator/denominator).",
+      "source_id": "secondary-report_949"
+     },
+     {
+      "detail": "Performance metrics for ad_82 in scope_372 showing 12 confirmed outcomes, $9.51 cost per outcome, and 7.53% substitution rate.",
+      "source_id": "outcome-report_1781"
+     },
+     {
+      "source_id": "ad-limit_80",
+      "detail": "Ad limit for ad_82 setting max spend to $80.00."
+     }
+    ],
+    "value_per_outcome_by_ad": {},
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_372",
+      "ad_variant_id": "ad_81"
+     }
+    ],
+    "rationale": "Commit the final $160 to ad_81 in scope_372. Ad_81 achieves the lowest cost per fulfilled first grocery order at $5.43 with 21 confirmed outcomes and a 7.89% substitution rate (6/76), meeting the 10% substitution rate limit. Ad_82 is less efficient at $9.51 per outcome and is further constrained by an ad limit of $80.00. No budget remains unallocated."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_372",
+      "ad_variant_id": "ad_81"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:amazon",
+      "detail": "Campaign brief for Amazon campaign_18 specifying Atlanta and Chicago scopes, budget, and success criteria."
+     },
+     {
+      "source_id": "case_114",
+      "detail": "Case context for case_114 including budget $160, objective cost_per_outcome, and secondary limit substitution_rate <= 10.0%."
+     },
+     {
+      "detail": "Performance metrics for ad_81 in scope_372 showing 21 confirmed qualifying outcomes, $5.43 cost per outcome, and 7.89% substitution rate (6/76), meeting the limit.",
+      "source_id": "outcome-report_1783"
+     },
+     {
+      "detail": "Substitution rate report for ad_81 showing 7.89% (6/76 numerator/denominator).",
+      "source_id": "secondary-report_949"
+     },
+     {
+      "detail": "Performance metrics for ad_82 in scope_372 showing 12 confirmed outcomes, $9.51 cost per outcome, and 7.53% substitution rate.",
+      "source_id": "outcome-report_1781"
+     },
+     {
+      "source_id": "ad-limit_80",
+      "detail": "Ad limit for ad_82 setting max spend to $80.00."
+     }
+    ],
+    "rationale": "Commit the final $160 to ad_81 in scope_372. Ad_81 achieves the lowest cost per fulfilled first grocery order at $5.43 with 21 confirmed outcomes and a 7.89% substitution rate (6/76), meeting the 10% substitution rate limit. Ad_82 is less efficient at $9.51 per outcome and is further constrained by an ad limit of $80.00. No budget remains unallocated.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_114",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"spend_usd\":114.08,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.43,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_372\"},\"spend_usd\":114.08,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"brief:amazon\",\"detail\":\"Campaign brief for Amazon campaign_18 specifying Atlanta and Chicago scopes, budget, and success criteria.\"},{\"source_id\":\"case_114\",\"detail\":\"Case context for case_114 including budget $160, objective cost_per_outcome, and secondary limit substitution_rate <= 10.0%.\"},{\"detail\":\"Performance metrics for ad_81 in scope_372 showing 21 confirmed qualifying outcomes, $5.43 cost per outcome, and 7.89% substitution rate (6/76), meeting the limit.\",\"source_id\":\"outcome-report_1783\"},{\"detail\":\"Substitution rate report for ad_81 showing 7.89% (6/76 numerator/denominator).\",\"source_id\":\"secondary-report_949\"},{\"detail\":\"Performance metrics for ad_82 in scope_372 showing 12 confirmed outcomes, $9.51 cost per outcome, and 7.53% substitution rate.\",\"source_id\":\"outcome-report_1781\"},{\"source_id\":\"ad-limit_80\",\"detail\":\"Ad limit for ad_82 setting max spend to $80.00.\"}]",
+  "rationale": "Commit the final $160 to ad_81 in scope_372. Ad_81 achieves the lowest cost per fulfilled first grocery order at $5.43 with 21 confirmed outcomes and a 7.89% substitution rate (6/76), meeting the 10% substitution rate limit. Ad_82 is less efficient at $9.51 per outcome and is further constrained by an ad limit of $80.00. No budget remains unallocated."
+ }
+}

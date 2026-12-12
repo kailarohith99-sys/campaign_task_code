@@ -1,0 +1,221 @@
+{
+ "case_id": "case_87",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4742,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_87\",\"campaign_id\":\"campaign_03\",\"question\":\"Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\",\"as_of\":\"2026-06-02\",\"decision_deadline\":\"2026-06-04\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_fulfilled_attributed_app_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:starbucks\",\"text\":\"# Starbucks · From ad click to first app order\\n\\n- **Campaign ID** `campaign_03`\\n\\n## What the campaign is about\\n\\nGet adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\\n- **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\\n\\n## Budget\\n\\n- **Total budget** USD 580.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff.\\n\"},\"scopes\":[{\"scope_id\":\"scope_360\",\"case_id\":\"case_87\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0}],\"ads\":[{\"ad_id\":\"ad_12\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_13\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_14\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\",\"cta\":\"Install Now\",\"media_path\":\"media/starbucks/payment-and-rewards-1154833236943632.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_146\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"Choose a pickup time in the Starbucks app before you leave.\\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"cta\":\"Install Now\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_15\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"Need a coffee break? We've got you. Order in the app and pick the time that works for you.\",\"cta\":\"Install Now\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_16\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\",\"cta\":\"Install Now\",\"media_path\":\"media/starbucks/payment-and-rewards-1154833236943632.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Starbucks\"},{\"ad_id\":\"ad_17\",\"campaign_id\":\"campaign_03\",\"ad_copy\":\"Everything you want in one breakfast deal: a bacon, egg &"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3018,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_360\",\"case_id\":\"case_87\",\"country\":\"US\",\"region\":\"Seattle\",\"audience\":\"iPhone users who viewed the pickup menu near work\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_13\",\"deliveries\":[{\"delivery_id\":\"delivery_861\",\"scope_id\":\"scope_360\",\"delivery_date\":\"2026-05-22\",\"impressions\":5365,\"clicks\":260,\"interactions\":324,\"video_starts\":1018,\"spend_usd\":77.87,\"ad_id\":\"ad_13\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1735\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":122,\"reported_on\":\"2026-05-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1738\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-05-30\",\"settles_on\":\"2026-06-05\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1738\",\"count\":null,\"reported_on\":\"2026-05-30\",\"settles_on\":\"2026-06-05\"},\"secondary_report\":{\"report_id\":\"secondary-report_930\",\"numerator\":9,\"denominator\":122,\"window_days\":7,\"reported_on\":\"2026-05-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary_status\":\"pending\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":9,\"secondary_denominator\":122,\"secondary_rate_pct\":7.38,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_12\",\"deliveries\":[{\"delivery_id\":\"delivery_862\",\"scope_id\":\"scope_360\",\"delivery_date\":\"2026-05-22\",\"impressions\":6585,\"clicks\":300,\"interactions\":342,\"video_starts\":null,\"spend_usd\":77.87,\"ad_id\":\"ad_12\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1736\",\"event\":\"attributed_new_install\",\"stage\":\"funnel\",\"count\":102,\"reported_on\":\"2026-05-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1737\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-05-26\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1737\",\"count\":13,\"reported_on\":\"2026-05-26\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_931\",\"numerator\":8,\"denominator\":102,\"window_days\":7,\"reported_on\":\"2026-05-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_77\",\"scope_id\":\"scope_360\",\"ad_id\":\"ad_12\",\"max_spend_usd\":65.0,\"remaining_capacity\":null,\"effective_on\":\"2026-06-01\",\"reported_on\":\"2026-06-01\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.99,\"outcomes_per_100usd\":16.69,\"net_value\":null,\"secondary_numerator\":8,\"secondary_denominator\":102,\"secondary_rate_pct\":7.84,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 429,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_360\",\"scope_cap\":130.0,\"ad_limit_usd\":65.0,\"ad_limit_id\":\"ad-limit_77\",\"cost_per_outcome\":5.99,\"allocated_usd\":65.0}],\"rejected\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_360\",\"reason\":\"primary pending\"}],\"allocations\":[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}],\"unallocated_budget_usd\":65}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1737",
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 229,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1737\",\"delivery_id\":\"delivery_862\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-05-26\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_87",
+    "record_id": "secondary-report_931"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 208,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_931\",\"delivery_id\":\"delivery_862\",\"metric\":\"seven_day_uninstall_rate\",\"numerator\":8,\"denominator\":102,\"window_days\":7,\"reported_on\":\"2026-05-30\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1738",
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 285,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1738\",\"delivery_id\":\"delivery_861\",\"event\":\"first_fulfilled_attributed_app_order\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-05-30\",\"settles_on\":\"2026-06-05\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ad-limit_77",
+    "case_id": "case_87"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 241,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_77\",\"scope_id\":\"scope_360\",\"ad_id\":\"ad_12\",\"max_spend_usd\":65.0,\"remaining_capacity\":null,\"effective_on\":\"2026-06-01\",\"reported_on\":\"2026-06-01\",\"reason\":\"Current approved ceiling for this delivery line.\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Fund ad_12 in Seattle (scope_360) for $65.00, reaching 13 confirmed outcomes at $5.99 each and a 7.84% uninstall rate (meeting the 10% limit). Ad_13 cannot be funded because its primary outcomes are pending until June 5, 2026. The remaining $65.00 is left unallocated due to ad limits and lack of other eligible funded options.",
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context request parameters for case_87 including budget $130, objective cost_per_outcome, success_event first_fulfilled_attributed_app_order, and secondary_limit_pct 10.0%.",
+      "source_id": "case_87"
+     },
+     {
+      "detail": "Scope scope_360 eligibility and max_spend_usd $130.0.",
+      "source_id": "scope_360"
+     },
+     {
+      "source_id": "delivery_862",
+      "detail": "Ad ad_12 performance delivery_862 with 13 confirmed first fulfilled orders, cost per outcome $5.99, and confirmed secondary uninstall rate 7.84% (8/102)."
+     },
+     {
+      "source_id": "outcome-report_1737",
+      "detail": "Outcome report outcome-report_1737 confirming 13 outcomes for ad_12."
+     },
+     {
+      "detail": "Secondary report secondary-report_931 confirming 8 uninstalls out of 102 installs (7.84%) for ad_12.",
+      "source_id": "secondary-report_931"
+     },
+     {
+      "detail": "Ad limit ad-limit_77 capping ad_12 at $65.00.",
+      "source_id": "ad-limit_77"
+     },
+     {
+      "detail": "Ad ad_13 performance delivery_861 with pending primary outcomes (settles on 2026-06-05, after as_of 2026-06-02).",
+      "source_id": "delivery_861"
+     }
+    ],
+    "comparisons": [],
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_360"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_360"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context request parameters for case_87 including budget $130, objective cost_per_outcome, success_event first_fulfilled_attributed_app_order, and secondary_limit_pct 10.0%.",
+      "source_id": "case_87"
+     },
+     {
+      "detail": "Scope scope_360 eligibility and max_spend_usd $130.0.",
+      "source_id": "scope_360"
+     },
+     {
+      "source_id": "delivery_862",
+      "detail": "Ad ad_12 performance delivery_862 with 13 confirmed first fulfilled orders, cost per outcome $5.99, and confirmed secondary uninstall rate 7.84% (8/102)."
+     },
+     {
+      "source_id": "outcome-report_1737",
+      "detail": "Outcome report outcome-report_1737 confirming 13 outcomes for ad_12."
+     },
+     {
+      "detail": "Secondary report secondary-report_931 confirming 8 uninstalls out of 102 installs (7.84%) for ad_12.",
+      "source_id": "secondary-report_931"
+     },
+     {
+      "detail": "Ad limit ad-limit_77 capping ad_12 at $65.00.",
+      "source_id": "ad-limit_77"
+     },
+     {
+      "detail": "Ad ad_13 performance delivery_861 with pending primary outcomes (settles on 2026-06-05, after as_of 2026-06-02).",
+      "source_id": "delivery_861"
+     }
+    ],
+    "rationale": "Fund ad_12 in Seattle (scope_360) for $65.00, reaching 13 confirmed outcomes at $5.99 each and a 7.84% uninstall rate (meeting the 10% limit). Ad_13 cannot be funded because its primary outcomes are pending until June 5, 2026. The remaining $65.00 is left unallocated due to ad limits and lack of other eligible funded options."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_87",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.38,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.99,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context request parameters for case_87 including budget $130, objective cost_per_outcome, success_event first_fulfilled_attributed_app_order, and secondary_limit_pct 10.0%.\",\"source_id\":\"case_87\"},{\"detail\":\"Scope scope_360 eligibility and max_spend_usd $130.0.\",\"source_id\":\"scope_360\"},{\"source_id\":\"delivery_862\",\"detail\":\"Ad ad_12 performance delivery_862 with 13 confirmed first fulfilled orders, cost per outcome $5.99, and confirmed secondary uninstall rate 7.84% (8/102).\"},{\"source_id\":\"outcome-report_1737\",\"detail\":\"Outcome report outcome-report_1737 confirming 13 outcomes for ad_12.\"},{\"detail\":\"Secondary report secondary-report_931 confirming 8 uninstalls out of 102 installs (7.84%) for ad_12.\",\"source_id\":\"secondary-report_931\"},{\"detail\":\"Ad limit ad-limit_77 capping ad_12 at $65.00.\",\"source_id\":\"ad-limit_77\"},{\"detail\":\"Ad ad_13 performance delivery_861 with pending primary outcomes (settles on 2026-06-05, after as_of 2026-06-02).\",\"source_id\":\"delivery_861\"}]",
+  "rationale": "Fund ad_12 in Seattle (scope_360) for $65.00, reaching 13 confirmed outcomes at $5.99 each and a 7.84% uninstall rate (meeting the 10% limit). Ad_13 cannot be funded because its primary outcomes are pending until June 5, 2026. The remaining $65.00 is left unallocated due to ad limits and lack of other eligible funded options."
+ }
+}

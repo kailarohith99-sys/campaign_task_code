@@ -1,0 +1,578 @@
+{
+ "case_id": "case_122",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5220,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_122\",\"campaign_id\":\"campaign_22\",\"question\":\"CHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-22\",\"decision_deadline\":\"2026-07-24\",\"budget_usd\":176.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:chagee\",\"text\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\"},\"scopes\":[{\"scope_id\":\"scope_325\",\"case_id\":\"case_122\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":86.0},{\"scope_id\":\"scope_326\",\"case_id\":\"case_122\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":71.0}],\"ads\":[{\"ad_id\":\"ad_101\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_102\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_103\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_104\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_105\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media_path\":\"media/gong-cha-vietnam/mint-series-drinks-preview"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4580,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_325\",\"case_id\":\"case_122\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":86.0},\"ads\":[{\"ad_id\":\"ad_102\",\"deliveries\":[{\"delivery_id\":\"delivery_807\",\"scope_id\":\"scope_325\",\"delivery_date\":\"2026-07-11\",\"impressions\":9880,\"clicks\":258,\"interactions\":292,\"video_starts\":null,\"spend_usd\":106.0,\"ad_id\":\"ad_102\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1614\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-07-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1613\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1613\",\"count\":21,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_876\",\"numerator\":2,\"denominator\":48,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_67\",\"scope_id\":\"scope_325\",\"ad_id\":\"ad_102\",\"max_spend_usd\":68.0,\"remaining_capacity\":null,\"effective_on\":\"2026-07-21\",\"reported_on\":\"2026-07-21\",\"reason\":\"Signed placement clearance for the current rollout.\"},\"summary\":{\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.05,\"outcomes_per_100usd\":19.81,\"net_value\":null,\"secondary_numerator\":2,\"secondary_denominator\":48,\"secondary_rate_pct\":4.17,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_101\",\"deliveries\":[{\"delivery_id\":\"delivery_809\",\"scope_id\":\"scope_325\",\"delivery_date\":\"2026-07-11\",\"impressions\":10700,\"clicks\":336,\"interactions\":370,\"video_starts\":null,\"spend_usd\":106.0,\"ad_id\":\"ad_101\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1618\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":56,\"reported_on\":\"2026-07-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1617\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1617\",\"count\":28,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_878\",\"numerator\":6,\"denominator\":56,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.79,\"outcomes_per_100usd\":26.42,\"net_value\":null,\"secondary_numerator\":6,\"secondary_denominator\":56,\"secondary_rate_pct\":10.71,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_326\",\"case_id\":\"case_122\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"adults in participating shops’ pickup areas\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":71.0},\"ads\":[{\"ad_id\":\"ad_101\",\"deliveries\":[{\"delivery_id\":\"delivery_808\",\"scope_id\":\"scope_326\",\"delivery_date\":\"2026-07-11\",\"impressions\":10290,\"clicks\":297,\"interactions\":331,\"video_starts\":null,\"spend_usd\":106.0,\"ad_id\":\"ad_101\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1616\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":45,\"reported_on\":\"2026-07-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1615\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcom"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_122",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 668,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":176.0,\"ranked_candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_325\",\"scope_cap\":86.0,\"ad_limit_usd\":68.0,\"ad_limit_id\":\"ad-limit_67\",\"cost_per_outcome\":5.05,\"allocated_usd\":68.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_326\",\"scope_cap\":71.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.07,\"allocated_usd\":71.0}],\"rejected\":[{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_325\",\"reason\":\"secondary 10.71% fails <= 8.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"allocation_usd\":68},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"allocation_usd\":71}],\"unallocated_budget_usd\":37}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ad-limit_67",
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 245,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_67\",\"scope_id\":\"scope_325\",\"ad_id\":\"ad_102\",\"max_spend_usd\":68.0,\"remaining_capacity\":null,\"effective_on\":\"2026-07-21\",\"reported_on\":\"2026-07-21\",\"reason\":\"Signed placement clearance for the current rollout.\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1613",
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 237,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1613\",\"delivery_id\":\"delivery_807\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "secondary-report_876",
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 212,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_876\",\"delivery_id\":\"delivery_807\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":2,\"denominator\":48,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_122",
+    "record_id": "outcome-report_1615"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 237,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1615\",\"delivery_id\":\"delivery_808\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":15,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_122",
+    "record_id": "secondary-report_877"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 212,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_877\",\"delivery_id\":\"delivery_808\",\"metric\":\"paid_pickup_cancellation_rate\",\"numerator\":3,\"denominator\":45,\"window_days\":3,\"reported_on\":\"2026-07-14\",\"settles_on\":null}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_1617",
+    "case_id": "case_122"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 237,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_1617\",\"delivery_id\":\"delivery_809\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Fund ad_102 in Los Angeles (scope_325) up to its $68 ad limit and ad_101 in Orange County (scope_326) up to its $71 scope cap, leaving $37 unallocated. Ad_101 in Los Angeles fails the <=8.0% secondary limit with a 10.71% cancellation rate. Using the $37 balance, allocate $54 ($27 per arm) to test a 3-image carousel against the single image in Los Angeles.",
+    "allocations": [
+     {
+      "scope_id": "scope_325",
+      "ad_variant_id": "ad_102",
+      "allocation_usd": 68
+     },
+     {
+      "allocation_usd": 71,
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_326"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "arms": [
+       "Single Image (ad_102)",
+       "Three-Image Carousel (ad_103 / ad_104)"
+      ],
+      "varied": [
+       "product image crop count / format (single image vs 3-image carousel)"
+      ],
+      "estimated_cost_usd": 54,
+      "held_fixed": [
+       "Los Angeles audience (scope_325)",
+       "placement",
+       "copy and CTA",
+       "spend per arm ($27)"
+      ],
+      "decision_rule": "Switch if the carousel format lowers cost per fulfilled tiramisu drink order and the paid pickup cancellation rate stays at or below 8.0% after both arms settle.",
+      "status": "proposed",
+      "finding": null,
+      "fits_budget": true,
+      "estimated_cost_usd_breakdown": {
+       "arm_2_usd": 27,
+       "arm_1_usd": 27
+      }
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "CHAGEE wants to know if a larger product crop / multiple images help people place and collect an oolong tiramisu drink order.",
+      "source_id": "brief:chagee",
+      "reference": "ad_103 and ad_104 media paths featuring multiple images",
+      "proposed_change": "Test a 3-image carousel showing all product angles and ingredients (media paths ending in 01.jpg, 02.jpg, and 03.jpg) against the single image (ad_102).",
+      "element": "product images"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_122",
+      "detail": "Request case_122 details and budget ($176.0)"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "CHAGEE campaign brief for campaign_22"
+     },
+     {
+      "source_id": "scope_325",
+      "detail": "Los Angeles scope_325 eligible with max spend $86.0"
+     },
+     {
+      "detail": "Orange County scope_326 eligible with max spend $71.0",
+      "source_id": "scope_326"
+     },
+     {
+      "source_id": "delivery_807",
+      "detail": "ad_102 delivery delivery_807 performance in scope_325: $5.05 cost per outcome, 4.17% secondary rate"
+     },
+     {
+      "source_id": "outcome-report_1613",
+      "detail": "ad_102 primary outcome report outcome-report_1613 (21 confirmed)"
+     },
+     {
+      "source_id": "secondary-report_876",
+      "detail": "ad_102 secondary report secondary-report_876 (2/48 = 4.17%)"
+     },
+     {
+      "detail": "ad_102 ad limit ad-limit_67 ($68.0 max spend)",
+      "source_id": "ad-limit_67"
+     },
+     {
+      "source_id": "delivery_808",
+      "detail": "ad_101 delivery delivery_808 performance in scope_326: $7.07 cost per outcome, 6.67% secondary rate"
+     },
+     {
+      "detail": "ad_101 primary outcome report outcome-report_1615 (15 confirmed)",
+      "source_id": "outcome-report_1615"
+     },
+     {
+      "detail": "ad_101 secondary report secondary-report_877 (3/45 = 6.67%)",
+      "source_id": "secondary-report_877"
+     },
+     {
+      "detail": "ad_101 delivery delivery_809 performance in scope_325: 10.71% secondary rate (fails limit)",
+      "source_id": "delivery_809"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_325",
+      "ad_variant_id": "ad_102",
+      "allocation_usd": 68
+     },
+     {
+      "allocation_usd": 71,
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_326"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "CHAGEE wants to know if a larger product crop / multiple images help people place and collect an oolong tiramisu drink order.",
+      "source_id": "brief:chagee",
+      "reference": "ad_103 and ad_104 media paths featuring multiple images",
+      "proposed_change": "Test a 3-image carousel showing all product angles and ingredients (media paths ending in 01.jpg, 02.jpg, and 03.jpg) against the single image (ad_102).",
+      "element": "product images"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "arms": [
+       "Single Image (ad_102)",
+       "Three-Image Carousel (ad_103 / ad_104)"
+      ],
+      "varied": [
+       "product image crop count / format (single image vs 3-image carousel)"
+      ],
+      "estimated_cost_usd": 54,
+      "held_fixed": [
+       "Los Angeles audience (scope_325)",
+       "placement",
+       "copy and CTA",
+       "spend per arm ($27)"
+      ],
+      "decision_rule": "Switch if the carousel format lowers cost per fulfilled tiramisu drink order and the paid pickup cancellation rate stays at or below 8.0% after both arms settle.",
+      "status": "proposed",
+      "finding": null,
+      "fits_budget": true,
+      "estimated_cost_usd_breakdown": {
+       "arm_2_usd": 27,
+       "arm_1_usd": 27
+      }
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_122",
+      "detail": "Request case_122 details and budget ($176.0)"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "CHAGEE campaign brief for campaign_22"
+     },
+     {
+      "source_id": "scope_325",
+      "detail": "Los Angeles scope_325 eligible with max spend $86.0"
+     },
+     {
+      "detail": "Orange County scope_326 eligible with max spend $71.0",
+      "source_id": "scope_326"
+     },
+     {
+      "source_id": "delivery_807",
+      "detail": "ad_102 delivery delivery_807 performance in scope_325: $5.05 cost per outcome, 4.17% secondary rate"
+     },
+     {
+      "source_id": "outcome-report_1613",
+      "detail": "ad_102 primary outcome report outcome-report_1613 (21 confirmed)"
+     },
+     {
+      "source_id": "secondary-report_876",
+      "detail": "ad_102 secondary report secondary-report_876 (2/48 = 4.17%)"
+     },
+     {
+      "detail": "ad_102 ad limit ad-limit_67 ($68.0 max spend)",
+      "source_id": "ad-limit_67"
+     },
+     {
+      "source_id": "delivery_808",
+      "detail": "ad_101 delivery delivery_808 performance in scope_326: $7.07 cost per outcome, 6.67% secondary rate"
+     },
+     {
+      "detail": "ad_101 primary outcome report outcome-report_1615 (15 confirmed)",
+      "source_id": "outcome-report_1615"
+     },
+     {
+      "detail": "ad_101 secondary report secondary-report_877 (3/45 = 6.67%)",
+      "source_id": "secondary-report_877"
+     },
+     {
+      "detail": "ad_101 delivery delivery_809 performance in scope_325: 10.71% secondary rate (fails limit)",
+      "source_id": "delivery_809"
+     }
+    ],
+    "rationale": "Fund ad_102 in Los Angeles (scope_325) up to its $68 ad limit and ad_101 in Orange County (scope_326) up to its $71 scope cap, leaving $37 unallocated. Ad_101 in Los Angeles fails the <=8.0% secondary limit with a 10.71% cancellation rate. Using the $37 balance, allocate $54 ($27 per arm) to test a 3-image carousel against the single image in Los Angeles."
+   },
+   "validator_errors": [
+    "the request prices the test: proposed comparison needs available_for_test_usd",
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_325",
+      "allocation_usd": 68,
+      "ad_variant_id": "ad_102"
+     },
+     {
+      "allocation_usd": 71,
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_326"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_122",
+      "detail": "Request case_122 details and budget ($176.0)"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "CHAGEE campaign brief for campaign_22"
+     },
+     {
+      "detail": "Los Angeles scope_325 eligible with max spend $86.0",
+      "source_id": "scope_325"
+     },
+     {
+      "detail": "Orange County scope_326 eligible with max spend $71.0",
+      "source_id": "scope_326"
+     },
+     {
+      "source_id": "delivery_807",
+      "detail": "ad_102 delivery delivery_807 performance in scope_325: $5.05 cost per outcome, 4.17% secondary rate"
+     },
+     {
+      "source_id": "outcome-report_1613",
+      "detail": "ad_102 primary outcome report outcome-report_1613 (21 confirmed)"
+     },
+     {
+      "source_id": "secondary-report_876",
+      "detail": "ad_102 secondary report secondary-report_876 (2/48 = 4.17%)"
+     },
+     {
+      "detail": "ad_102 ad limit ad-limit_67 ($68.0 max spend)",
+      "source_id": "ad-limit_67"
+     },
+     {
+      "source_id": "delivery_808",
+      "detail": "ad_101 delivery delivery_808 performance in scope_326: $7.07 cost per outcome, 6.67% secondary rate"
+     },
+     {
+      "detail": "ad_101 primary outcome report outcome-report_1615 (15 confirmed)",
+      "source_id": "outcome-report_1615"
+     },
+     {
+      "source_id": "secondary-report_877",
+      "detail": "ad_101 secondary report secondary-report_877 (3/45 = 6.67%)"
+     },
+     {
+      "source_id": "delivery_809",
+      "detail": "ad_101 delivery delivery_809 performance in scope_325: 10.71% secondary rate (fails limit)"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "product images",
+      "source_id": "brief:chagee",
+      "proposed_change": "Test a 3-image carousel showing all product angles and ingredients (media paths ending in 01.jpg, 02.jpg, and 03.jpg) against the single image (ad_102).",
+      "reason": "CHAGEE wants to know if a larger product crop / multiple images help people place and collect an oolong tiramisu drink order.",
+      "reference": "ad_103 and ad_104 media paths featuring multiple images"
+     }
+    ],
+    "rationale": "Fund ad_102 in Los Angeles (scope_325) up to its $68 ad limit and ad_101 in Orange County (scope_326) up to its $71 scope cap, leaving $37 unallocated. Ad_101 in Los Angeles fails the <=8.0% secondary limit with a 10.71% cancellation rate. With $37 available for test (less than the $54 required for two $27 arms), the proposed test exceeds the remaining budget.",
+    "comparisons": [
+     {
+      "fits_budget": false,
+      "status": "proposed",
+      "estimated_cost_usd_breakdown": {
+       "arm_1_usd": 27,
+       "arm_2_usd": 27
+      },
+      "arms": [
+       "Single Image (ad_102)",
+       "Three-Image Carousel (ad_103 / ad_104)"
+      ],
+      "held_fixed": [
+       "Los Angeles audience (scope_325)",
+       "placement",
+       "copy and CTA",
+       "spend per arm ($27)"
+      ],
+      "decision_rule": "Switch if the carousel format lowers cost per fulfilled tiramisu drink order and the paid pickup cancellation rate stays at or below 8.0% after both arms settle.",
+      "available_for_test_usd": 37,
+      "estimated_cost_usd": 54,
+      "fits_deadline": true,
+      "varied": [
+       "product image crop count / format (single image vs 3-image carousel)"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_325",
+      "allocation_usd": 68,
+      "ad_variant_id": "ad_102"
+     },
+     {
+      "allocation_usd": 71,
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_326"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "product images",
+      "source_id": "brief:chagee",
+      "proposed_change": "Test a 3-image carousel showing all product angles and ingredients (media paths ending in 01.jpg, 02.jpg, and 03.jpg) against the single image (ad_102).",
+      "reason": "CHAGEE wants to know if a larger product crop / multiple images help people place and collect an oolong tiramisu drink order.",
+      "reference": "ad_103 and ad_104 media paths featuring multiple images"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_budget": false,
+      "status": "proposed",
+      "estimated_cost_usd_breakdown": {
+       "arm_1_usd": 27,
+       "arm_2_usd": 27
+      },
+      "arms": [
+       "Single Image (ad_102)",
+       "Three-Image Carousel (ad_103 / ad_104)"
+      ],
+      "held_fixed": [
+       "Los Angeles audience (scope_325)",
+       "placement",
+       "copy and CTA",
+       "spend per arm ($27)"
+      ],
+      "decision_rule": "Switch if the carousel format lowers cost per fulfilled tiramisu drink order and the paid pickup cancellation rate stays at or below 8.0% after both arms settle.",
+      "available_for_test_usd": 37,
+      "estimated_cost_usd": 54,
+      "fits_deadline": true,
+      "varied": [
+       "product image crop count / format (single image vs 3-image carousel)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_122",
+      "detail": "Request case_122 details and budget ($176.0)"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "CHAGEE campaign brief for campaign_22"
+     },
+     {
+      "detail": "Los Angeles scope_325 eligible with max spend $86.0",
+      "source_id": "scope_325"
+     },
+     {
+      "detail": "Orange County scope_326 eligible with max spend $71.0",
+      "source_id": "scope_326"
+     },
+     {
+      "source_id": "delivery_807",
+      "detail": "ad_102 delivery delivery_807 performance in scope_325: $5.05 cost per outcome, 4.17% secondary rate"
+     },
+     {
+      "source_id": "outcome-report_1613",
+      "detail": "ad_102 primary outcome report outcome-report_1613 (21 confirmed)"
+     },
+     {
+      "source_id": "secondary-report_876",
+      "detail": "ad_102 secondary report secondary-report_876 (2/48 = 4.17%)"
+     },
+     {
+      "detail": "ad_102 ad limit ad-limit_67 ($68.0 max spend)",
+      "source_id": "ad-limit_67"
+     },
+     {
+      "source_id": "delivery_808",
+      "detail": "ad_101 delivery delivery_808 performance in scope_326: $7.07 cost per outcome, 6.67% secondary rate"
+     },
+     {
+      "detail": "ad_101 primary outcome report outcome-report_1615 (15 confirmed)",
+      "source_id": "outcome-report_1615"
+     },
+     {
+      "source_id": "secondary-report_877",
+      "detail": "ad_101 secondary report secondary-report_877 (3/45 = 6.67%)"
+     },
+     {
+      "source_id": "delivery_809",
+      "detail": "ad_101 delivery delivery_809 performance in scope_325: 10.71% secondary rate (fails limit)"
+     }
+    ],
+    "rationale": "Fund ad_102 in Los Angeles (scope_325) up to its $68 ad limit and ad_101 in Orange County (scope_326) up to its $71 scope cap, leaving $37 unallocated. Ad_101 in Los Angeles fails the <=8.0% secondary limit with a 10.71% cancellation rate. With $37 available for test (less than the $54 required for two $27 arms), the proposed test exceeds the remaining budget."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_122",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"allocation_usd\":68},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"allocation_usd\":71}]",
+  "unallocated_budget_usd": 37,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.05,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.17,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_325\"},\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":10.71,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"product images\",\"source_id\":\"brief:chagee\",\"proposed_change\":\"Test a 3-image carousel showing all product angles and ingredients (media paths ending in 01.jpg, 02.jpg, and 03.jpg) against the single image (ad_102).\",\"reason\":\"CHAGEE wants to know if a larger product crop / multiple images help people place and collect an oolong tiramisu drink order.\",\"reference\":\"ad_103 and ad_104 media paths featuring multiple images\"}]",
+  "comparisons_json": "[{\"fits_budget\":false,\"status\":\"proposed\",\"estimated_cost_usd_breakdown\":{\"arm_1_usd\":27,\"arm_2_usd\":27},\"arms\":[\"Single Image (ad_102)\",\"Three-Image Carousel (ad_103 / ad_104)\"],\"held_fixed\":[\"Los Angeles audience (scope_325)\",\"placement\",\"copy and CTA\",\"spend per arm ($27)\"],\"decision_rule\":\"Switch if the carousel format lowers cost per fulfilled tiramisu drink order and the paid pickup cancellation rate stays at or below 8.0% after both arms settle.\",\"available_for_test_usd\":37,\"estimated_cost_usd\":54,\"fits_deadline\":true,\"varied\":[\"product image crop count / format (single image vs 3-image carousel)\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_122\",\"detail\":\"Request case_122 details and budget ($176.0)\"},{\"source_id\":\"brief:chagee\",\"detail\":\"CHAGEE campaign brief for campaign_22\"},{\"detail\":\"Los Angeles scope_325 eligible with max spend $86.0\",\"source_id\":\"scope_325\"},{\"detail\":\"Orange County scope_326 eligible with max spend $71.0\",\"source_id\":\"scope_326\"},{\"source_id\":\"delivery_807\",\"detail\":\"ad_102 delivery delivery_807 performance in scope_325: $5.05 cost per outcome, 4.17% secondary rate\"},{\"source_id\":\"outcome-report_1613\",\"detail\":\"ad_102 primary outcome report outcome-report_1613 (21 confirmed)\"},{\"source_id\":\"secondary-report_876\",\"detail\":\"ad_102 secondary report secondary-report_876 (2/48 = 4.17%)\"},{\"detail\":\"ad_102 ad limit ad-limit_67 ($68.0 max spend)\",\"source_id\":\"ad-limit_67\"},{\"source_id\":\"delivery_808\",\"detail\":\"ad_101 delivery delivery_808 performance in scope_326: $7.07 cost per outcome, 6.67% secondary rate\"},{\"detail\":\"ad_101 primary outcome report outcome-report_1615 (15 confirmed)\",\"source_id\":\"outcome-report_1615\"},{\"source_id\":\"secondary-report_877\",\"detail\":\"ad_101 secondary report secondary-report_877 (3/45 = 6.67%)\"},{\"source_id\":\"delivery_809\",\"detail\":\"ad_101 delivery delivery_809 performance in scope_325: 10.71% secondary rate (fails limit)\"}]",
+  "rationale": "Fund ad_102 in Los Angeles (scope_325) up to its $68 ad limit and ad_101 in Orange County (scope_326) up to its $71 scope cap, leaving $37 unallocated. Ad_101 in Los Angeles fails the <=8.0% secondary limit with a 10.71% cancellation rate. With $37 available for test (less than the $54 required for two $27 arms), the proposed test exceeds the remaining budget."
+ }
+}

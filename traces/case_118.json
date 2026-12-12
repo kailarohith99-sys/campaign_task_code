@@ -1,0 +1,161 @@
+{
+ "case_id": "case_118",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_118"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3972,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_118\",\"campaign_id\":\"campaign_08\",\"question\":\"Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\",\"as_of\":\"2026-11-04\",\"decision_deadline\":\"2026-11-08\",\"budget_usd\":155.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_eligible_trade_in_estimate\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"invalid_estimate_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:apple\",\"text\":\"# Apple · Get more shoppers to price a phone trade-in\\n\\n- **Campaign ID** `campaign_08`\\n\\n## What the campaign is about\\n\\nEncourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed eligible trade-in estimate.\\n- **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\\n\\n## Budget\\n\\n- **Total budget** USD 780.\\n- **Testing allowance** Up to USD 390 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change.\\n\"},\"scopes\":[{\"scope_id\":\"scope_376\",\"case_id\":\"case_118\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"iPhone shoppers who opened a trade-in quote\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_154\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media_path\":\"media/apple/android-trade-in-1059952120380116.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_155\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Learn More\",\"media_path\":\"media/apple/android-trade-in-1059952120380116.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_214\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Check your current phone model and condition for an eligible trade-in estimate.\",\"cta\":\"Check trade-in value\",\"media_path\":\"media/apple/android-trade-in-1059952120380116.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_215\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Check your current phone model and condition for an eligible trade-in estimate.\",\"cta\":\"Check trade-in value\",\"media_path\":\"media/apple/iphone-trade-in-1446205074020714.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_37\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Check trade-in value\",\"media_path\":\"media/apple/android-trade-in-1059952120380116.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_38\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"cta\":\"Shop Now\",\"media_path\":\"media/apple/iphone-trade-in-1446205074020714.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_39\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"cta\":\"Shop Now\",\"media_path\":\"media/apple/android-trade-in-1059952120380116.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"},{\"ad_id\":\"ad_40\",\"campaign_id\":\"campaign_08\",\"ad_copy\":\"Save on a new iPhone 18 Pro by trading in your current iPhone.\",\"cta\":\"Shop Now\",\"media_path\":\"media/apple/iphone-trade-in-1446205074020714.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Apple\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_118"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3034,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_376\",\"case_id\":\"case_118\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"iPhone shoppers who opened a trade-in quote\",\"platform\":\"Google Ads\",\"channel\":\"google_display\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_37\",\"deliveries\":[{\"delivery_id\":\"delivery_885\",\"scope_id\":\"scope_376\",\"delivery_date\":\"2026-10-24\",\"impressions\":8456,\"clicks\":261,\"interactions\":314,\"video_starts\":null,\"spend_usd\":103.95,\"ad_id\":\"ad_37\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1790\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":97,\"reported_on\":\"2026-10-27\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1793\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-11-01\",\"settles_on\":\"2026-11-09\",\"measurement_definition\":\"Qualification review still open for this cohort.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1793\",\"count\":null,\"reported_on\":\"2026-11-01\",\"settles_on\":\"2026-11-09\"},\"secondary_report\":{\"report_id\":\"secondary-report_954\",\"numerator\":6,\"denominator\":97,\"window_days\":3,\"reported_on\":\"2026-10-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"primary_status\":\"pending\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":6,\"secondary_denominator\":97,\"secondary_rate_pct\":6.19,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_38\",\"deliveries\":[{\"delivery_id\":\"delivery_886\",\"scope_id\":\"scope_376\",\"delivery_date\":\"2026-10-24\",\"impressions\":8840,\"clicks\":234,\"interactions\":260,\"video_starts\":null,\"spend_usd\":103.95,\"ad_id\":\"ad_38\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1791\",\"event\":\"trade_in_estimate_started\",\"stage\":\"funnel\",\"count\":91,\"reported_on\":\"2026-10-26\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1792\",\"event\":\"first_completed_eligible_trade_in_estimate\",\"stage\":\"outcome\",\"count\":10,\"reported_on\":\"2026-10-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1792\",\"count\":10,\"reported_on\":\"2026-10-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_955\",\"numerator\":5,\"denominator\":91,\"window_days\":3,\"reported_on\":\"2026-10-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_81\",\"scope_id\":\"scope_376\",\"ad_id\":\"ad_38\",\"max_spend_usd\":77.0,\"remaining_capacity\":null,\"effective_on\":\"2026-11-03\",\"reported_on\":\"2026-11-03\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"primary_status\":\"confirmed\",\"cost_per_outcome\":10.39,\"outcomes_per_100usd\":9.62,\"net_value\":null,\"secondary_numerator\":5,\"secondary_denominator\":91,\"secondary_rate_pct\":5.49,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_118"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_118"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_118",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 429,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":155.0,\"ranked_candidates\":[{\"ad_id\":\"ad_38\",\"scope_id\":\"scope_376\",\"scope_cap\":null,\"ad_limit_usd\":77.0,\"ad_limit_id\":\"ad-limit_81\",\"cost_per_outcome\":10.39,\"allocated_usd\":77.0}],\"rejected\":[{\"ad_id\":\"ad_37\",\"scope_id\":\"scope_376\",\"reason\":\"primary pending\"}],\"allocations\":[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"allocation_usd\":77}],\"unallocated_budget_usd\":78}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_118",
+      "detail": "Request case_118 with budget $155.0 and success event first_completed_eligible_trade_in_estimate"
+     },
+     {
+      "detail": "Scope scope_376 eligibility and details",
+      "source_id": "scope_376"
+     },
+     {
+      "source_id": "outcome-report_1792",
+      "detail": "Ad ad_38 primary report outcome-report_1792 with 10 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_955",
+      "detail": "Ad ad_38 secondary report secondary-report_955 with 5.49% invalid estimate rate meeting the <=8% limit"
+     },
+     {
+      "source_id": "ad-limit_81",
+      "detail": "Ad ad_38 ad limit ad-limit_81 capping spend at $77.0"
+     },
+     {
+      "source_id": "outcome-report_1793",
+      "detail": "Ad ad_37 primary report outcome-report_1793 pending settlement until 2026-11-09"
+     }
+    ],
+    "comparisons": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_38",
+      "allocation_usd": 77,
+      "scope_id": "scope_376"
+     }
+    ],
+    "creative_recommendations": [],
+    "rationale": "Fund ad_38 in scope_376 up to its ad limit of $77.00, achieving 10 confirmed qualifying outcomes at $10.39 per outcome with a 5.49% invalid estimate rate that meets the <=8% limit. Ad_37 has a pending primary report settling on November 9, 2026, which is after the decision deadline of November 8, 2026, and cannot be funded per the 8-outcome minimum requirement. The remaining $78.00 is left unallocated."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_38",
+      "allocation_usd": 77,
+      "scope_id": "scope_376"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_118",
+      "detail": "Request case_118 with budget $155.0 and success event first_completed_eligible_trade_in_estimate"
+     },
+     {
+      "detail": "Scope scope_376 eligibility and details",
+      "source_id": "scope_376"
+     },
+     {
+      "source_id": "outcome-report_1792",
+      "detail": "Ad ad_38 primary report outcome-report_1792 with 10 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_955",
+      "detail": "Ad ad_38 secondary report secondary-report_955 with 5.49% invalid estimate rate meeting the <=8% limit"
+     },
+     {
+      "source_id": "ad-limit_81",
+      "detail": "Ad ad_38 ad limit ad-limit_81 capping spend at $77.0"
+     },
+     {
+      "source_id": "outcome-report_1793",
+      "detail": "Ad ad_37 primary report outcome-report_1793 pending settlement until 2026-11-09"
+     }
+    ],
+    "rationale": "Fund ad_38 in scope_376 up to its ad limit of $77.00, achieving 10 confirmed qualifying outcomes at $10.39 per outcome with a 5.49% invalid estimate rate that meets the <=8% limit. Ad_37 has a pending primary report settling on November 9, 2026, which is after the decision deadline of November 8, 2026, and cannot be funded per the 8-outcome minimum requirement. The remaining $78.00 is left unallocated."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_118",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": 78,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.39,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_118\",\"detail\":\"Request case_118 with budget $155.0 and success event first_completed_eligible_trade_in_estimate\"},{\"detail\":\"Scope scope_376 eligibility and details\",\"source_id\":\"scope_376\"},{\"source_id\":\"outcome-report_1792\",\"detail\":\"Ad ad_38 primary report outcome-report_1792 with 10 confirmed outcomes\"},{\"source_id\":\"secondary-report_955\",\"detail\":\"Ad ad_38 secondary report secondary-report_955 with 5.49% invalid estimate rate meeting the <=8% limit\"},{\"source_id\":\"ad-limit_81\",\"detail\":\"Ad ad_38 ad limit ad-limit_81 capping spend at $77.0\"},{\"source_id\":\"outcome-report_1793\",\"detail\":\"Ad ad_37 primary report outcome-report_1793 pending settlement until 2026-11-09\"}]",
+  "rationale": "Fund ad_38 in scope_376 up to its ad limit of $77.00, achieving 10 confirmed qualifying outcomes at $10.39 per outcome with a 5.49% invalid estimate rate that meets the <=8% limit. Ad_37 has a pending primary report settling on November 9, 2026, which is after the decision deadline of November 8, 2026, and cannot be funded per the 8-outcome minimum requirement. The remaining $78.00 is left unallocated."
+ }
+}

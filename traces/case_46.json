@@ -1,0 +1,168 @@
+{
+ "case_id": "case_46",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3969,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_46\",\"campaign_id\":\"campaign_13\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-11\",\"decision_deadline\":\"2026-04-14\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:fanout\",\"text\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1081\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1082\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1083\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_162\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_163\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the calendar\",\"cta\":\"Learn More\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_58\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_59\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_60\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the scheduled post preview\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_61\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_62\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5777,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1081\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_58\",\"deliveries\":[{\"delivery_id\":\"delivery_1963\",\"scope_id\":\"scope_1081\",\"delivery_date\":\"2026-03-10\",\"impressions\":28315,\"clicks\":1415,\"interactions\":1765,\"video_starts\":null,\"spend_usd\":292.9,\"ad_id\":\"ad_58\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4126\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1415,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-04 through 2026-03-10.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":292.9,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1082\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":135.0},\"ads\":[{\"ad_id\":\"ad_58\",\"deliveries\":[{\"delivery_id\":\"delivery_1960\",\"scope_id\":\"scope_1082\",\"delivery_date\":\"2026-03-31\",\"impressions\":27235,\"clicks\":835,\"interactions\":970,\"video_starts\":null,\"spend_usd\":310.15,\"ad_id\":\"ad_58\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4125\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":835,\"reported_on\":\"2026-04-01\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-25 through 2026-03-31.\"},{\"report_id\":\"outcome-report_4119\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-04-03\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4120\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":75,\"reported_on\":\"2026-04-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4120\",\"count\":75,\"reported_on\":\"2026-04-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2029\",\"numerator\":25,\"denominator\":240,\"window_days\":3,\"reported_on\":\"2026-04-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":310.15,\"qualifying_outcomes\":75,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.14,\"outcomes_per_100usd\":24.18,\"net_value\":null,\"secondary_numerator\":25,\"secondary_denominator\":240,\"secondary_rate_pct\":10.42,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_61\",\"deliveries\":[{\"delivery_id\":\"delivery_1961\",\"scope_id\":\"scope_1082\",\"delivery_date\":\"2026-03-31\",\"impressions\":28098,\"clicks\":786,\"interactions\":979,\"video_starts\":null,\"spend_usd\":310.15,\"ad_id\":\"ad_61\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4121\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":255,\"reported_on\":\"2026-04-01\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4122\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-04-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4122\",\"count\":55,\"reported_on\":\"2026-04-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2030\",\"numerator\":25,\"denominator\":255,\"window_days\":3,\"reported_on\":\"2026-04-05\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":310.15,\"qualifying_outcomes\":55,\"primary_status\":\"confirmed\",\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_1963",
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1041,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_1963\",\"scope_id\":\"scope_1081\",\"delivery_date\":\"2026-03-10\",\"impressions\":28315,\"clicks\":1415,\"interactions\":1765,\"video_starts\":null,\"spend_usd\":292.9,\"ad_id\":\"ad_58\"}],\"scope\":[{\"scope_id\":\"scope_1081\",\"case_id\":\"case_46\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"New workspaces preparing a first announcement for two channels\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_58\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4126\",\"delivery_id\":\"delivery_1963\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1415,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-04 through 2026-03-10.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_46"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 642,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":135.0,\"ranked_candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1082\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.14,\"allocated_usd\":135.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_1082\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.64,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_1081\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_1083\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_1082"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context and campaign brief for case_46",
+      "source_id": "case_46"
+     },
+     {
+      "detail": "Scope scope_1082 eligibility and cap ($135.0)",
+      "source_id": "scope_1082"
+     },
+     {
+      "source_id": "outcome-report_4120",
+      "detail": "Performance and outcome report for ad_58 in scope_1082 (75 outcomes, cost per outcome $4.14, secondary rate 10.42% <= 12% limit)"
+     },
+     {
+      "source_id": "secondary-report_2029",
+      "detail": "Secondary report for ad_58 in scope_1082 (numerator 25, denominator 240, rate 10.42%)"
+     },
+     {
+      "detail": "Reference extract delivery_1963 for past campaign report in scope_1081 (ineligible, outbound clicks 1415, no confirmed outcomes)",
+      "source_id": "delivery_1963"
+     }
+    ],
+    "value_per_outcome_by_ad": {},
+    "creative_recommendations": [],
+    "rationale": "The past campaign report (delivery_1963) shows outbound clicks but no confirmed two-channel cross-post outcomes, so it does not provide a usable benchmark of cross-post conversion. In eligible scope_1082, ad_58 achieves the lowest cost per qualifying outcome at $4.14 while keeping the publication failure rate at 10.42% (passing the <= 12.0% limit). Allocate the entire $135 budget to ad_58 in scope_1082."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_1082"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context and campaign brief for case_46",
+      "source_id": "case_46"
+     },
+     {
+      "detail": "Scope scope_1082 eligibility and cap ($135.0)",
+      "source_id": "scope_1082"
+     },
+     {
+      "source_id": "outcome-report_4120",
+      "detail": "Performance and outcome report for ad_58 in scope_1082 (75 outcomes, cost per outcome $4.14, secondary rate 10.42% <= 12% limit)"
+     },
+     {
+      "source_id": "secondary-report_2029",
+      "detail": "Secondary report for ad_58 in scope_1082 (numerator 25, denominator 240, rate 10.42%)"
+     },
+     {
+      "detail": "Reference extract delivery_1963 for past campaign report in scope_1081 (ineligible, outbound clicks 1415, no confirmed outcomes)",
+      "source_id": "delivery_1963"
+     }
+    ],
+    "rationale": "The past campaign report (delivery_1963) shows outbound clicks but no confirmed two-channel cross-post outcomes, so it does not provide a usable benchmark of cross-post conversion. In eligible scope_1082, ad_58 achieves the lowest cost per qualifying outcome at $4.14 while keeping the publication failure rate at 10.42% (passing the <= 12.0% limit). Allocate the entire $135 budget to ad_58 in scope_1082.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_46",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"spend_usd\":310.15,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.14,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.42,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1082\"},\"spend_usd\":310.15,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.64,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.8,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and campaign brief for case_46\",\"source_id\":\"case_46\"},{\"detail\":\"Scope scope_1082 eligibility and cap ($135.0)\",\"source_id\":\"scope_1082\"},{\"source_id\":\"outcome-report_4120\",\"detail\":\"Performance and outcome report for ad_58 in scope_1082 (75 outcomes, cost per outcome $4.14, secondary rate 10.42% <= 12% limit)\"},{\"source_id\":\"secondary-report_2029\",\"detail\":\"Secondary report for ad_58 in scope_1082 (numerator 25, denominator 240, rate 10.42%)\"},{\"detail\":\"Reference extract delivery_1963 for past campaign report in scope_1081 (ineligible, outbound clicks 1415, no confirmed outcomes)\",\"source_id\":\"delivery_1963\"}]",
+  "rationale": "The past campaign report (delivery_1963) shows outbound clicks but no confirmed two-channel cross-post outcomes, so it does not provide a usable benchmark of cross-post conversion. In eligible scope_1082, ad_58 achieves the lowest cost per qualifying outcome at $4.14 while keeping the publication failure rate at 10.42% (passing the <= 12.0% limit). Allocate the entire $135 budget to ad_58 in scope_1082."
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "case_id": "case_62",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_62"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4635,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_62\",\"campaign_id\":\"campaign_29\",\"question\":\"Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-07\",\"decision_deadline\":\"2026-10-10\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:cursor\",\"text\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\"},\"scopes\":[{\"scope_id\":\"scope_674\",\"case_id\":\"case_62\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":20.0},{\"scope_id\":\"scope_675\",\"case_id\":\"case_62\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":75.0}],\"ads\":[{\"ad_id\":\"ad_135\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_136\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_137\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_138\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_185\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_186\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Learn More\",\"media_path\":\"media/cursor/review-agen"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_62"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3574,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_674\",\"case_id\":\"case_62\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":20.0},\"ads\":[{\"ad_id\":\"ad_135\",\"deliveries\":[{\"delivery_id\":\"delivery_1345\",\"scope_id\":\"scope_674\",\"delivery_date\":\"2026-09-19\",\"impressions\":40553,\"clicks\":1383,\"interactions\":1915,\"video_starts\":15460,\"spend_usd\":447.55,\"ad_id\":\"ad_135\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2832\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":720,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2833\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":110,\"reported_on\":\"2026-09-23\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2833\",\"count\":110,\"reported_on\":\"2026-09-23\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1414\",\"numerator\":70,\"denominator\":720,\"window_days\":3,\"reported_on\":\"2026-09-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_139\",\"scope_id\":\"scope_674\",\"ad_id\":\"ad_135\",\"max_spend_usd\":125.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-11\",\"reported_on\":\"2026-10-07\",\"reason\":\"Next release for worker slots for the assigned tests and review exercise.\"},\"summary\":{\"spend_usd\":447.55,\"qualifying_outcomes\":110,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.07,\"outcomes_per_100usd\":24.58,\"net_value\":null,\"secondary_numerator\":70,\"secondary_denominator\":720,\"secondary_rate_pct\":9.72,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_675\",\"case_id\":\"case_62\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":75.0},\"ads\":[{\"ad_id\":\"ad_136\",\"deliveries\":[{\"delivery_id\":\"delivery_1346\",\"scope_id\":\"scope_675\",\"delivery_date\":\"2026-09-19\",\"impressions\":43160,\"clicks\":1328,\"interactions\":1532,\"video_starts\":8130,\"spend_usd\":447.55,\"ad_id\":\"ad_136\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2834\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":580,\"reported_on\":\"2026-09-20\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2835\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-09-23\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2835\",\"count\":80,\"reported_on\":\"2026-09-23\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1415\",\"numerator\":60,\"denominator\":580,\"window_days\":3,\"reported_on\":\"2026-09-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_140\",\"scope_id\":\"scope_675\",\"ad_id\":\"ad_136\",\"max_spend_usd\":62.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-06\",\"reported_on\":\"2026-10-06\",\"reason\":\"Approved local backup capacity.\"},\"summary\":{\"spend_usd\":447.55,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.59,\"outcomes_per_100usd\":17.88,\"net_value\":null,\"secondary_numerator\":60,\"secondary_denominator\":580,\"secondary_rate_pct\":10.34,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_62"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_62"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_62"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 598,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_674\",\"scope_cap\":20.0,\"ad_limit_usd\":125.0,\"ad_limit_id\":\"ad-limit_139\",\"cost_per_outcome\":4.07,\"allocated_usd\":20.0},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_675\",\"scope_cap\":75.0,\"ad_limit_usd\":62.0,\"ad_limit_id\":\"ad-limit_140\",\"cost_per_outcome\":5.59,\"allocated_usd\":62.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_674\"},\"allocation_usd\":20},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"allocation_usd\":62}],\"unallocated_budget_usd\":43}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "rationale": "Allocate $20.00 to ad_135 in scope_674 (Northeast) reaching a cost per outcome of $4.07 with a 9.72% secondary failure rate, capped by the scope cap. Allocate $62.00 to ad_136 in scope_675 (West Coast) reaching $5.59 per outcome with a 10.34% secondary failure rate, capped by the ad limit. Both ads meet the secondary limit of <=12.0%. Total allocated budget is $82.00, leaving $43.00 unallocated.",
+    "allocations": [
+     {
+      "scope_id": "scope_674",
+      "allocation_usd": 20,
+      "ad_variant_id": "ad_135"
+     },
+     {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_675",
+      "allocation_usd": 62
+     }
+    ],
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_62",
+      "detail": "Case context for case_62"
+     },
+     {
+      "source_id": "delivery_1345",
+      "detail": "Performance metrics for scope_674 and ad_135"
+     },
+     {
+      "source_id": "delivery_1346",
+      "detail": "Performance metrics for scope_675 and ad_136"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_674",
+      "allocation_usd": 20,
+      "ad_variant_id": "ad_135"
+     },
+     {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_675",
+      "allocation_usd": 62
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_62",
+      "detail": "Case context for case_62"
+     },
+     {
+      "source_id": "delivery_1345",
+      "detail": "Performance metrics for scope_674 and ad_135"
+     },
+     {
+      "source_id": "delivery_1346",
+      "detail": "Performance metrics for scope_675 and ad_136"
+     }
+    ],
+    "rationale": "Allocate $20.00 to ad_135 in scope_674 (Northeast) reaching a cost per outcome of $4.07 with a 9.72% secondary failure rate, capped by the scope cap. Allocate $62.00 to ad_136 in scope_675 (West Coast) reaching $5.59 per outcome with a 10.34% secondary failure rate, capped by the ad limit. Both ads meet the secondary limit of <=12.0%. Total allocated budget is $82.00, leaving $43.00 unallocated."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_62",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_674\"},\"allocation_usd\":20},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": 43,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_674\"},\"spend_usd\":447.55,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.72,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"spend_usd\":447.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.59,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.34,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_62\",\"detail\":\"Case context for case_62\"},{\"source_id\":\"delivery_1345\",\"detail\":\"Performance metrics for scope_674 and ad_135\"},{\"source_id\":\"delivery_1346\",\"detail\":\"Performance metrics for scope_675 and ad_136\"}]",
+  "rationale": "Allocate $20.00 to ad_135 in scope_674 (Northeast) reaching a cost per outcome of $4.07 with a 9.72% secondary failure rate, capped by the scope cap. Allocate $62.00 to ad_136 in scope_675 (West Coast) reaching $5.59 per outcome with a 10.34% secondary failure rate, capped by the ad limit. Both ads meet the secondary limit of <=12.0%. Total allocated budget is $82.00, leaving $43.00 unallocated."
+ }
+}

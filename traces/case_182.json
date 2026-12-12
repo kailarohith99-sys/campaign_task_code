@@ -1,0 +1,541 @@
+{
+ "case_id": "case_182",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_182"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4485,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_182\",\"campaign_id\":\"campaign_12\",\"question\":\"Ramp wants more qualified demo attendees from finance teams. Design a comparison that tests whether a concrete cost-ownership example makes the offer clearer. Use the mature evidence to fund the approved rollout placements in Northeast and West Coast up to their applicable caps. Assess a separate test slot in Northeast using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Token Spend Management demo per qualifying company.\",\"as_of\":\"2026-01-13\",\"decision_deadline\":\"2026-01-17\",\"budget_usd\":196.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"brief\":{\"source_id\":\"brief:ramp\",\"text\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\"},\"scopes\":[{\"scope_id\":\"scope_307\",\"case_id\":\"case_182\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"qualified finance and operations teams\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":98.0},{\"scope_id\":\"scope_308\",\"case_id\":\"case_182\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"qualified finance and operations teams\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":73.0}],\"ads\":[{\"ad_id\":\"ad_160\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_161\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"See Details\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_54\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_55\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media_path\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_56\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate co"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_182"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4481,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_307\",\"case_id\":\"case_182\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"qualified finance and operations teams\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":98.0},\"ads\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_780\",\"scope_id\":\"scope_307\",\"delivery_date\":\"2026-01-02\",\"impressions\":7730,\"clicks\":218,\"interactions\":252,\"video_starts\":null,\"spend_usd\":102.0,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1560\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":52,\"reported_on\":\"2026-01-03\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1559\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":25,\"reported_on\":\"2026-01-07\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1559\",\"count\":25,\"reported_on\":\"2026-01-07\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_849\",\"numerator\":9,\"denominator\":52,\"window_days\":5,\"reported_on\":\"2026-01-07\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_40\",\"scope_id\":\"scope_307\",\"ad_id\":\"ad_54\",\"max_spend_usd\":60.0,\"remaining_capacity\":null,\"effective_on\":\"2026-01-12\",\"reported_on\":\"2026-01-12\",\"reason\":\"Signed placement clearance for the current rollout.\"},\"summary\":{\"spend_usd\":102.0,\"qualifying_outcomes\":25,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.08,\"outcomes_per_100usd\":24.51,\"net_value\":null,\"secondary_numerator\":9,\"secondary_denominator\":52,\"secondary_rate_pct\":17.31,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_55\",\"deliveries\":[{\"delivery_id\":\"delivery_782\",\"scope_id\":\"scope_307\",\"delivery_date\":\"2026-01-02\",\"impressions\":8550,\"clicks\":296,\"interactions\":330,\"video_starts\":null,\"spend_usd\":102.0,\"ad_id\":\"ad_55\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1564\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":60,\"reported_on\":\"2026-01-03\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1563\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-01-07\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1563\",\"count\":32,\"reported_on\":\"2026-01-07\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_851\",\"numerator\":14,\"denominator\":60,\"window_days\":5,\"reported_on\":\"2026-01-07\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":102.0,\"qualifying_outcomes\":32,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.19,\"outcomes_per_100usd\":31.37,\"net_value\":null,\"secondary_numerator\":14,\"secondary_denominator\":60,\"secondary_rate_pct\":23.33,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_308\",\"case_id\":\"case_182\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"qualified finance and operations teams\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":73.0},\"ads\":[{\"ad_id\":\"ad_55\",\"deliveries\":[{\"delivery_id\":\"delivery_781\",\"scope_id\":\"scope_308\",\"delivery_date\":\"2026-01-02\",\"impressions\":8140,\"clicks\":257,\"interactions\":291,\"video_starts\":null,\"spend_usd\":102.0,\"ad_id\":\"ad_55\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1562\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-01-03\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1561\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-01-07\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1561\",\"count\":20,\"reported_on\":\"2026-01-07\",\"settles_on\":null},\"secondary_report\":{\"repor"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_182"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_182"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_182"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 663,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":196.0,\"ranked_candidates\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_307\",\"scope_cap\":98.0,\"ad_limit_usd\":60.0,\"ad_limit_id\":\"ad-limit_40\",\"cost_per_outcome\":4.08,\"allocated_usd\":60.0},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_308\",\"scope_cap\":73.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.1,\"allocated_usd\":73.0}],\"rejected\":[{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_307\",\"reason\":\"secondary 23.33% fails <= 20.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"allocation_usd\":73}],\"unallocated_budget_usd\":63}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_182",
+      "detail": "Case context and requirements."
+     },
+     {
+      "source_id": "scope_307",
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0."
+     },
+     {
+      "source_id": "scope_308",
+      "detail": "Scope 308 cap is $73.0."
+     },
+     {
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes).",
+      "source_id": "outcome-report_1559"
+     },
+     {
+      "source_id": "secondary-report_851",
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit)."
+     },
+     {
+      "source_id": "outcome-report_1561",
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes)."
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "allocation_usd": 60,
+      "scope_id": "scope_307"
+     },
+     {
+      "scope_id": "scope_308",
+      "allocation_usd": 73,
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "ad copy",
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "ad_variant_id": null,
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "source_id": "ad_56"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "estimated_cost_usd": 60,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle."
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is earmarked for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The decision deadline of Jan 17 supports this testing plan."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "allocation_usd": 60,
+      "scope_id": "scope_307"
+     },
+     {
+      "scope_id": "scope_308",
+      "allocation_usd": 73,
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "ad copy",
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "ad_variant_id": null,
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "source_id": "ad_56"
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_deadline": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "estimated_cost_usd": 60,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_182",
+      "detail": "Case context and requirements."
+     },
+     {
+      "source_id": "scope_307",
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0."
+     },
+     {
+      "source_id": "scope_308",
+      "detail": "Scope 308 cap is $73.0."
+     },
+     {
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes).",
+      "source_id": "outcome-report_1559"
+     },
+     {
+      "source_id": "secondary-report_851",
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit)."
+     },
+     {
+      "source_id": "outcome-report_1561",
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes)."
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is earmarked for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The decision deadline of Jan 17 supports this testing plan."
+   },
+   "validator_errors": [
+    "the request prices the test: proposed comparison needs available_for_test_usd"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_182",
+      "detail": "Case context and requirements."
+     },
+     {
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0.",
+      "source_id": "scope_307"
+     },
+     {
+      "source_id": "scope_308",
+      "detail": "Scope 308 cap is $73.0."
+     },
+     {
+      "source_id": "outcome-report_1559",
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes)."
+     },
+     {
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit).",
+      "source_id": "secondary-report_851"
+     },
+     {
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes).",
+      "source_id": "outcome-report_1561"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle.",
+      "fits_budget": true,
+      "fits_deadline": true,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ],
+      "status": "proposed",
+      "estimated_cost_usd": 60,
+      "available_for_test_usd": 63
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "ad copy",
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "source_id": "ad_56"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "scope_id": "scope_307",
+      "allocation_usd": 60
+     },
+     {
+      "allocation_usd": 73,
+      "scope_id": "scope_308",
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is available for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The budget and decision deadline of Jan 17 support this testing plan."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_54",
+      "scope_id": "scope_307",
+      "allocation_usd": 60
+     },
+     {
+      "allocation_usd": 73,
+      "scope_id": "scope_308",
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "ad copy",
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "source_id": "ad_56"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle.",
+      "fits_budget": true,
+      "fits_deadline": true,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ],
+      "status": "proposed",
+      "estimated_cost_usd": 60,
+      "available_for_test_usd": 63
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_182",
+      "detail": "Case context and requirements."
+     },
+     {
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0.",
+      "source_id": "scope_307"
+     },
+     {
+      "source_id": "scope_308",
+      "detail": "Scope 308 cap is $73.0."
+     },
+     {
+      "source_id": "outcome-report_1559",
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes)."
+     },
+     {
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit).",
+      "source_id": "secondary-report_851"
+     },
+     {
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes).",
+      "source_id": "outcome-report_1561"
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is available for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The budget and decision deadline of Jan 17 support this testing plan."
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_307",
+      "allocation_usd": 60,
+      "ad_variant_id": "ad_54"
+     },
+     {
+      "allocation_usd": 73,
+      "scope_id": "scope_308",
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and requirements.",
+      "source_id": "case_182"
+     },
+     {
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0.",
+      "source_id": "scope_307"
+     },
+     {
+      "detail": "Scope 308 cap is $73.0.",
+      "source_id": "scope_308"
+     },
+     {
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes).",
+      "source_id": "outcome-report_1559"
+     },
+     {
+      "source_id": "secondary-report_851",
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit)."
+     },
+     {
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes).",
+      "source_id": "outcome-report_1561"
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is available for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The budget and decision deadline of Jan 17 support this testing plan.",
+    "comparisons": [
+     {
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle.",
+      "available_for_test_usd": 63,
+      "status": "proposed",
+      "fits_budget": true,
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "estimated_cost_usd": 60,
+      "fits_deadline": true,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ]
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "ad_variant_id": null,
+      "source_id": "ad_56",
+      "element": "ad copy"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_307",
+      "allocation_usd": 60,
+      "ad_variant_id": "ad_54"
+     },
+     {
+      "allocation_usd": 73,
+      "scope_id": "scope_308",
+      "ad_variant_id": "ad_55"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "Test if concrete examples clarify cost-ownership to improve demo attendance rates.",
+      "proposed_change": "Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'",
+      "ad_variant_id": null,
+      "source_id": "ad_56",
+      "element": "ad copy"
+     }
+    ],
+    "comparisons": [
+     {
+      "decision_rule": "Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle.",
+      "available_for_test_usd": 63,
+      "status": "proposed",
+      "fits_budget": true,
+      "varied": [
+       "ad copy concrete example"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "estimated_cost_usd": 60,
+      "fits_deadline": true,
+      "arms": [
+       "Control: General Cost Ownership Ad (ad_56)",
+       "Test: Concrete Cost-Ownership Example (new ad)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and requirements.",
+      "source_id": "case_182"
+     },
+     {
+      "detail": "Scope 307 cap is $98.0 and ad_54 limit is $60.0.",
+      "source_id": "scope_307"
+     },
+     {
+      "detail": "Scope 308 cap is $73.0.",
+      "source_id": "scope_308"
+     },
+     {
+      "detail": "Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes).",
+      "source_id": "outcome-report_1559"
+     },
+     {
+      "source_id": "secondary-report_851",
+      "detail": "Ad 55 in Scope 307: 23.33% no-show rate (fails limit)."
+     },
+     {
+      "detail": "Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes).",
+      "source_id": "outcome-report_1561"
+     }
+    ],
+    "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is available for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The budget and decision deadline of Jan 17 support this testing plan."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_182",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"allocation_usd\":73}]",
+  "unallocated_budget_usd": 63,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102.0,\"qualifying_outcomes\":25,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.08,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.31,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102.0,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":23.33,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"spend_usd\":102.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.1,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"Test if concrete examples clarify cost-ownership to improve demo attendance rates.\",\"proposed_change\":\"Add a concrete example to ad_56: 'For example, see exactly how much your Marketing team spent on OpenAI last month.'\",\"ad_variant_id\":null,\"source_id\":\"ad_56\",\"element\":\"ad copy\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if cost per attended demo is lower and the qualified demo no-show rate remains <= 20% after both arms settle.\",\"available_for_test_usd\":63,\"status\":\"proposed\",\"fits_budget\":true,\"varied\":[\"ad copy concrete example\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"estimated_cost_usd\":60,\"fits_deadline\":true,\"arms\":[\"Control: General Cost Ownership Ad (ad_56)\",\"Test: Concrete Cost-Ownership Example (new ad)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and requirements.\",\"source_id\":\"case_182\"},{\"detail\":\"Scope 307 cap is $98.0 and ad_54 limit is $60.0.\",\"source_id\":\"scope_307\"},{\"detail\":\"Scope 308 cap is $73.0.\",\"source_id\":\"scope_308\"},{\"detail\":\"Ad 54 in Scope 307: $4.08 per outcome, 17.31% no-show rate (passes).\",\"source_id\":\"outcome-report_1559\"},{\"source_id\":\"secondary-report_851\",\"detail\":\"Ad 55 in Scope 307: 23.33% no-show rate (fails limit).\"},{\"detail\":\"Ad 55 in Scope 308: $5.10 per outcome, 18.0% no-show rate (passes).\",\"source_id\":\"outcome-report_1561\"}]",
+  "rationale": "I have allocated $60.0 to ad_54 in the Northeast (ad_54 reaches the ad limit) and $73.0 to ad_55 in the West Coast. Ad 55 failed the no-show limit in the Northeast (23.33%) and was excluded. The remaining $63.0 is available for the proposed A/B test in the Northeast, which fits the $24/arm minimum and setup fee. The budget and decision deadline of Jan 17 support this testing plan."
+ }
+}

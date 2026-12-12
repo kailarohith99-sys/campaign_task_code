@@ -1,0 +1,202 @@
+{
+ "case_id": "case_88",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_88"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4715,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_88\",\"campaign_id\":\"campaign_01\",\"question\":\"Approve the next IKEA bookings in New York City and Chicago, then tell us whether the balance can buy the model-check opening test in New York City. Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met. Only confirmed fulfilled requests for eligible dresser models count.\",\"as_of\":\"2026-01-27\",\"decision_deadline\":\"2026-01-30\",\"budget_usd\":166.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_kit_request\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"kit_eligibility_rejection_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:ikea\",\"text\":\"# IKEA · Get the free wall-anchoring kit\\n\\n- **Campaign ID** `campaign_01`\\n\\n## What the campaign is about\\n\\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff.\\n\"},\"scopes\":[{\"scope_id\":\"scope_289\",\"case_id\":\"case_88\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":99.0},{\"scope_id\":\"scope_290\",\"case_id\":\"case_88\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":68.0}],\"ads\":[{\"ad_id\":\"ad_01\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_02\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Get your free kit Safer homes start here\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_03\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_04\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/wall-anchoring-dresser-1642332730796213.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_05\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_143\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"},{\"ad_id\":\"ad_144\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model an"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_88"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4905,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_289\",\"case_id\":\"case_88\",\"country\":\"US\",\"region\":\"New York City\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":99.0},\"ads\":[{\"ad_id\":\"ad_01\",\"deliveries\":[{\"delivery_id\":\"delivery_753\",\"scope_id\":\"scope_289\",\"delivery_date\":\"2026-01-16\",\"impressions\":5365,\"clicks\":174,\"interactions\":208,\"video_starts\":null,\"spend_usd\":91.0,\"ad_id\":\"ad_01\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1506\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":48,\"reported_on\":\"2026-01-17\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1505\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":21,\"reported_on\":\"2026-01-19\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1505\",\"count\":21,\"reported_on\":\"2026-01-19\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_822\",\"numerator\":4,\"denominator\":48,\"window_days\":3,\"reported_on\":\"2026-01-19\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_13\",\"scope_id\":\"scope_289\",\"ad_id\":\"ad_01\",\"max_spend_usd\":81.0,\"remaining_capacity\":null,\"effective_on\":\"2026-01-26\",\"reported_on\":\"2026-01-26\",\"reason\":\"Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"},\"summary\":{\"spend_usd\":91.0,\"qualifying_outcomes\":21,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.33,\"outcomes_per_100usd\":23.08,\"net_value\":null,\"secondary_numerator\":4,\"secondary_denominator\":48,\"secondary_rate_pct\":8.33,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_05\",\"deliveries\":[{\"delivery_id\":\"delivery_755\",\"scope_id\":\"scope_289\",\"delivery_date\":\"2026-01-16\",\"impressions\":6185,\"clicks\":252,\"interactions\":286,\"video_starts\":null,\"spend_usd\":91.0,\"ad_id\":\"ad_05\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1510\",\"event\":\"kit_request_started\",\"stage\":\"funnel\",\"count\":56,\"reported_on\":\"2026-01-17\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1509\",\"event\":\"confirmed_eligible_kit_request\",\"stage\":\"outcome\",\"count\":28,\"reported_on\":\"2026-01-19\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1509\",\"count\":28,\"reported_on\":\"2026-01-19\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_824\",\"numerator\":8,\"denominator\":56,\"window_days\":3,\"reported_on\":\"2026-01-19\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":91.0,\"qualifying_outcomes\":28,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.25,\"outcomes_per_100usd\":30.77,\"net_value\":null,\"secondary_numerator\":8,\"secondary_denominator\":56,\"secondary_rate_pct\":14.29,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_290\",\"case_id\":\"case_88\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"eligible dresser owners\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":68.0},\"ads\":[{\"ad_id\":\"ad_05\",\"deliveries\":[{\"delivery_id\":\"delivery_754\",\"scope_id\":\"scope_290\",\"delivery_date\":\"2026-01-16\",\"impressions\":5775,\"clicks\":213,\"interactions\":247,\"video_starts\":null,\"spend_usd\":91.0,\"ad_id\":\"ad_05\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1508\",\"event\":\"kit_request_starte"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_88"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_88"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_88",
+    "record_id": "ad-limit_13"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 696,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_13\",\"scope_id\":\"scope_289\",\"ad_id\":\"ad_01\",\"max_spend_usd\":81.0,\"remaining_capacity\":null,\"effective_on\":\"2026-01-26\",\"reported_on\":\"2026-01-26\",\"reason\":\"Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"}]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_88",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 664,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":166.0,\"ranked_candidates\":[{\"ad_id\":\"ad_01\",\"scope_id\":\"scope_289\",\"scope_cap\":99.0,\"ad_limit_usd\":81.0,\"ad_limit_id\":\"ad-limit_13\",\"cost_per_outcome\":4.33,\"allocated_usd\":81.0},{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_290\",\"scope_cap\":68.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.07,\"allocated_usd\":68.0}],\"rejected\":[{\"ad_id\":\"ad_05\",\"scope_id\":\"scope_289\",\"reason\":\"secondary 14.29% fails <= 12.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}],\"unallocated_budget_usd\":17}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_88",
+    "record_id": "ad_01"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 317,
+   "images": [],
+   "content": "{\"records\":[{\"ad_id\":\"ad_01\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"}]}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_88",
+    "record_id": "ad_05"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 304,
+   "images": [],
+   "content": "{\"records\":[{\"ad_id\":\"ad_05\",\"campaign_id\":\"campaign_01\",\"ad_copy\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"cta\":\"Learn More\",\"media_path\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\",\"ad_source\":\"campaign\",\"brand\":\"IKEA\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_88",
+      "detail": "Case context for case_88 with request parameters, budget, and scopes"
+     },
+     {
+      "detail": "Brief for IKEA campaign campaign_01",
+      "source_id": "brief:ikea"
+     },
+     {
+      "source_id": "outcome-report_1505",
+      "detail": "Performance of ad_01 in scope_289 meeting secondary rate 8.33% <= 12%"
+     },
+     {
+      "detail": "Performance of ad_05 in scope_290 meeting secondary rate 8.89% <= 12%",
+      "source_id": "outcome-report_1507"
+     },
+     {
+      "detail": "Ad limit 13 specifying max spend USD 81.0 for ad_01 in scope_289 and test parameters",
+      "source_id": "ad-limit_13"
+     }
+    ],
+    "allocations": [
+     {
+      "scope_id": "scope_289",
+      "ad_variant_id": "ad_01",
+      "allocation_usd": 81
+     },
+     {
+      "allocation_usd": 68,
+      "scope_id": "scope_290",
+      "ad_variant_id": "ad_05"
+     }
+    ],
+    "creative_recommendations": [],
+    "rationale": "Fund ad_01 in New York City (scope_289) up to its $81 limit (cost per confirmed outcome $4.33, rejection rate 8.33%) and ad_05 in Chicago (scope_290) for $68 (cost per outcome $6.07, rejection rate 8.89%). Ad_05 in NYC fails the secondary limit at 14.29%. The remaining $17 balance cannot buy the model-check opening test in NYC, which requires $50 ($22 media floor per arm plus $6 setup). Furthermore, starting the test on January 28 with 15 required recipients per arm at 18 per day plus 2 review days yields a result date of January 31, missing the January 30 deadline."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_289",
+      "ad_variant_id": "ad_01",
+      "allocation_usd": 81
+     },
+     {
+      "allocation_usd": 68,
+      "scope_id": "scope_290",
+      "ad_variant_id": "ad_05"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_88",
+      "detail": "Case context for case_88 with request parameters, budget, and scopes"
+     },
+     {
+      "detail": "Brief for IKEA campaign campaign_01",
+      "source_id": "brief:ikea"
+     },
+     {
+      "source_id": "outcome-report_1505",
+      "detail": "Performance of ad_01 in scope_289 meeting secondary rate 8.33% <= 12%"
+     },
+     {
+      "detail": "Performance of ad_05 in scope_290 meeting secondary rate 8.89% <= 12%",
+      "source_id": "outcome-report_1507"
+     },
+     {
+      "detail": "Ad limit 13 specifying max spend USD 81.0 for ad_01 in scope_289 and test parameters",
+      "source_id": "ad-limit_13"
+     }
+    ],
+    "rationale": "Fund ad_01 in New York City (scope_289) up to its $81 limit (cost per confirmed outcome $4.33, rejection rate 8.33%) and ad_05 in Chicago (scope_290) for $68 (cost per outcome $6.07, rejection rate 8.89%). Ad_05 in NYC fails the secondary limit at 14.29%. The remaining $17 balance cannot buy the model-check opening test in NYC, which requires $50 ($22 media floor per arm plus $6 setup). Furthermore, starting the test on January 28 with 15 required recipients per arm at 18 per day plus 2 review days yields a result date of January 31, missing the January 30 deadline."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_88",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}]",
+  "unallocated_budget_usd": 17,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.33,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.25,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"spend_usd\":91.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.89,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_88\",\"detail\":\"Case context for case_88 with request parameters, budget, and scopes\"},{\"detail\":\"Brief for IKEA campaign campaign_01\",\"source_id\":\"brief:ikea\"},{\"source_id\":\"outcome-report_1505\",\"detail\":\"Performance of ad_01 in scope_289 meeting secondary rate 8.33% <= 12%\"},{\"detail\":\"Performance of ad_05 in scope_290 meeting secondary rate 8.89% <= 12%\",\"source_id\":\"outcome-report_1507\"},{\"detail\":\"Ad limit 13 specifying max spend USD 81.0 for ad_01 in scope_289 and test parameters\",\"source_id\":\"ad-limit_13\"}]",
+  "rationale": "Fund ad_01 in New York City (scope_289) up to its $81 limit (cost per confirmed outcome $4.33, rejection rate 8.33%) and ad_05 in Chicago (scope_290) for $68 (cost per outcome $6.07, rejection rate 8.89%). Ad_05 in NYC fails the secondary limit at 14.29%. The remaining $17 balance cannot buy the model-check opening test in NYC, which requires $50 ($22 media floor per arm plus $6 setup). Furthermore, starting the test on January 28 with 15 required recipients per arm at 18 per day plus 2 review days yields a result date of January 31, missing the January 30 deadline."
+ }
+}

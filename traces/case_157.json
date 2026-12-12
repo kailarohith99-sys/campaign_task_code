@@ -1,0 +1,222 @@
+{
+ "case_id": "case_157",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_157"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3557,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_157\",\"campaign_id\":\"campaign_21\",\"question\":\"Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use first app order browsing wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\",\"as_of\":\"2026-10-16\",\"decision_deadline\":\"2026-10-20\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_first_app_order_from_new_install\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:puma\",\"text\":\"# PUMA · Turn early-access interest into a first PUMA app order\\n\\n- **Campaign ID** `campaign_21`\\n\\n## What the campaign is about\\n\\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first app order.\\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\\n\\n## Budget\\n\\n- **Total budget** USD 740.\\n- **Testing allowance** Up to USD 370 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1141\",\"case_id\":\"case_157\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"First-time PUMA app shoppers comparing items in the drop\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1142\",\"case_id\":\"case_157\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"First-time PUMA app shoppers comparing items in the drop\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_100\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Early Access and much more are waiting for you on the PUMA App PUMA APP\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_174\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Check the PUMA app for products you can order during the drop.\\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_97\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_98\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_99\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_157"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4347,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1141\",\"case_id\":\"case_157\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"First-time PUMA app shoppers comparing items in the drop\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_97\",\"deliveries\":[{\"delivery_id\":\"delivery_2044\",\"scope_id\":\"scope_1141\",\"delivery_date\":\"2026-10-03\",\"impressions\":38582,\"clicks\":963,\"interactions\":1337,\"video_starts\":null,\"spend_usd\":513.18,\"ad_id\":\"ad_97\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4294\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":324,\"reported_on\":\"2026-10-04\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4295\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":114,\"reported_on\":\"2026-10-07\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4295\",\"count\":114,\"reported_on\":\"2026-10-07\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2101\",\"numerator\":24,\"denominator\":324,\"window_days\":7,\"reported_on\":\"2026-10-12\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.5,\"outcomes_per_100usd\":22.21,\"net_value\":null,\"secondary_numerator\":24,\"secondary_denominator\":324,\"secondary_rate_pct\":7.41,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_98\",\"deliveries\":[{\"delivery_id\":\"delivery_2045\",\"scope_id\":\"scope_1141\",\"delivery_date\":\"2026-10-03\",\"impressions\":28736,\"clicks\":822,\"interactions\":1074,\"video_starts\":null,\"spend_usd\":513.18,\"ad_id\":\"ad_98\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4296\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":342,\"reported_on\":\"2026-10-05\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4297\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":114,\"reported_on\":\"2026-10-07\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4297\",\"count\":114,\"reported_on\":\"2026-10-07\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2102\",\"numerator\":24,\"denominator\":342,\"window_days\":7,\"reported_on\":\"2026-10-11\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.5,\"outcomes_per_100usd\":22.21,\"net_value\":null,\"secondary_numerator\":24,\"secondary_denominator\":342,\"secondary_rate_pct\":7.02,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1142\",\"case_id\":\"case_157\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"First-time PUMA app shoppers comparing items in the drop\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_99\",\"deliveries\":[{\"delivery_id\":\"delivery_2046\",\"scope_id\":\"scope_1142\",\"delivery_date\":\"2026-09-19\",\"impressions\":40921,\"clicks\":1634,\"interactions\":2227,\"video_starts\":null,\"spend_usd\":625.02,\"ad_id\":\"ad_99\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4298\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":759,\"reported_on\":\"2026-09-22\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4299\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":150,\"reported_on\":\"2026-09-23\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4299\",\"count\":150,\"reported_on\":\"2026-09-23\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2103\",\"numerator\":55,\"denominator\":759,\"window_days\":7,\"reported_on\":\"2026-09-26\",\"settles_on\":null},\"secondary_publi"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_157"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_157"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1228,
+   "images": [
+    "ad_97 image"
+   ],
+   "content": "{\"ad_id\":\"ad_97\",\"brand\":\"PUMA\",\"ad_source\":\"campaign\",\"ad_copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"duration_s\":null,\"media_description\":\"**Subject:** Promotional image for a Puma apparel and footwear campaign featuring two models in a retro-styled indoor setting.\\n\\n**Product Presentation:** The male model wears a matching patterned track jacket and track pants set, a red t-shirt, a dark cap, and red-and-white Puma sneakers. The female model wears a dark cropped top, a red plaid long skirt, and red shoes. \\n\\n**Background:** A room with beige-yellow walls decorated with posters. On the left, a wooden table holds a silver boombox. On the right, a multi-tiered metal utility cart holds a small blue fan, and a red speaker box sits on the floor near the male model.\\n\\n**Visible Text Quoted Exactly:**\\n* Top left: \\\"Puma\\\" logo (jumping cat silhouette).\\n* Above the boombox, two framed posters with text, though exact wording is illegible due to resolution.\\n\\n**Offers and Badges:** No specific promotional offers, discounts, or badges are visible in the image.\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_98"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 914,
+   "images": [
+    "ad_98 image"
+   ],
+   "content": "{\"ad_id\":\"ad_98\",\"brand\":\"PUMA\",\"ad_source\":\"campaign\",\"ad_copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"duration_s\":null,\"media_description\":\"- **Subject:** A young woman with braided hair leaning against a white block, looking towards the camera while holding a black smartphone.\\n- **People:** One Black woman wearing a black Puma jacket with white stripes on the sleeves and a white t-shirt.\\n- **Product Presentation:** The woman is holding a smartphone; a Puma logo is visible on the jacket's left chest and in the top right corner of the image.\\n- **Background:** A studio setting with a white backdrop lit with purple/magenta lighting, overhead equipment, and a tripod.\\n- **Visible Text:** None other than the Puma logos.\\n- **Offers or Badges:** None.\"}"
+  },
+  {
+   "assistant_text": [
+    "thought\n"
+   ]
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_157"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 568,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_1141\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.5,\"allocated_usd\":130.0},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_1141\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.5,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_99\",\"scope_id\":\"scope_1142\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Fund ad_97 in scope_1141 as it matches the primary outcome requirement and stays well within the 10% seven-day uninstall limit. While ad_98 and ad_97 have identical costs per outcome ($4.50), ad_98 features a slightly lower uninstall rate (7.02% vs 7.41%) and shows the app browsing context more clearly. To satisfy the placement requirement for app browsing, propose moving the order cue earlier in ad_98's copy to potentially lower low-intent installs further.",
+    "creative_recommendations": [
+     {
+      "proposed_change": "Move the 'place your first app order' cue to the start of the copy.",
+      "source_id": "secondary-report_2102",
+      "ad_variant_id": "ad_98",
+      "reason": "Currently, ad_98 shows a lower uninstall rate (7.02% vs 7.41%) and is more visually aligned with app browsing. Placing the order cue earlier may further reduce low-intent installs.",
+      "element": "copy"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "case_157; scope_1141 eligibility=1, max_spend=$130.0; ad_97/ad_98 meet secondary limit <= 10%; ad_97 cost_per_outcome=4.5.",
+      "source_id": "case_157"
+     },
+     {
+      "detail": "ad_97 uninstall rate 7.41% (confirmed).",
+      "source_id": "secondary-report_2101"
+     },
+     {
+      "detail": "ad_98 uninstall rate 7.02% (confirmed).",
+      "source_id": "secondary-report_2102"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "decision_rule": "Switch if the first-order cue is moved earlier, effectively reducing the low-intent install rate without exceeding the 10% seven-day uninstall limit.",
+      "arms": [
+       "ad_97",
+       "ad_98"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "varied": [
+       "first-order cue placement in copy"
+      ]
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_97",
+      "scope_id": "scope_1141"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_97",
+      "scope_id": "scope_1141"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "proposed_change": "Move the 'place your first app order' cue to the start of the copy.",
+      "source_id": "secondary-report_2102",
+      "ad_variant_id": "ad_98",
+      "reason": "Currently, ad_98 shows a lower uninstall rate (7.02% vs 7.41%) and is more visually aligned with app browsing. Placing the order cue earlier may further reduce low-intent installs.",
+      "element": "copy"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "decision_rule": "Switch if the first-order cue is moved earlier, effectively reducing the low-intent install rate without exceeding the 10% seven-day uninstall limit.",
+      "arms": [
+       "ad_97",
+       "ad_98"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "varied": [
+       "first-order cue placement in copy"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "case_157; scope_1141 eligibility=1, max_spend=$130.0; ad_97/ad_98 meet secondary limit <= 10%; ad_97 cost_per_outcome=4.5.",
+      "source_id": "case_157"
+     },
+     {
+      "detail": "ad_97 uninstall rate 7.41% (confirmed).",
+      "source_id": "secondary-report_2101"
+     },
+     {
+      "detail": "ad_98 uninstall rate 7.02% (confirmed).",
+      "source_id": "secondary-report_2102"
+     }
+    ],
+    "rationale": "Fund ad_97 in scope_1141 as it matches the primary outcome requirement and stays well within the 10% seven-day uninstall limit. While ad_98 and ad_97 have identical costs per outcome ($4.50), ad_98 features a slightly lower uninstall rate (7.02% vs 7.41%) and shows the app browsing context more clearly. To satisfy the placement requirement for app browsing, propose moving the order cue earlier in ad_98's copy to potentially lower low-intent installs further."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_157",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Move the 'place your first app order' cue to the start of the copy.\",\"source_id\":\"secondary-report_2102\",\"ad_variant_id\":\"ad_98\",\"reason\":\"Currently, ad_98 shows a lower uninstall rate (7.02% vs 7.41%) and is more visually aligned with app browsing. Placing the order cue earlier may further reduce low-intent installs.\",\"element\":\"copy\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"decision_rule\":\"Switch if the first-order cue is moved earlier, effectively reducing the low-intent install rate without exceeding the 10% seven-day uninstall limit.\",\"arms\":[\"ad_97\",\"ad_98\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"spend per arm\"],\"varied\":[\"first-order cue placement in copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"case_157; scope_1141 eligibility=1, max_spend=$130.0; ad_97/ad_98 meet secondary limit <= 10%; ad_97 cost_per_outcome=4.5.\",\"source_id\":\"case_157\"},{\"detail\":\"ad_97 uninstall rate 7.41% (confirmed).\",\"source_id\":\"secondary-report_2101\"},{\"detail\":\"ad_98 uninstall rate 7.02% (confirmed).\",\"source_id\":\"secondary-report_2102\"}]",
+  "rationale": "Fund ad_97 in scope_1141 as it matches the primary outcome requirement and stays well within the 10% seven-day uninstall limit. While ad_98 and ad_97 have identical costs per outcome ($4.50), ad_98 features a slightly lower uninstall rate (7.02% vs 7.41%) and shows the app browsing context more clearly. To satisfy the placement requirement for app browsing, propose moving the order cue earlier in ad_98's copy to potentially lower low-intent installs further."
+ }
+}

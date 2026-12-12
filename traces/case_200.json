@@ -1,0 +1,193 @@
+{
+ "case_id": "case_200",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_200"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4101,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_200\",\"campaign_id\":\"campaign_18\",\"question\":\"Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-04\",\"decision_deadline\":\"2026-07-08\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:amazon\",\"text\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_200\",\"case_id\":\"case_200\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_201\",\"case_id\":\"case_200\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_170\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_220\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_221\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_81\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_82\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_83\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_84\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"Shop Now\",\"media_path\""
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_200"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4330,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_200\",\"case_id\":\"case_200\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_81\",\"deliveries\":[{\"delivery_id\":\"delivery_634\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2055,\"interactions\":2329,\"video_starts\":4926,\"spend_usd\":790.32,\"ad_id\":\"ad_81\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1323\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":738,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1324\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1324\",\"count\":78,\"reported_on\":\"2026-06-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_727\",\"numerator\":60,\"denominator\":678,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary_status\":\"confirmed\",\"cost_per_outcome\":10.13,\"outcomes_per_100usd\":9.87,\"net_value\":null,\"secondary_numerator\":60,\"secondary_denominator\":678,\"secondary_rate_pct\":8.85,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_170\",\"deliveries\":[{\"delivery_id\":\"delivery_635\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2624,\"interactions\":3172,\"video_starts\":6306,\"spend_usd\":790.32,\"ad_id\":\"ad_170\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1325\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":730,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1326\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":132,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1326\",\"count\":132,\"reported_on\":\"2026-06-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_728\",\"numerator\":null,\"denominator\":528,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":\"2026-07-09\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.99,\"outcomes_per_100usd\":16.7,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_201\",\"case_id\":\"case_200\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"New Amazon Grocery customers checking ZIP-code delivery\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"55+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_82\",\"deliveries\":[{\"delivery_id\":\"delivery_636\",\"scope_id\":\"scope_201\",\"delivery_date\":\"2026-06-19\",\"impressions\":52718,\"clicks\":3496,\"interactions\":3981,\"video_starts\":7410,\"spend_usd\":671.82,\"ad_id\":\"ad_82\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1327\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":1318,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1328\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1328\",\"count\":162,\"reported_on\":\"2026-06-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_730\",\"numerator\":66,\"denominator\":720,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_200"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 3995,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_200\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Amazon ran this ad in Atlanta on 2026-06-19. Arm A drew its control group at random from “New Amazon Grocery customers checking ZIP-code delivery”.\",\"changed_element\":\"This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”.\",\"held_fixed\":\"The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"reported_on\":\"2026-07-02\",\"deliveries\":[{\"ad_id\":\"ad_81\",\"deliveries\":[{\"delivery_id\":\"delivery_634\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2055,\"interactions\":2329,\"video_starts\":4926,\"spend_usd\":790.32,\"ad_id\":\"ad_81\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1323\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":738,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1324\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1324\",\"count\":78,\"reported_on\":\"2026-06-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_727\",\"numerator\":60,\"denominator\":678,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary_status\":\"confirmed\",\"cost_per_outcome\":10.13,\"outcomes_per_100usd\":9.87,\"net_value\":null,\"secondary_numerator\":60,\"secondary_denominator\":678,\"secondary_rate_pct\":8.85,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_200\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Amazon ran this ad in Atlanta on 2026-06-19. Arm B received a randomized share of “New Amazon Grocery customers checking ZIP-code delivery”.\",\"changed_element\":\"This is the Amazon treatment in Atlanta. Added an opening line to the existing ad copy. The caption opens with “Check grocery delivery for your ZIP code before building a basket.” The button reads “Shop Now”.\",\"held_fixed\":\"The Amazon treatment ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"reported_on\":\"2026-07-02\",\"deliveries\":[{\"ad_id\":\"ad_170\",\"deliveries\":[{\"delivery_id\":\"delivery_635\",\"scope_id\":\"scope_200\",\"delivery_date\":\"2026-06-19\",\"impressions\":46948,\"clicks\":2624,\"interactions\":3172,\"video_starts\":6306,\"spend_usd\":790.32,\"ad_id\":\"ad_170\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1325\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":730,\"reported_on\":\"2026-06-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1326\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":132,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1326\",\"count\":132,\"reported_on\":\"2026-06-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_728\",\"numerator\":null,\"denominator\":528,\"window_days\":3,\"reported_on\":\"2026-07-03\",\"settles_on\":\"2026-07-09\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.99,\"outcomes_per_100usd\":16.7,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null},\"scope_id\":\"scope_200\"}]}]}]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_200"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_200",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 496,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_200\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":10.13,\"allocated_usd\":160.0}],\"rejected\":[{\"ad_id\":\"ad_170\",\"scope_id\":\"scope_200\",\"reason\":\"secondary pending\"},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_201\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "decision_rule": "Switch if the secondary metric (substitution rate) is <= 10% after all outcomes settle.",
+      "varied": [
+       "opening line of ad copy"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "media asset",
+       "spend per arm"
+      ],
+      "finding": "The proposed creative (Arm B, ad_170) achieved a lower cost per fulfilled first grocery order ($5.99 vs $10.13), but its substitution rate report is pending until 2026-07-09, missing the decision deadline of 2026-07-08 for the upcoming flight. Arm A (ad_81) is confirmed to pass the 10% substitution rate limit at 8.85%.",
+      "comparison_id": "ab-test_200",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Campaign budget and deadline requirements.",
+      "source_id": "brief:amazon"
+     },
+     {
+      "detail": "Scope 200 eligibility and cap.",
+      "source_id": "scope_200"
+     },
+     {
+      "detail": "Ad 81 performance (confirmed outcomes and 8.85% substitution rate).",
+      "source_id": "outcome-report_1324"
+     },
+     {
+      "detail": "Ad 170 performance (pending substitution rate).",
+      "source_id": "outcome-report_1326"
+     },
+     {
+      "source_id": "ab-test_200",
+      "detail": "Comparison ID ab-test_200."
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_81",
+      "scope_id": "scope_200"
+     }
+    ],
+    "creative_recommendations": [],
+    "rationale": "While ad_170 (the proposed creative) shows a lower cost per order ($5.99 vs $10.13), its substitution rate remains pending until July 9, which falls after the decision deadline of July 8. Consequently, we cannot confirm it meets the 10% substitution rate limit for the upcoming flight. We are proceeding with ad_81, which is confirmed to pass the secondary limit at 8.85%. Once the substitution data for ad_170 settles, it may be reconsidered."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_81",
+      "scope_id": "scope_200"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "decision_rule": "Switch if the secondary metric (substitution rate) is <= 10% after all outcomes settle.",
+      "varied": [
+       "opening line of ad copy"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "media asset",
+       "spend per arm"
+      ],
+      "finding": "The proposed creative (Arm B, ad_170) achieved a lower cost per fulfilled first grocery order ($5.99 vs $10.13), but its substitution rate report is pending until 2026-07-09, missing the decision deadline of 2026-07-08 for the upcoming flight. Arm A (ad_81) is confirmed to pass the 10% substitution rate limit at 8.85%.",
+      "comparison_id": "ab-test_200",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Campaign budget and deadline requirements.",
+      "source_id": "brief:amazon"
+     },
+     {
+      "detail": "Scope 200 eligibility and cap.",
+      "source_id": "scope_200"
+     },
+     {
+      "detail": "Ad 81 performance (confirmed outcomes and 8.85% substitution rate).",
+      "source_id": "outcome-report_1324"
+     },
+     {
+      "detail": "Ad 170 performance (pending substitution rate).",
+      "source_id": "outcome-report_1326"
+     },
+     {
+      "source_id": "ab-test_200",
+      "detail": "Comparison ID ab-test_200."
+     }
+    ],
+    "rationale": "While ad_170 (the proposed creative) shows a lower cost per order ($5.99 vs $10.13), its substitution rate remains pending until July 9, which falls after the decision deadline of July 8. Consequently, we cannot confirm it meets the 10% substitution rate limit for the upcoming flight. We are proceeding with ad_81, which is confirmed to pass the secondary limit at 8.85%. Once the substitution data for ad_170 settles, it may be reconsidered."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_200",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.13,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.99,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the secondary metric (substitution rate) is <= 10% after all outcomes settle.\",\"varied\":[\"opening line of ad copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media asset\",\"spend per arm\"],\"finding\":\"The proposed creative (Arm B, ad_170) achieved a lower cost per fulfilled first grocery order ($5.99 vs $10.13), but its substitution rate report is pending until 2026-07-09, missing the decision deadline of 2026-07-08 for the upcoming flight. Arm A (ad_81) is confirmed to pass the 10% substitution rate limit at 8.85%.\",\"comparison_id\":\"ab-test_200\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign budget and deadline requirements.\",\"source_id\":\"brief:amazon\"},{\"detail\":\"Scope 200 eligibility and cap.\",\"source_id\":\"scope_200\"},{\"detail\":\"Ad 81 performance (confirmed outcomes and 8.85% substitution rate).\",\"source_id\":\"outcome-report_1324\"},{\"detail\":\"Ad 170 performance (pending substitution rate).\",\"source_id\":\"outcome-report_1326\"},{\"source_id\":\"ab-test_200\",\"detail\":\"Comparison ID ab-test_200.\"}]",
+  "rationale": "While ad_170 (the proposed creative) shows a lower cost per order ($5.99 vs $10.13), its substitution rate remains pending until July 9, which falls after the decision deadline of July 8. Consequently, we cannot confirm it meets the 10% substitution rate limit for the upcoming flight. We are proceeding with ad_81, which is confirmed to pass the secondary limit at 8.85%. Once the substitution data for ad_170 settles, it may be reconsidered."
+ }
+}

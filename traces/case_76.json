@@ -1,0 +1,145 @@
+{
+ "case_id": "case_76",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_76"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5181,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_76\",\"campaign_id\":\"campaign_04\",\"question\":\"Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.\",\"as_of\":\"2026-12-11\",\"decision_deadline\":\"2026-12-13\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"confirmed_eligible_gift_claim\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"approved_poster_share_of_qr_entries\",\"secondary_operator\":\">=\",\"secondary_limit_pct\":88.0},\"brief\":{\"source_id\":\"brief:cadbury\",\"text\":\"# Cadbury · Secret Santa Postal Service\\n\\n- **Campaign ID** `campaign_04`\\n\\n## What the campaign is about\\n\\nHelp eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\\n- **Qualifying outcome** One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\\n\"},\"scopes\":[{\"scope_id\":\"scope_353\",\"case_id\":\"case_76\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_354\",\"case_id\":\"case_76\",\"country\":\"IE\",\"region\":\"Dublin\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_147\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_148\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"cta\":\"See Details\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_18\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_19\",\"campaign_id\":\"campaign_04\",\"ad_copy\":\"Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\",\"cta\":\"Learn More\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cadbury\"},{\"ad_id\":\"ad_20\",\"campaign_id\":\"ca"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_76"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4204,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_353\",\"case_id\":\"case_76\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":135.0},\"ads\":[{\"ad_id\":\"ad_21\",\"deliveries\":[{\"delivery_id\":\"delivery_850\",\"scope_id\":\"scope_353\",\"delivery_date\":\"2026-11-26\",\"impressions\":112437,\"clicks\":4762,\"interactions\":5915,\"video_starts\":26368,\"spend_usd\":1234.08,\"ad_id\":\"ad_21\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1709\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":1600,\"reported_on\":\"2026-12-01\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1710\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":288,\"reported_on\":\"2026-12-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1710\",\"count\":288,\"reported_on\":\"2026-12-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2511\",\"numerator\":90,\"denominator\":108,\"window_days\":7,\"reported_on\":\"2026-12-10\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.29,\"outcomes_per_100usd\":23.34,\"net_value\":null,\"secondary_numerator\":90,\"secondary_denominator\":108,\"secondary_rate_pct\":83.33,\"secondary_status\":\"confirmed\",\"meets_limit\":false}},{\"ad_id\":\"ad_23\",\"deliveries\":[{\"delivery_id\":\"delivery_851\",\"scope_id\":\"scope_353\",\"delivery_date\":\"2026-11-26\",\"impressions\":106987,\"clicks\":5492,\"interactions\":6469,\"video_starts\":30128,\"spend_usd\":1234.08,\"ad_id\":\"ad_23\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1711\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":1648,\"reported_on\":\"2026-12-01\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1712\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-12-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1712\",\"count\":192,\"reported_on\":\"2026-12-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2512\",\"numerator\":97,\"denominator\":110,\"window_days\":7,\"reported_on\":\"2026-12-10\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.43,\"outcomes_per_100usd\":15.56,\"net_value\":null,\"secondary_numerator\":97,\"secondary_denominator\":110,\"secondary_rate_pct\":88.18,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_354\",\"case_id\":\"case_76\",\"country\":\"IE\",\"region\":\"Dublin\",\"audience\":\"Adults near a participating poster who viewed the claim instructions\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_21\",\"deliveries\":[{\"delivery_id\":\"delivery_852\",\"scope_id\":\"scope_354\",\"delivery_date\":\"2026-11-26\",\"impressions\":145121,\"clicks\":6533,\"interactions\":8363,\"video_starts\":46736,\"spend_usd\":1234.08,\"ad_id\":\"ad_21\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1714\",\"event\":\"gift_claim_started\",\"stage\":\"funnel\",\"count\":1968,\"reported_on\":\"2026-12-01\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1715\",\"event\":\"confirmed_eligible_gift_claim\",\"stage\":\"outcome\",\"count\":368,\"reported_on\":\"2026-12-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1715\",\"count\":368,\"reported_on\":\"2026-12-03\",\"settles_on\":null},\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1234.08,\"qualifying_outcomes\":368,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.3"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_76"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_76"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_76",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 507,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":135.0,\"ranked_candidates\":[{\"ad_id\":\"ad_23\",\"scope_id\":\"scope_353\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.43,\"allocated_usd\":135.0}],\"rejected\":[{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_353\",\"reason\":\"secondary 83.33% fails >= 88.0\"},{\"ad_id\":\"ad_21\",\"scope_id\":\"scope_354\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "detail": "Case context and brief for case_76 (Cadbury Secret Santa, Greater London scope_353)",
+      "source_id": "case_76"
+     },
+     {
+      "detail": "Scope scope_353 is eligible with max spend $135.0",
+      "source_id": "scope_353"
+     },
+     {
+      "source_id": "delivery_851",
+      "detail": "Ad ad_23 performance report: 192 confirmed claims, $6.43 cost per outcome, secondary rate 88.18% (97/110) meeting the >= 88.0% limit"
+     },
+     {
+      "detail": "Ad ad_21 performance report: secondary rate 83.33% (90/108) failing the >= 88.0% limit",
+      "source_id": "delivery_850"
+     }
+    ],
+    "comparisons": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_23",
+      "allocation_usd": 135,
+      "scope_id": "scope_353"
+     }
+    ],
+    "rationale": "Fund ad_23 in Greater London (scope_353) with the full $135.00 budget. Ad_23 meets the secondary audited QR entry share limit at 88.18% (97/110), achieving a cost per confirmed gift claim of $6.43. Ad_21 is excluded because its secondary audited rate of 83.33% (90/108) falls below the required 88.0% minimum.",
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_23",
+      "allocation_usd": 135,
+      "scope_id": "scope_353"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context and brief for case_76 (Cadbury Secret Santa, Greater London scope_353)",
+      "source_id": "case_76"
+     },
+     {
+      "detail": "Scope scope_353 is eligible with max spend $135.0",
+      "source_id": "scope_353"
+     },
+     {
+      "source_id": "delivery_851",
+      "detail": "Ad ad_23 performance report: 192 confirmed claims, $6.43 cost per outcome, secondary rate 88.18% (97/110) meeting the >= 88.0% limit"
+     },
+     {
+      "detail": "Ad ad_21 performance report: secondary rate 83.33% (90/108) failing the >= 88.0% limit",
+      "source_id": "delivery_850"
+     }
+    ],
+    "rationale": "Fund ad_23 in Greater London (scope_353) with the full $135.00 budget. Ad_23 meets the secondary audited QR entry share limit at 88.18% (97/110), achieving a cost per confirmed gift claim of $6.43. Ad_21 is excluded because its secondary audited rate of 83.33% (90/108) falls below the required 88.0% minimum."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_76",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.29,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":83.33,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.43,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":88.18,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and brief for case_76 (Cadbury Secret Santa, Greater London scope_353)\",\"source_id\":\"case_76\"},{\"detail\":\"Scope scope_353 is eligible with max spend $135.0\",\"source_id\":\"scope_353\"},{\"source_id\":\"delivery_851\",\"detail\":\"Ad ad_23 performance report: 192 confirmed claims, $6.43 cost per outcome, secondary rate 88.18% (97/110) meeting the >= 88.0% limit\"},{\"detail\":\"Ad ad_21 performance report: secondary rate 83.33% (90/108) failing the >= 88.0% limit\",\"source_id\":\"delivery_850\"}]",
+  "rationale": "Fund ad_23 in Greater London (scope_353) with the full $135.00 budget. Ad_23 meets the secondary audited QR entry share limit at 88.18% (97/110), achieving a cost per confirmed gift claim of $6.43. Ad_21 is excluded because its secondary audited rate of 83.33% (90/108) falls below the required 88.0% minimum."
+ }
+}

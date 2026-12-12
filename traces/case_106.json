@@ -1,0 +1,212 @@
+{
+ "case_id": "case_106",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4817,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_106\",\"campaign_id\":\"campaign_25\",\"question\":\"Can we use Anker soundcore to set an engagement target for the next creative test? Which client spend still makes sense for retained Soundgear Clips orders? Use delivery_2014 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-18\",\"decision_deadline\":\"2026-07-21\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:jbl\",\"text\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1118\",\"case_id\":\"case_106\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_1119\",\"case_id\":\"case_106\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_117\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_118\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_119\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\"},{\"ad_id\":\"ad_120\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_121\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_122\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\"},{\"ad_id\":\"ad_181\",\"campaign_id\":\"campaign_"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4563,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1118\",\"case_id\":\"case_106\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},\"ads\":[{\"ad_id\":\"ad_117\",\"deliveries\":[{\"delivery_id\":\"delivery_2011\",\"scope_id\":\"scope_1118\",\"delivery_date\":\"2026-07-07\",\"impressions\":82589,\"clicks\":1872,\"interactions\":2600,\"video_starts\":27196,\"spend_usd\":1003.99,\"ad_id\":\"ad_117\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4230\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1872,\"reported_on\":\"2026-07-08\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-01 through 2026-07-07.\"},{\"report_id\":\"outcome-report_4224\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":348,\"reported_on\":\"2026-07-08\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4225\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4225\",\"count\":195,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2074\",\"numerator\":29,\"denominator\":348,\"window_days\":7,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.15,\"outcomes_per_100usd\":19.42,\"net_value\":null,\"secondary_numerator\":29,\"secondary_denominator\":348,\"secondary_rate_pct\":8.33,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_118\",\"deliveries\":[{\"delivery_id\":\"delivery_2012\",\"scope_id\":\"scope_1118\",\"delivery_date\":\"2026-07-07\",\"impressions\":60189,\"clicks\":1252,\"interactions\":1806,\"video_starts\":25584,\"spend_usd\":1003.99,\"ad_id\":\"ad_118\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4226\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":252,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4227\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":143,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4227\",\"count\":143,\"reported_on\":\"2026-07-14\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2075\",\"numerator\":18,\"denominator\":252,\"window_days\":7,\"reported_on\":\"2026-07-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.02,\"outcomes_per_100usd\":14.24,\"net_value\":null,\"secondary_numerator\":18,\"secondary_denominator\":252,\"secondary_rate_pct\":7.14,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1119\",\"case_id\":\"case_106\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_118\",\"deliveries\":[{\"delivery_id\":\"delivery_2013\",\"scope_id\":\"scope_1119\",\"delivery_date\":\"2026-06-09\",\"impressions\":96025,\"clicks\":3055,\"interactions\":4308,\"video_starts\":26572,\"spend_usd\":1182.48,\"ad_id\":\"ad_118\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4228\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":644,\"reported_on\":\"2026-06-12\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4229\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":325,\"reported_on\":\"2026-06-16\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4229\",\"count\":325"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_2014",
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1490,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2014\",\"scope_id\":\"scope_1117\",\"delivery_date\":\"2026-07-07\",\"impressions\":32484,\"clicks\":1104,\"interactions\":1428,\"video_starts\":null,\"spend_usd\":338.36,\"ad_id\":\"ad_122\"}],\"scope\":[{\"scope_id\":\"scope_1117\",\"case_id\":null,\"country\":\"US\",\"region\":\"California\",\"audience\":\"Earbud shoppers looking at how Soundgear Clips fit\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":null,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_122\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4231\",\"delivery_id\":\"delivery_2014\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1104,\"reported_on\":\"2026-07-08\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-01 through 2026-07-07.\"},{\"report_id\":\"outcome-report_4232\",\"delivery_id\":\"delivery_2014\",\"event\":\"retained_aeroclip_order\",\"stage\":\"outcome\",\"count\":32,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":\"Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 574,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":150.0,\"ranked_candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_1118\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.15,\"allocated_usd\":150.0},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1118\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.02,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_1119\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "get_peer_evidence",
+   "args": {
+    "case_id": "case_106"
+   }
+  },
+  {
+   "tool_result": "get_peer_evidence",
+   "chars": 6826,
+   "images": [],
+   "content": "[{\"ad_id\":\"ad_119\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\",\"deliveries\":[{\"delivery_id\":\"delivery_746\",\"scope_id\":\"scope_283\",\"delivery_date\":\"2026-07-07\",\"impressions\":38316,\"clicks\":632,\"interactions\":832,\"video_starts\":null,\"spend_usd\":527.68,\"ad_id\":\"ad_119\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"eligible open-ear earbud shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"reports\":[{\"report_id\":\"outcome-report_1093\",\"delivery_id\":\"delivery_746\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"},{\"report_id\":\"outcome-report_1094\",\"delivery_id\":\"delivery_746\",\"event\":\"retained_aeroclip_order\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":\"A paid eligible AeroClip order remained after the return window.\"}],\"secondary\":[{\"report_id\":\"secondary-report_608\",\"delivery_id\":\"delivery_746\",\"metric\":\"return_rate\",\"numerator\":32,\"denominator\":168,\"window_days\":7,\"reported_on\":\"2026-07-15\",\"settles_on\":null}]},{\"delivery_id\":\"delivery_747\",\"scope_id\":\"scope_284\",\"delivery_date\":\"2026-07-08\",\"impressions\":47546,\"clicks\":973,\"interactions\":1162,\"video_starts\":null,\"spend_usd\":865.13,\"ad_id\":\"ad_119\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"eligible open-ear earbud shoppers\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"reports\":[{\"report_id\":\"outcome-report_1095\",\"delivery_id\":\"delivery_747\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":273,\"reported_on\":\"2026-07-11\",\"settles_on\":null,\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"},{\"report_id\":\"outcome-report_1096\",\"delivery_id\":\"delivery_747\",\"event\":\"retained_aeroclip_order\",\"stage\":\"outcome\",\"count\":56,\"reported_on\":\"2026-07-11\",\"settles_on\":null,\"measurement_definition\":\"A paid eligible AeroClip order remained after the return window.\"}],\"secondary\":[{\"report_id\":\"secondary-report_609\",\"delivery_id\":\"delivery_747\",\"metric\":\"return_rate\",\"numerator\":21,\"denominator\":147,\"window_days\":7,\"reported_on\":\"2026-07-16\",\"settles_on\":null}]}]},{\"ad_id\":\"ad_122\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\",\"deliveries\":[{\"delivery_id\":\"delivery_748\",\"scope_id\":\"scope_285\",\"delivery_date\":\"2026-07-07\",\"impressions\":57761,\"clicks\":1035,\"interactions\":1422,\"video_starts\":null,\"spend_usd\":509.49,\"ad_id\":\"ad_122\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"eligible open-ear earbud shoppers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"reports\":[{\"report_id\":\"outcome-report_1097\",\"delivery_id\":\"delivery_748\",\"event\":\"next_step_started\",\"stage\":\"funnel\",\"count\":306,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":\"Tracked starts of the next step in the peer exercise.\"},{\"report_id\":\"outcome-report_1098\",\"delivery_id\":\"delivery_748\",\"event\":\"retained_aeroclip_order\",\"stage\":\"outcome\",\"count\":153,\"reported_on\":\"2026-07-10\",\"settles_on\":null,\"measurement_definition\":\"A paid eligible AeroClip order remained after the return window.\"}],\"secondary\":[{\"report_id\":\"secondary-report_610\",\"delivery_id\":\"delivery_748\",\"metric\":\"return_rate\",\"numerator\":27,\"denominator\":189,\"window_days\":7,\"reported_on\":\"2026-07-15\",\"settles_on\":null}]},{\"delivery_id\":\"delivery_749\",\"scope_id\":\"scope_286\",\"delivery_date\":\"2026-07-08\",\"impressions\":64829,\"clicks\":792,\"interactions\":1008"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "creative_recommendations": [
+     {
+      "reason": "Peer ad_119 demonstrates strong engagement and visual appeal for open-ear earbuds by focusing on lifestyle and fashion integration.",
+      "reference": "Ad copy: '🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.'",
+      "ad_variant_id": "ad_119",
+      "element": "headline and creative style",
+      "source_id": "delivery_746",
+      "proposed_change": "Use a lifestyle-focused headline highlighting style ('Style meets clarity') paired with a lifestyle preview image."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Request parameters for case_106",
+      "source_id": "case_106"
+     },
+     {
+      "source_id": "case_106",
+      "detail": "Scope 1118 eligibility and max spend USD 150"
+     },
+     {
+      "detail": "Delivery 2011 performance for ad_117 in scope_1118",
+      "source_id": "delivery_2011"
+     },
+     {
+      "detail": "Outcome report 4225 for ad_117 qualifying outcomes (195)",
+      "source_id": "outcome-report_4225"
+     },
+     {
+      "detail": "Secondary report 2074 return rate for ad_117 (8.33%)",
+      "source_id": "secondary-report_2074"
+     },
+     {
+      "source_id": "delivery_2014",
+      "detail": "Delivery 2014 reference extract for ad_122"
+     },
+     {
+      "detail": "Peer delivery 746 for ad_119",
+      "source_id": "delivery_746"
+     }
+    ],
+    "rationale": "Allocate the full $150 budget to ad_117 in scope_1118, which achieved 195 retained Soundgear Clips orders at a cost of $5.15 per outcome and an 8.33% return rate (meeting the <=10% return rate limit). Scope 1119 is ineligible. For future creative tests, Anker soundcore's peer ad_119 provides a benchmark for engagement targets based on its lifestyle framing ('Style meets clarity'). Reference extract delivery_2014 shows peer ad_122 performance.",
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_1118"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_1118"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "Peer ad_119 demonstrates strong engagement and visual appeal for open-ear earbuds by focusing on lifestyle and fashion integration.",
+      "reference": "Ad copy: '🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.'",
+      "ad_variant_id": "ad_119",
+      "element": "headline and creative style",
+      "source_id": "delivery_746",
+      "proposed_change": "Use a lifestyle-focused headline highlighting style ('Style meets clarity') paired with a lifestyle preview image."
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Request parameters for case_106",
+      "source_id": "case_106"
+     },
+     {
+      "source_id": "case_106",
+      "detail": "Scope 1118 eligibility and max spend USD 150"
+     },
+     {
+      "detail": "Delivery 2011 performance for ad_117 in scope_1118",
+      "source_id": "delivery_2011"
+     },
+     {
+      "detail": "Outcome report 4225 for ad_117 qualifying outcomes (195)",
+      "source_id": "outcome-report_4225"
+     },
+     {
+      "detail": "Secondary report 2074 return rate for ad_117 (8.33%)",
+      "source_id": "secondary-report_2074"
+     },
+     {
+      "source_id": "delivery_2014",
+      "detail": "Delivery 2014 reference extract for ad_122"
+     },
+     {
+      "detail": "Peer delivery 746 for ad_119",
+      "source_id": "delivery_746"
+     }
+    ],
+    "rationale": "Allocate the full $150 budget to ad_117 in scope_1118, which achieved 195 retained Soundgear Clips orders at a cost of $5.15 per outcome and an 8.33% return rate (meeting the <=10% return rate limit). Scope 1119 is ineligible. For future creative tests, Anker soundcore's peer ad_119 provides a benchmark for engagement targets based on its lifestyle framing ('Style meets clarity'). Reference extract delivery_2014 shows peer ad_122 performance."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_106",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.02,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"Peer ad_119 demonstrates strong engagement and visual appeal for open-ear earbuds by focusing on lifestyle and fashion integration.\",\"reference\":\"Ad copy: '🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.'\",\"ad_variant_id\":\"ad_119\",\"element\":\"headline and creative style\",\"source_id\":\"delivery_746\",\"proposed_change\":\"Use a lifestyle-focused headline highlighting style ('Style meets clarity') paired with a lifestyle preview image.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request parameters for case_106\",\"source_id\":\"case_106\"},{\"source_id\":\"case_106\",\"detail\":\"Scope 1118 eligibility and max spend USD 150\"},{\"detail\":\"Delivery 2011 performance for ad_117 in scope_1118\",\"source_id\":\"delivery_2011\"},{\"detail\":\"Outcome report 4225 for ad_117 qualifying outcomes (195)\",\"source_id\":\"outcome-report_4225\"},{\"detail\":\"Secondary report 2074 return rate for ad_117 (8.33%)\",\"source_id\":\"secondary-report_2074\"},{\"source_id\":\"delivery_2014\",\"detail\":\"Delivery 2014 reference extract for ad_122\"},{\"detail\":\"Peer delivery 746 for ad_119\",\"source_id\":\"delivery_746\"}]",
+  "rationale": "Allocate the full $150 budget to ad_117 in scope_1118, which achieved 195 retained Soundgear Clips orders at a cost of $5.15 per outcome and an 8.33% return rate (meeting the <=10% return rate limit). Scope 1119 is ineligible. For future creative tests, Anker soundcore's peer ad_119 provides a benchmark for engagement targets based on its lifestyle framing ('Style meets clarity'). Reference extract delivery_2014 shows peer ad_122 performance."
+ }
+}

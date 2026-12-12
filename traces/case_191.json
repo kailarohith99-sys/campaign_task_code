@@ -1,0 +1,147 @@
+{
+ "case_id": "case_191",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_191"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4642,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_191\",\"campaign_id\":\"campaign_25\",\"question\":\"Which additional spend can we actually use for retained Soundgear Clips orders before the next operating cutoff? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"as_of\":\"2026-07-15\",\"decision_deadline\":\"2026-07-18\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_soundgear_clips_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:jbl\",\"text\":\"# JBL · Sell Soundgear Clips for everyday plans\\n\\n- **Campaign ID** `campaign_25`\\n\\n## What the campaign is about\\n\\nSell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Soundgear Clips order.\\n- **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 570.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh.\\n\"},\"scopes\":[{\"scope_id\":\"scope_756\",\"case_id\":\"case_191\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":35.0},{\"scope_id\":\"scope_757\",\"case_id\":\"case_191\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_117\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_118\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_119\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\"},{\"ad_id\":\"ad_120\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_121\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\",\"cta\":\"Shop now\",\"media_path\":\"media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\",\"ad_source\":\"campaign\",\"brand\":\"JBL\"},{\"ad_id\":\"ad_122\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\",\"cta\":\"Shop now\",\"media_path\":\"media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg\",\"ad_source\":\"peer\",\"brand\":\"Anker soundcore\"},{\"ad_id\":\"ad_181\",\"campaign_id\":\"campaign_25\",\"ad_copy\":\"See how the clip sits around your ear before choosing a pair.\\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\","
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_191"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3559,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_756\",\"case_id\":\"case_191\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":35.0},\"ads\":[{\"ad_id\":\"ad_117\",\"deliveries\":[{\"delivery_id\":\"delivery_1472\",\"scope_id\":\"scope_756\",\"delivery_date\":\"2026-07-02\",\"impressions\":98569,\"clicks\":2503,\"interactions\":3141,\"video_starts\":27016,\"spend_usd\":971.3,\"ad_id\":\"ad_117\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3096\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":864,\"reported_on\":\"2026-07-03\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3097\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":231,\"reported_on\":\"2026-07-09\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3097\",\"count\":231,\"reported_on\":\"2026-07-09\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1541\",\"numerator\":64,\"denominator\":864,\"window_days\":7,\"reported_on\":\"2026-07-10\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_202\",\"scope_id\":\"scope_756\",\"ad_id\":\"ad_117\",\"max_spend_usd\":150.0,\"remaining_capacity\":null,\"effective_on\":\"2026-07-19\",\"reported_on\":\"2026-07-15\",\"reason\":\"Next release for Soundgear Clips stock in the eligible delivery zone.\"},\"summary\":{\"spend_usd\":971.3,\"qualifying_outcomes\":231,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.2,\"outcomes_per_100usd\":23.78,\"net_value\":null,\"secondary_numerator\":64,\"secondary_denominator\":864,\"secondary_rate_pct\":7.41,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_757\",\"case_id\":\"case_191\",\"country\":\"US\",\"region\":\"Florida\",\"audience\":\"Open-ear shoppers comparing earbuds for work calls\",\"platform\":\"Instagram\",\"channel\":\"instagram_reels\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_118\",\"deliveries\":[{\"delivery_id\":\"delivery_1473\",\"scope_id\":\"scope_757\",\"delivery_date\":\"2026-07-02\",\"impressions\":65363,\"clicks\":1381,\"interactions\":2089,\"video_starts\":9933,\"spend_usd\":971.3,\"ad_id\":\"ad_118\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3098\",\"event\":\"soundgear_order_placed\",\"stage\":\"funnel\",\"count\":441,\"reported_on\":\"2026-07-04\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3099\",\"event\":\"retained_eligible_soundgear_clips_order\",\"stage\":\"outcome\",\"count\":165,\"reported_on\":\"2026-07-09\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3099\",\"count\":165,\"reported_on\":\"2026-07-09\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1542\",\"numerator\":21,\"denominator\":441,\"window_days\":7,\"reported_on\":\"2026-07-09\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_203\",\"scope_id\":\"scope_757\",\"ad_id\":\"ad_118\",\"max_spend_usd\":75.0,\"remaining_capacity\":null,\"effective_on\":\"2026-07-14\",\"reported_on\":\"2026-07-14\",\"reason\":\"Approved local backup capacity.\"},\"summary\":{\"spend_usd\":971.3,\"qualifying_outcomes\":165,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.89,\"outcomes_per_100usd\":16.99,\"net_value\":null,\"secondary_numerator\":21,\"secondary_denominator\":441,\"secondary_rate_pct\":4.76,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_191"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_191"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_191"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 597,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":150.0,\"ranked_candidates\":[{\"ad_id\":\"ad_117\",\"scope_id\":\"scope_756\",\"scope_cap\":35.0,\"ad_limit_usd\":150.0,\"ad_limit_id\":\"ad-limit_202\",\"cost_per_outcome\":4.2,\"allocated_usd\":35.0},{\"ad_id\":\"ad_118\",\"scope_id\":\"scope_757\",\"scope_cap\":null,\"ad_limit_usd\":75.0,\"ad_limit_id\":\"ad-limit_203\",\"cost_per_outcome\":5.89,\"allocated_usd\":75.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_756\"},\"allocation_usd\":35},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_757\"},\"allocation_usd\":75}],\"unallocated_budget_usd\":40}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [],
+    "rationale": "I allocated $110.00 to maximize retained Soundgear Clips orders by prioritizing the most efficient performer, ad_117 in California ($4.20 cost per outcome), followed by ad_118 in Florida ($5.89). Spending is restricted by the $35.00 scope cap for California and the $75.00 ad limit for Florida. The remaining $40.00 of the $150.00 budget is unallocated as no other eligible, high-performing options are available under current limits.",
+    "comparisons": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_117",
+      "allocation_usd": 35,
+      "scope_id": "scope_756"
+     },
+     {
+      "allocation_usd": 75,
+      "scope_id": "scope_757",
+      "ad_variant_id": "ad_118"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "scope_756",
+      "detail": "Eligible spend is limited by scope_756 cap of $35.00 and ad-limit_203 for scope_757 at $75.00."
+     },
+     {
+      "source_id": "outcome-report_3097",
+      "detail": "Cost per retained Soundgear Clips order was $4.20 for ad_117 (scope_756) and $5.89 for ad_118 (scope_757)."
+     },
+     {
+      "detail": "Return rates were 7.41% for ad_117 and 4.76% for ad_118, both meeting the 10% limit.",
+      "source_id": "secondary-report_1541"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_117",
+      "allocation_usd": 35,
+      "scope_id": "scope_756"
+     },
+     {
+      "allocation_usd": 75,
+      "scope_id": "scope_757",
+      "ad_variant_id": "ad_118"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "scope_756",
+      "detail": "Eligible spend is limited by scope_756 cap of $35.00 and ad-limit_203 for scope_757 at $75.00."
+     },
+     {
+      "source_id": "outcome-report_3097",
+      "detail": "Cost per retained Soundgear Clips order was $4.20 for ad_117 (scope_756) and $5.89 for ad_118 (scope_757)."
+     },
+     {
+      "detail": "Return rates were 7.41% for ad_117 and 4.76% for ad_118, both meeting the 10% limit.",
+      "source_id": "secondary-report_1541"
+     }
+    ],
+    "rationale": "I allocated $110.00 to maximize retained Soundgear Clips orders by prioritizing the most efficient performer, ad_117 in California ($4.20 cost per outcome), followed by ad_118 in Florida ($5.89). Spending is restricted by the $35.00 scope cap for California and the $75.00 ad limit for Florida. The remaining $40.00 of the $150.00 budget is unallocated as no other eligible, high-performing options are available under current limits."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_191",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_756\"},\"allocation_usd\":35},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_757\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": 40,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_756\"},\"spend_usd\":971.3,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_757\"},\"spend_usd\":971.3,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.89,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_756\",\"detail\":\"Eligible spend is limited by scope_756 cap of $35.00 and ad-limit_203 for scope_757 at $75.00.\"},{\"source_id\":\"outcome-report_3097\",\"detail\":\"Cost per retained Soundgear Clips order was $4.20 for ad_117 (scope_756) and $5.89 for ad_118 (scope_757).\"},{\"detail\":\"Return rates were 7.41% for ad_117 and 4.76% for ad_118, both meeting the 10% limit.\",\"source_id\":\"secondary-report_1541\"}]",
+  "rationale": "I allocated $110.00 to maximize retained Soundgear Clips orders by prioritizing the most efficient performer, ad_117 in California ($4.20 cost per outcome), followed by ad_118 in Florida ($5.89). Spending is restricted by the $35.00 scope cap for California and the $75.00 ad limit for Florida. The remaining $40.00 of the $150.00 budget is unallocated as no other eligible, high-performing options are available under current limits."
+ }
+}

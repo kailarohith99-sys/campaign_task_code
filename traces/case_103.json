@@ -1,0 +1,238 @@
+{
+ "case_id": "case_103",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_103"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4211,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_103\",\"campaign_id\":\"campaign_12\",\"question\":\"Finance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and what should remain in the artwork? Check the current sign-off against both the artwork and CTA. Count an attended Token Spend Management demo once per qualifying company.\",\"as_of\":\"2026-01-15\",\"decision_deadline\":\"2026-01-19\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"brief\":{\"source_id\":\"brief:ramp\",\"text\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1115\",\"case_id\":\"case_103\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_1116\",\"case_id\":\"case_103\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_160\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_161\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"See Details\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_54\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_55\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media_path\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_56\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_57\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend "
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_103"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5111,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1115\",\"case_id\":\"case_103\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_2008\",\"scope_id\":\"scope_1115\",\"delivery_date\":\"2025-07-22\",\"impressions\":19118,\"clicks\":399,\"interactions\":493,\"video_starts\":null,\"spend_usd\":315.6,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4218\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":62,\"reported_on\":\"2025-07-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4219\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2025-07-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4219\",\"count\":24,\"reported_on\":\"2025-07-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2071\",\"numerator\":11,\"denominator\":62,\"window_days\":3,\"reported_on\":\"2025-07-25\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_647\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_54\",\"max_spend_usd\":130.0,\"remaining_capacity\":null,\"effective_on\":\"2026-01-14\",\"reported_on\":\"2026-01-14\",\"reason\":\"Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\"},\"summary\":{\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary_status\":\"confirmed\",\"cost_per_outcome\":13.15,\"outcomes_per_100usd\":7.6,\"net_value\":null,\"secondary_numerator\":11,\"secondary_denominator\":62,\"secondary_rate_pct\":17.74,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_55\",\"deliveries\":[{\"delivery_id\":\"delivery_2009\",\"scope_id\":\"scope_1115\",\"delivery_date\":\"2025-07-22\",\"impressions\":19078,\"clicks\":500,\"interactions\":613,\"video_starts\":null,\"spend_usd\":315.6,\"ad_id\":\"ad_55\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4220\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":106,\"reported_on\":\"2025-07-23\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4221\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2025-07-27\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4221\",\"count\":24,\"reported_on\":\"2025-07-27\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2072\",\"numerator\":18,\"denominator\":106,\"window_days\":3,\"reported_on\":\"2025-07-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_644\",\"scope_id\":\"scope_1115\",\"ad_id\":\"ad_55\",\"max_spend_usd\":108.0,\"remaining_capacity\":null,\"effective_on\":\"2026-01-14\",\"reported_on\":\"2026-01-14\",\"reason\":\"Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\"},\"summary\":{\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary_status\":\"confirmed\",\"cost_per_outcome\":13.15,\"outcomes_per_100usd\":7.6,\"net_value\":null,\"secondary_numerator\":18,\"secondary_denominator\":106,\"secondary_rate_pct\":16.98,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_1116\",\"case_id\":\"case_103\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Finance teams looking for a demo before their next spend review\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"ChromeOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_161\",\"deliveries\":[{\"delivery_id\":\"delivery_2010\",\"scope_id\":\"scope_1116\",\"delivery_date\":\"20"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_103"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_103"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_103"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 595,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_1115\",\"scope_cap\":130.0,\"ad_limit_usd\":130.0,\"ad_limit_id\":\"ad-limit_647\",\"cost_per_outcome\":13.15,\"allocated_usd\":130.0},{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_1115\",\"scope_cap\":130.0,\"ad_limit_usd\":108.0,\"ad_limit_id\":\"ad-limit_644\",\"cost_per_outcome\":13.15,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_161\",\"scope_id\":\"scope_1116\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_54"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1311,
+   "images": [
+    "ad_54 image"
+   ],
+   "content": "{\"ad_id\":\"ad_54\",\"brand\":\"Ramp\",\"ad_source\":\"campaign\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"duration_s\":null,\"media_description\":\"**Subject:** Digital advertisement image for Ramp.\\n\\n**Product Presentation:** A simulated software UI card is displayed centrally against the background. The card features a primary metric \\\"$884K spent this week,\\\" a breakdown bar labeled \\\"Claude Opus 4.6\\\" showing \\\"$598,400,\\\" and two smaller floating white cards. One floating card displays \\\"Opus 4.6\\\" with the label \\\"Highest spend,\\\" and the other shows \\\"984M\\\" with the label \\\"Total tokens consumed.\\\"\\n\\n**Background:** A blurred, out-of-focus gradient background shifting from dark green at the top to a muted greenish-brown at the bottom.\\n\\n**Visible Text (Exact Quotes):**\\n*   \\\"ramp\\\" (with a logo icon)\\n*   \\\"AI costs.\\\"\\n*   \\\"Clearer ownership.\\\"\\n*   \\\"See spend by team, project or key where available.\\\"\\n*   \\\"$884K spent this week\\\"\\n*   \\\"Claude Opus 4.6\\\"\\n*   \\\"$598,400\\\"\\n*   \\\"Opus 4.6\\\"\\n*   \\\"Highest spend\\\"\\n*   \\\"984M\\\"\\n*   \\\"Total tokens consumed\\\"\\n\\n**Offers or Badges:** None.\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_55"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1595,
+   "images": [
+    "ad_55 image"
+   ],
+   "content": "{\"ad_id\":\"ad_55\",\"brand\":\"Ramp\",\"ad_source\":\"campaign\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media_path\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"duration_s\":null,\"media_description\":\"**Subject:**\\nAn advertisement creative for Ramp featuring a software interface dashboard displaying AI token spend metrics.\\n\\n**Product Presentation:**\\nA floating user interface mockup representing the Ramp platform. The main panel is labeled \\\"Insights\\\" and \\\"AI token spend,\\\" with sub-tabs for \\\"Overview,\\\" \\\"Briefing,\\\" \\\"API keys,\\\" and \\\"People.\\\" It includes two metric cards: \\\"Total spend\\\" ($106K → with a +32% green indicator) and \\\"Price per million tokens\\\" ($9.51 → with a -1.1% green indicator). Two smaller floating cards overlap the main panel: one showing \\\"Cursor\\\" with \\\"$1,090\\\" and a progress bar, and another showing \\\"2.46B Output tokens.\\\"\\n\\n**Background:**\\nA blurred, soft-focus gradient background blending shades of green, olive, and pale gray-white.\\n\\n**Visible Text:**\\n* \\\"ramp\\\" (with a logo icon)\\n* \\\"AI spend changed. Know why.\\\"\\n* \\\"Trace changes by provider and model.\\\"\\n* \\\"Insights\\\"\\n* \\\"AI token spend\\\"\\n* \\\"Overview\\\"\\n* \\\"Briefing\\\"\\n* \\\"API keys\\\"\\n* \\\"People\\\"\\n* \\\"Total spend\\\"\\n* \\\"$106K →\\\"\\n* \\\"+32%\\\" (inside a green badge)\\n* \\\"Price per million tokens\\\"\\n* \\\"$9.51 →\\\"\\n* \\\"-1.1%\\\" (inside a green badge)\\n* \\\"Cursor\\\"\\n* \\\"$1,090\\\"\\n* \\\"2.46B\\\"\\n* \\\"Output tokens\\\"\\n\\n**Offers or Badges:**\\nNone.\"}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "value_per_outcome_by_ad": {},
+    "allocations": [
+     {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1115",
+      "allocation_usd": 130
+     }
+    ],
+    ",rationale": "Ad 55 is eligible for the Northeast Ramp follow-up slot in scope_1115 because its artwork explicitly traces AI spend by provider and model ('Trace changes by provider and model' with Claude/Cursor provider visibility) and uses the required 'Request a demo' CTA, satisfying the ad-limit sign-off. Ad 54 fails the CTA requirement ('Learn More'). Allocate the full $130 budget to ad_55.",
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_103 showing Northeast Ramp follow-up budget of $130.0 and scope_1115 eligibility.",
+      "source_id": "case_103"
+     },
+     {
+      "detail": "Ad limit for ad_55 in scope_1115 stating: Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+      "source_id": "ad-limit_644"
+     },
+     {
+      "detail": "Performance report for ad_55 showing confirmed outcomes and secondary rate meeting the limit.",
+      "source_id": "outcome-report_4221"
+     }
+    ],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1115",
+      "allocation_usd": 130
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_103 showing Northeast Ramp follow-up budget of $130.0 and scope_1115 eligibility.",
+      "source_id": "case_103"
+     },
+     {
+      "detail": "Ad limit for ad_55 in scope_1115 stating: Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+      "source_id": "ad-limit_644"
+     },
+     {
+      "detail": "Performance report for ad_55 showing confirmed outcomes and secondary rate meeting the limit.",
+      "source_id": "outcome-report_4221"
+     }
+    ],
+    "rationale": "",
+    "value_per_outcome_by_ad": {},
+    ",rationale": "Ad 55 is eligible for the Northeast Ramp follow-up slot in scope_1115 because its artwork explicitly traces AI spend by provider and model ('Trace changes by provider and model' with Claude/Cursor provider visibility) and uses the required 'Request a demo' CTA, satisfying the ad-limit sign-off. Ad 54 fails the CTA requirement ('Learn More'). Allocate the full $130 budget to ad_55."
+   },
+   "validator_errors": [
+    "ad_55/scope_1115: $130 exceeds ad limit ad-limit_644 $108.0"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_103 showing Northeast Ramp follow-up budget of $130.0 and scope_1115 eligibility.",
+      "source_id": "case_103"
+     },
+     {
+      "source_id": "ad-limit_644",
+      "detail": "Ad limit for ad_55 in scope_1115 capping spend at $108.0 and requiring provider/model dimensions and 'Request a demo' CTA."
+     },
+     {
+      "detail": "Ad limit for ad_54 in scope_1115 requiring 'Request a demo' CTA (which ad_54 fails since its CTA is 'Learn More').",
+      "source_id": "ad-limit_647"
+     },
+     {
+      "source_id": "outcome-report_4221",
+      "detail": "Performance report and outcome count for ad_55 in scope_1115."
+     }
+    ],
+    "creative_recommendations": [],
+    "value_per_outcome_by_ad": {},
+    "rationale": "Ad 55 is eligible for the Northeast Ramp follow-up slot in scope_1115 because its artwork and CTA ('Request a demo') meet the sign-off criteria, whereas ad_54 uses 'Learn More'. Allocate $108.0 to ad_55 up to its ad limit, leaving $22.0 unallocated.",
+    "comparisons": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1115",
+      "allocation_usd": 108
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1115",
+      "allocation_usd": 108
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Case context for case_103 showing Northeast Ramp follow-up budget of $130.0 and scope_1115 eligibility.",
+      "source_id": "case_103"
+     },
+     {
+      "source_id": "ad-limit_644",
+      "detail": "Ad limit for ad_55 in scope_1115 capping spend at $108.0 and requiring provider/model dimensions and 'Request a demo' CTA."
+     },
+     {
+      "detail": "Ad limit for ad_54 in scope_1115 requiring 'Request a demo' CTA (which ad_54 fails since its CTA is 'Learn More').",
+      "source_id": "ad-limit_647"
+     },
+     {
+      "source_id": "outcome-report_4221",
+      "detail": "Performance report and outcome count for ad_55 in scope_1115."
+     }
+    ],
+    "rationale": "Ad 55 is eligible for the Northeast Ramp follow-up slot in scope_1115 because its artwork and CTA ('Request a demo') meet the sign-off criteria, whereas ad_54 uses 'Learn More'. Allocate $108.0 to ad_55 up to its ad limit, leaving $22.0 unallocated.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_103",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":108}]",
+  "unallocated_budget_usd": 22,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":13.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.74,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":13.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":16.98,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case context for case_103 showing Northeast Ramp follow-up budget of $130.0 and scope_1115 eligibility.\",\"source_id\":\"case_103\"},{\"source_id\":\"ad-limit_644\",\"detail\":\"Ad limit for ad_55 in scope_1115 capping spend at $108.0 and requiring provider/model dimensions and 'Request a demo' CTA.\"},{\"detail\":\"Ad limit for ad_54 in scope_1115 requiring 'Request a demo' CTA (which ad_54 fails since its CTA is 'Learn More').\",\"source_id\":\"ad-limit_647\"},{\"source_id\":\"outcome-report_4221\",\"detail\":\"Performance report and outcome count for ad_55 in scope_1115.\"}]",
+  "rationale": "Ad 55 is eligible for the Northeast Ramp follow-up slot in scope_1115 because its artwork and CTA ('Request a demo') meet the sign-off criteria, whereas ad_54 uses 'Learn More'. Allocate $108.0 to ad_55 up to its ad limit, leaving $22.0 unallocated."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "case_id": "case_111",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_111"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4350,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_111\",\"campaign_id\":\"campaign_30\",\"question\":\"Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.\",\"as_of\":\"2026-11-15\",\"decision_deadline\":\"2026-11-18\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:github\",\"text\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_370\",\"case_id\":\"case_111\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_371\",\"case_id\":\"case_111\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_139\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_140\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media_path\":\"media/github/one-patch-every-repo-1029248403561261.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_141\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo\",\"cta\":\"Download\",\"media_path\":\"media/github/one-patch-every-repo-1029248403561261.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_142\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_187\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Verify the assigned workflow result before finishing the exercise.\\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_202\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_111"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4375,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_370\",\"case_id\":\"case_111\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_139\",\"deliveries\":[{\"delivery_id\":\"delivery_877\",\"scope_id\":\"scope_370\",\"delivery_date\":\"2026-10-02\",\"impressions\":36010,\"clicks\":946,\"interactions\":1308,\"video_starts\":8150,\"spend_usd\":440.05,\"ad_id\":\"ad_139\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1773\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":302,\"reported_on\":\"2026-10-05\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1774\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":105,\"reported_on\":\"2026-10-06\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1774\",\"count\":105,\"reported_on\":\"2026-10-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_946\",\"numerator\":39,\"denominator\":300,\"window_days\":3,\"reported_on\":\"2026-10-05\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":440.05,\"qualifying_outcomes\":105,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.19,\"outcomes_per_100usd\":23.86,\"net_value\":null,\"secondary_numerator\":39,\"secondary_denominator\":300,\"secondary_rate_pct\":13.0,\"secondary_status\":\"confirmed\",\"meets_limit\":false}},{\"ad_id\":\"ad_140\",\"deliveries\":[{\"delivery_id\":\"delivery_878\",\"scope_id\":\"scope_370\",\"delivery_date\":\"2026-10-02\",\"impressions\":28114,\"clicks\":1133,\"interactions\":1502,\"video_starts\":5685,\"spend_usd\":440.05,\"ad_id\":\"ad_140\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1775\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":426,\"reported_on\":\"2026-10-05\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1776\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-10-06\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1776\",\"count\":80,\"reported_on\":\"2026-10-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_947\",\"numerator\":42,\"denominator\":420,\"window_days\":3,\"reported_on\":\"2026-10-06\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":440.05,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.5,\"outcomes_per_100usd\":18.18,\"net_value\":null,\"secondary_numerator\":42,\"secondary_denominator\":420,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_371\",\"case_id\":\"case_111\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New Copilot app users who viewed the sample workflow\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18-24\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_139\",\"deliveries\":[{\"delivery_id\":\"delivery_879\",\"scope_id\":\"scope_371\",\"delivery_date\":\"2026-09-20\",\"impressions\":49754,\"clicks\":954,\"interactions\":1235,\"video_starts\":15680,\"spend_usd\":550.05,\"ad_id\":\"ad_139\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1777\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":353,\"reported_on\":\"2026-09-23\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1778\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":135,\"reported_on\":\"2026-09-24\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1778\",\"count\":135,\"reported_on\":\"2026-09-24\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_948\",\"numerator\":33,\"denominator\":300,\"window_days\":3,\"reported_on\":\"2026-09-24\",\"settles"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_111"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_111"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_111",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 509,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_370\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.5,\"allocated_usd\":130.0}],\"rejected\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_370\",\"reason\":\"secondary 13.0% fails <= 12.0\"},{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_371\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_111",
+      "detail": "Case 111 campaign request parameters and budget $130"
+     },
+     {
+      "source_id": "scope_370",
+      "detail": "Scope 370 is eligible with $130 max spend"
+     },
+     {
+      "source_id": "delivery_878",
+      "detail": "Ad 140 delivery and performance report meeting 10% secondary rate (passes <= 12% limit) at $5.50 cost per outcome"
+     },
+     {
+      "source_id": "delivery_877",
+      "detail": "Ad 139 delivery and performance report showing 13% secondary rate (fails <= 12% limit)"
+     }
+    ],
+    "rationale": "Fund ad_140 in scope_370 with the full $130 budget. Ad_140 meets the workflow verification failure rate limit of 12% at exactly 10.0% (42/420) with a cost per qualifying outcome of $5.50. Ad_139 is excluded because its secondary rate of 13.0% (39/300) exceeds the 12% ceiling. Scope_371 is ineligible.",
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_370"
+     }
+    ],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_370"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_111",
+      "detail": "Case 111 campaign request parameters and budget $130"
+     },
+     {
+      "source_id": "scope_370",
+      "detail": "Scope 370 is eligible with $130 max spend"
+     },
+     {
+      "source_id": "delivery_878",
+      "detail": "Ad 140 delivery and performance report meeting 10% secondary rate (passes <= 12% limit) at $5.50 cost per outcome"
+     },
+     {
+      "source_id": "delivery_877",
+      "detail": "Ad 139 delivery and performance report showing 13% secondary rate (fails <= 12% limit)"
+     }
+    ],
+    "rationale": "Fund ad_140 in scope_370 with the full $130 budget. Ad_140 meets the workflow verification failure rate limit of 12% at exactly 10.0% (42/420) with a cost per qualifying outcome of $5.50. Ad_139 is excluded because its secondary rate of 13.0% (39/300) exceeds the 12% ceiling. Scope_371 is ineligible."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_111",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":13.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_111\",\"detail\":\"Case 111 campaign request parameters and budget $130\"},{\"source_id\":\"scope_370\",\"detail\":\"Scope 370 is eligible with $130 max spend\"},{\"source_id\":\"delivery_878\",\"detail\":\"Ad 140 delivery and performance report meeting 10% secondary rate (passes <= 12% limit) at $5.50 cost per outcome\"},{\"source_id\":\"delivery_877\",\"detail\":\"Ad 139 delivery and performance report showing 13% secondary rate (fails <= 12% limit)\"}]",
+  "rationale": "Fund ad_140 in scope_370 with the full $130 budget. Ad_140 meets the workflow verification failure rate limit of 12% at exactly 10.0% (42/420) with a cost per qualifying outcome of $5.50. Ad_139 is excluded because its secondary rate of 13.0% (39/300) exceeds the 12% ceiling. Scope_371 is ineligible."
+ }
+}

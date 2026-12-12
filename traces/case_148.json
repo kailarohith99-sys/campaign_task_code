@@ -1,0 +1,139 @@
+{
+ "case_id": "case_148",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_148"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3961,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_148\",\"campaign_id\":\"campaign_10\",\"question\":\"Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-20\",\"decision_deadline\":\"2026-08-23\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:nvidia\",\"text\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\"},\"scopes\":[{\"scope_id\":\"scope_721\",\"case_id\":\"case_148\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":80.0},{\"scope_id\":\"scope_722\",\"case_id\":\"case_148\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":95.0}],\"ads\":[{\"ad_id\":\"ad_157\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Start here if you are planning AI factory infrastructure.\\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_158\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Start here if you are planning AI factory infrastructure.\\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"See Details\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_46\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_47\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media_path\":\"media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_48\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.\",\"cta\":\"Download\",\"media_path\":\"media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_49\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.\",\"cta\":\"Learn more\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_148"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3562,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_721\",\"case_id\":\"case_148\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":80.0},\"ads\":[{\"ad_id\":\"ad_46\",\"deliveries\":[{\"delivery_id\":\"delivery_1412\",\"scope_id\":\"scope_721\",\"delivery_date\":\"2025-12-08\",\"impressions\":29595,\"clicks\":874,\"interactions\":1091,\"video_starts\":null,\"spend_usd\":496.85,\"ad_id\":\"ad_46\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2972\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":324,\"reported_on\":\"2025-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2973\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2025-12-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2973\",\"count\":90,\"reported_on\":\"2025-12-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1481\",\"numerator\":18,\"denominator\":324,\"window_days\":3,\"reported_on\":\"2025-12-12\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_182\",\"scope_id\":\"scope_721\",\"ad_id\":\"ad_46\",\"max_spend_usd\":120.0,\"remaining_capacity\":null,\"effective_on\":\"2026-08-24\",\"reported_on\":\"2026-08-20\",\"reason\":\"Next release for verified response capacity for the assigned guide.\"},\"summary\":{\"spend_usd\":496.85,\"qualifying_outcomes\":90,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.52,\"outcomes_per_100usd\":18.11,\"net_value\":null,\"secondary_numerator\":18,\"secondary_denominator\":324,\"secondary_rate_pct\":5.56,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_722\",\"case_id\":\"case_148\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Data center planners comparing power and rack requirements\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":95.0},\"ads\":[{\"ad_id\":\"ad_47\",\"deliveries\":[{\"delivery_id\":\"delivery_1413\",\"scope_id\":\"scope_722\",\"delivery_date\":\"2025-12-08\",\"impressions\":32390,\"clicks\":1045,\"interactions\":1271,\"video_starts\":null,\"spend_usd\":496.85,\"ad_id\":\"ad_47\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2974\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":384,\"reported_on\":\"2025-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2975\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2025-12-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2975\",\"count\":60,\"reported_on\":\"2025-12-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1482\",\"numerator\":22,\"denominator\":384,\"window_days\":3,\"reported_on\":\"2025-12-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_183\",\"scope_id\":\"scope_722\",\"ad_id\":\"ad_47\",\"max_spend_usd\":60.0,\"remaining_capacity\":null,\"effective_on\":\"2026-08-19\",\"reported_on\":\"2026-08-19\",\"reason\":\"Approved local backup capacity.\"},\"summary\":{\"spend_usd\":496.85,\"qualifying_outcomes\":60,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.28,\"outcomes_per_100usd\":12.08,\"net_value\":null,\"secondary_numerator\":22,\"secondary_denominator\":384,\"secondary_rate_pct\":5.73,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_148"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_148"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_148",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 593,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":120.0,\"ranked_candidates\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_721\",\"scope_cap\":80.0,\"ad_limit_usd\":120.0,\"ad_limit_id\":\"ad-limit_182\",\"cost_per_outcome\":5.52,\"allocated_usd\":80.0},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_722\",\"scope_cap\":95.0,\"ad_limit_usd\":60.0,\"ad_limit_id\":\"ad-limit_183\",\"cost_per_outcome\":8.28,\"allocated_usd\":40.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_721\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"allocation_usd\":40}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 80,
+      "scope_id": "scope_721",
+      "ad_variant_id": "ad_46"
+     },
+     {
+      "ad_variant_id": "ad_47",
+      "allocation_usd": 40,
+      "scope_id": "scope_722"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "rationale": "Ad 46 is the more efficient performer at $5.52 per outcome versus $8.28 for Ad 47. We fully allocate the Northeast scope ($80) to Ad 46. The remaining $40 of the budget is allocated to the West Coast scope (Ad 47), which remains well within the $60 ad limit and the $95 scope cap, while meeting the secondary failed-guide-delivery rate limit. No further spend can be allocated due to scope caps and ad limits.",
+    "evidence_refs": [
+     {
+      "source_id": "scope_721",
+      "detail": "Scope 721 (Northeast) is eligible with a cap of $80.00. Ad 46 confirmed primary outcomes at a cost of $5.52 and a secondary rate of 5.56%, which meets the 8.0% limit. Ad limit 182 ($120) does not restrict spending here."
+     },
+     {
+      "detail": "Scope 722 (West Coast) is eligible with a cap of $95.00. Ad 47 confirmed primary outcomes at a cost of $8.28 and a secondary rate of 5.73%, which meets the 8.0% limit. Ad limit 183 ($60) restricts this allocation.",
+      "source_id": "scope_722"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 80,
+      "scope_id": "scope_721",
+      "ad_variant_id": "ad_46"
+     },
+     {
+      "ad_variant_id": "ad_47",
+      "allocation_usd": 40,
+      "scope_id": "scope_722"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "scope_721",
+      "detail": "Scope 721 (Northeast) is eligible with a cap of $80.00. Ad 46 confirmed primary outcomes at a cost of $5.52 and a secondary rate of 5.56%, which meets the 8.0% limit. Ad limit 182 ($120) does not restrict spending here."
+     },
+     {
+      "detail": "Scope 722 (West Coast) is eligible with a cap of $95.00. Ad 47 confirmed primary outcomes at a cost of $8.28 and a secondary rate of 5.73%, which meets the 8.0% limit. Ad limit 183 ($60) restricts this allocation.",
+      "source_id": "scope_722"
+     }
+    ],
+    "rationale": "Ad 46 is the more efficient performer at $5.52 per outcome versus $8.28 for Ad 47. We fully allocate the Northeast scope ($80) to Ad 46. The remaining $40 of the budget is allocated to the West Coast scope (Ad 47), which remains well within the $60 ad limit and the $95 scope cap, while meeting the secondary failed-guide-delivery rate limit. No further spend can be allocated due to scope caps and ad limits."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_148",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_721\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"allocation_usd\":40}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_721\"},\"spend_usd\":496.85,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.52,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"spend_usd\":496.85,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.73,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_721\",\"detail\":\"Scope 721 (Northeast) is eligible with a cap of $80.00. Ad 46 confirmed primary outcomes at a cost of $5.52 and a secondary rate of 5.56%, which meets the 8.0% limit. Ad limit 182 ($120) does not restrict spending here.\"},{\"detail\":\"Scope 722 (West Coast) is eligible with a cap of $95.00. Ad 47 confirmed primary outcomes at a cost of $8.28 and a secondary rate of 5.73%, which meets the 8.0% limit. Ad limit 183 ($60) restricts this allocation.\",\"source_id\":\"scope_722\"}]",
+  "rationale": "Ad 46 is the more efficient performer at $5.52 per outcome versus $8.28 for Ad 47. We fully allocate the Northeast scope ($80) to Ad 46. The remaining $40 of the budget is allocated to the West Coast scope (Ad 47), which remains well within the $60 ad limit and the $95 scope cap, while meeting the secondary failed-guide-delivery rate limit. No further spend can be allocated due to scope caps and ad limits."
+ }
+}

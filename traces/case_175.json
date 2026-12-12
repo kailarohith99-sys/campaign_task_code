@@ -1,0 +1,132 @@
+{
+ "case_id": "case_175",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_175"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4638,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_175\",\"campaign_id\":\"campaign_30\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for first verified assigned workflows after install? Explain which breakdown matters. Count the first assigned workflow after an attributed new install if its output matches the expected result.\",\"as_of\":\"2026-11-14\",\"decision_deadline\":\"2026-11-17\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_verified_assigned_workflow_after_install\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:github\",\"text\":\"# GitHub · Get more teams to complete a first GitHub Copilot app workflow\\n\\n- **Campaign ID** `campaign_30`\\n\\n## What the campaign is about\\n\\nGet developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified completed workflow.\\n- **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.\\n\\n## Budget\\n\\n- **Total budget** USD 530.\\n- **Testing allowance** Up to USD 260 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_741\",\"case_id\":\"case_175\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers who opened the Copilot app setup guide\",\"platform\":\"Facebook\",\"channel\":\"app_acquisition\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_742\",\"case_id\":\"case_175\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers who opened the Copilot app setup guide\",\"platform\":\"Facebook\",\"channel\":\"app_acquisition\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_743\",\"case_id\":\"case_175\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Maintainers who opened the Copilot app setup guide\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_139\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_140\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.\",\"cta\":\"Download\",\"media_path\":\"media/github/one-patch-every-repo-1029248403561261.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_141\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo\",\"cta\":\"Download\",\"media_path\":\"media/github/one-patch-every-repo-1029248403561261.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_142\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"ad_source\":\"campaign\",\"brand\":\"GitHub\"},{\"ad_id\":\"ad_187\",\"campaign_id\":\"campaign_30\",\"ad_copy\":\"Verify the assigned workflow result before finishing the exercise.\\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"cta\":\"Download\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.m"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_175"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 8427,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_741\",\"case_id\":\"case_175\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers who opened the Copilot app setup guide\",\"platform\":\"Facebook\",\"channel\":\"app_acquisition\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_139\",\"deliveries\":[{\"delivery_id\":\"delivery_1446\",\"scope_id\":\"scope_741\",\"delivery_date\":\"2026-10-28\",\"impressions\":70685,\"clicks\":3531,\"interactions\":4093,\"video_starts\":24514,\"spend_usd\":604.1,\"ad_id\":\"ad_139\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3042\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":959,\"reported_on\":\"2026-10-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3043\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-11-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3043\",\"count\":154,\"reported_on\":\"2026-11-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1515\",\"numerator\":98,\"denominator\":959,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":604.1,\"qualifying_outcomes\":154,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.92,\"outcomes_per_100usd\":25.49,\"net_value\":null,\"secondary_numerator\":98,\"secondary_denominator\":959,\"secondary_rate_pct\":10.22,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_140\",\"deliveries\":[{\"delivery_id\":\"delivery_1447\",\"scope_id\":\"scope_741\",\"delivery_date\":\"2026-10-28\",\"impressions\":60974,\"clicks\":2499,\"interactions\":2947,\"video_starts\":15211,\"spend_usd\":604.1,\"ad_id\":\"ad_140\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3044\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":938,\"reported_on\":\"2026-10-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3045\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":98,\"reported_on\":\"2026-11-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3045\",\"count\":98,\"reported_on\":\"2026-11-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1516\",\"numerator\":91,\"denominator\":938,\"window_days\":3,\"reported_on\":\"2026-11-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":604.1,\"qualifying_outcomes\":98,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.16,\"outcomes_per_100usd\":16.22,\"net_value\":null,\"secondary_numerator\":91,\"secondary_denominator\":938,\"secondary_rate_pct\":9.7,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_742\",\"case_id\":\"case_175\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Maintainers who opened the Copilot app setup guide\",\"platform\":\"Facebook\",\"channel\":\"app_acquisition\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_139\",\"deliveries\":[{\"delivery_id\":\"delivery_1448\",\"scope_id\":\"scope_742\",\"delivery_date\":\"2026-10-28\",\"impressions\":47411,\"clicks\":1421,\"interactions\":1902,\"video_starts\":12621,\"spend_usd\":604.1,\"ad_id\":\"ad_139\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3046\",\"event\":\"attributed_new_copilot_app_install\",\"stage\":\"funnel\",\"count\":516,\"reported_on\":\"2026-10-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3047\",\"event\":\"first_verified_assigned_workflow_after_install\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-11-01\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3047\",\"count\":91,\"reported_on\":\"2026-11-01\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1517\",\"numerator\":52,\"denominator\":516,\"window_days\":3,\"reported_on\":\"2026-11-01\",\"settles"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_175"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_175"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_175",
+    "only_scopes": [
+     "scope_742"
+    ]
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 786,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_742\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.32,\"allocated_usd\":130.0},{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_742\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.64,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_741\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_741\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_139\",\"scope_id\":\"scope_743\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_140\",\"scope_id\":\"scope_743\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Allocate the remaining USD 130 budget to ad_140 within the only eligible scope, scope_742 (Northeast, Android). Ad_140 is the most efficient performer with a cost per workflow of USD 3.32 and a 10.00% workflow verification failure rate, successfully meeting the 12% secondary metric limit. Ad_139 is less efficient at USD 6.64 per outcome. No other scopes are eligible for funding.",
+    "creative_recommendations": [],
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_742"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_175",
+      "detail": "Scope 742 is the only eligible scope in the campaign brief and case context."
+     },
+     {
+      "detail": "Performance summary for ad_140 in scope_742 shows 3.32 cost per outcome, which is the most efficient candidate within the eligible scope. All secondary metrics are within the 12% limit.",
+      "source_id": "case_175"
+     }
+    ],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_742"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_175",
+      "detail": "Scope 742 is the only eligible scope in the campaign brief and case context."
+     },
+     {
+      "detail": "Performance summary for ad_140 in scope_742 shows 3.32 cost per outcome, which is the most efficient candidate within the eligible scope. All secondary metrics are within the 12% limit.",
+      "source_id": "case_175"
+     }
+    ],
+    "rationale": "Allocate the remaining USD 130 budget to ad_140 within the only eligible scope, scope_742 (Northeast, Android). Ad_140 is the most efficient performer with a cost per workflow of USD 3.32 and a 10.00% workflow verification failure rate, successfully meeting the 12% secondary metric limit. Ad_139 is less efficient at USD 6.64 per outcome. No other scopes are eligible for funding."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_175",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_742\"},\"spend_usd\":604.1,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.64,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.08,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"spend_usd\":604.1,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_175\",\"detail\":\"Scope 742 is the only eligible scope in the campaign brief and case context.\"},{\"detail\":\"Performance summary for ad_140 in scope_742 shows 3.32 cost per outcome, which is the most efficient candidate within the eligible scope. All secondary metrics are within the 12% limit.\",\"source_id\":\"case_175\"}]",
+  "rationale": "Allocate the remaining USD 130 budget to ad_140 within the only eligible scope, scope_742 (Northeast, Android). Ad_140 is the most efficient performer with a cost per workflow of USD 3.32 and a 10.00% workflow verification failure rate, successfully meeting the 12% secondary metric limit. Ad_139 is less efficient at USD 6.64 per outcome. No other scopes are eligible for funding."
+ }
+}

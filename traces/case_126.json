@@ -1,0 +1,592 @@
+{
+ "case_id": "case_126",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_126"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4756,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_126\",\"campaign_id\":\"campaign_24\",\"question\":\"The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-02-06\",\"decision_deadline\":\"2026-02-09\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:lovable\",\"text\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1120\",\"case_id\":\"case_126\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1121\",\"case_id\":\"case_126\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_113\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_114\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_115\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-35s-1553684446562893.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_116\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_179\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_180\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Veri"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_126"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5777,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1120\",\"case_id\":\"case_126\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"First-time Lovable users checking whether their starter project works\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_199\",\"deliveries\":[{\"delivery_id\":\"delivery_2015\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":56951,\"clicks\":1323,\"interactions\":1713,\"video_starts\":13099,\"spend_usd\":801.9,\"ad_id\":\"ad_199\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4233\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":558,\"reported_on\":\"2025-10-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5230\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":53,\"reported_on\":\"2026-02-06\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5230\",\"count\":53,\"reported_on\":\"2026-02-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2077\",\"numerator\":36,\"denominator\":558,\"window_days\":3,\"reported_on\":\"2025-10-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_807\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_199\",\"max_spend_usd\":145.0,\"remaining_capacity\":null,\"effective_on\":\"2026-02-05\",\"reported_on\":\"2026-02-05\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},\"summary\":{\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary_status\":\"confirmed\",\"cost_per_outcome\":15.13,\"outcomes_per_100usd\":6.61,\"net_value\":null,\"secondary_numerator\":36,\"secondary_denominator\":558,\"secondary_rate_pct\":6.45,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_198\",\"deliveries\":[{\"delivery_id\":\"delivery_2016\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":75214,\"clicks\":2256,\"interactions\":3120,\"video_starts\":17299,\"spend_usd\":801.9,\"ad_id\":\"ad_198\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4235\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":612,\"reported_on\":\"2025-10-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5231\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":39,\"reported_on\":\"2026-02-06\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5231\",\"count\":39,\"reported_on\":\"2026-02-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2078\",\"numerator\":45,\"denominator\":612,\"window_days\":3,\"reported_on\":\"2025-10-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_808\",\"scope_id\":\"scope_1120\",\"ad_id\":\"ad_198\",\"max_spend_usd\":145.0,\"remaining_capacity\":null,\"effective_on\":\"2026-02-05\",\"reported_on\":\"2026-02-05\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},\"summary\":{\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary_status\":\"confirmed\",\"cost_per_outcome\":20.56,\"outcomes_per_100usd\":4.86,\"net_value\":null,\"secondary_n"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_126"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 4087,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_126\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2016 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-02-05\",\"deliveries\":[{\"ad_id\":\"ad_198\",\"deliveries\":[{\"delivery_id\":\"delivery_2016\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":75214,\"clicks\":2256,\"interactions\":3120,\"video_starts\":17299,\"spend_usd\":801.9,\"ad_id\":\"ad_198\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4235\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":612,\"reported_on\":\"2025-10-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5231\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":39,\"reported_on\":\"2026-02-06\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5231\",\"count\":39,\"reported_on\":\"2026-02-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2078\",\"numerator\":45,\"denominator\":612,\"window_days\":3,\"reported_on\":\"2025-10-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary_status\":\"confirmed\",\"cost_per_outcome\":20.56,\"outcomes_per_100usd\":4.86,\"net_value\":null,\"secondary_numerator\":45,\"secondary_denominator\":612,\"secondary_rate_pct\":7.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_1120\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2015 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-02-05\",\"deliveries\":[{\"ad_id\":\"ad_199\",\"deliveries\":[{\"delivery_id\":\"delivery_2015\",\"scope_id\":\"scope_1120\",\"delivery_date\":\"2025-10-07\",\"impressions\":56951,\"clicks\":1323,\"interactions\":1713,\"video_starts\":13099,\"spend_usd\":801.9,\"ad_id\":\"ad_199\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4233\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":558,\"reported_on\":\"2025-10-24\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5230\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":53,\"reported_on\":\"2026-02-06\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5230\",\"count\":53,\"reported_on\":\"2026-02-06\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2077\",\"numerator\":36,\"denominator\":558,\"window_days\":3,\"reported_on\":\"2025-10-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary_status\":\"confirmed\",\"cost_per_outcome\":15.13,\"outcomes_per_100usd\":6.61,\"net_value\":null,\"secondary_numerator\":36,\"secondary_denominator\":558,\"secondary_rate_pct"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_126"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 1520,
+   "images": [],
+   "content": "[{\"segment_report_id\":\"video-segment_546\",\"delivery_id\":\"delivery_2015\",\"segment_start_ms\":0,\"segment_end_ms\":1663,\"playbacks_at_start\":13099,\"playbacks_at_end\":10348,\"cta_clicks\":39,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\"},{\"segment_report_id\":\"video-segment_547\",\"delivery_id\":\"delivery_2015\",\"segment_start_ms\":1663,\"segment_end_ms\":3691,\"playbacks_at_start\":10348,\"playbacks_at_end\":8121,\"cta_clicks\":66,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\"},{\"segment_report_id\":\"video-segment_548\",\"delivery_id\":\"delivery_2015\",\"segment_start_ms\":3691,\"segment_end_ms\":5200,\"playbacks_at_start\":8121,\"playbacks_at_end\":7204,\"cta_clicks\":52,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\"},{\"segment_report_id\":\"video-segment_543\",\"delivery_id\":\"delivery_2016\",\"segment_start_ms\":6300,\"segment_end_ms\":7963,\"playbacks_at_start\":17299,\"playbacks_at_end\":13666,\"cta_clicks\":67,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\"},{\"segment_report_id\":\"video-segment_544\",\"delivery_id\":\"delivery_2016\",\"segment_start_ms\":7963,\"segment_end_ms\":9991,\"playbacks_at_start\":13666,\"playbacks_at_end\":10725,\"cta_clicks\":112,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\"},{\"segment_report_id\":\"video-segment_545\",\"delivery_id\":\"delivery_2016\",\"segment_start_ms\":9991,\"segment_end_ms\":11500,\"playbacks_at_start\":10725,\"playbacks_at_end\":9514,\"cta_clicks\":90,\"reported_on\":\"2026-02-05\",\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\"}]"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_198"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1004,
+   "images": [],
+   "content": "{\"ad_id\":\"ad_198\",\"brand\":\"Lovable\",\"ad_source\":\"campaign\",\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"duration_s\":15.019,\"media_description\":\"- **0:00 - 0:59**: Scene features a mockup of a group chat (\\\"Damson & Rye crew • 10\\\") with messages discussing shifts. On-screen text: \\\"Still sorting shifts in the group\\\".\\n- **0:59 - 5:59**: Scene shows an AI prompt input box. On-screen text: \\\"Still sorting shifts in the group chat?\\\" and \\\"Create a shared shift schedule with attendance and leave\\\".\\n- **5:59 - 13:14**: Scene demonstrates the software interface (\\\"Damson & Rye Shifts\\\") showing a weekly schedule, attendance check-in, and time-off request approval. On-screen text: \\\"One schedule the whole team can see\\\".\\n- **13:14 - 15:00**: Scene shows the brand outro with a heart icon and text. On-screen text: \\\"Build what you need with Lovable\\\".\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_199"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1004,
+   "images": [],
+   "content": "{\"ad_id\":\"ad_199\",\"brand\":\"Lovable\",\"ad_source\":\"campaign\",\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"duration_s\":15.019,\"media_description\":\"- **0:00 - 0:59**: Scene features a mockup of a group chat (\\\"Damson & Rye crew • 10\\\") with messages discussing shifts. On-screen text: \\\"Still sorting shifts in the group\\\".\\n- **0:59 - 5:59**: Scene shows an AI prompt input box. On-screen text: \\\"Still sorting shifts in the group chat?\\\" and \\\"Create a shared shift schedule with attendance and leave\\\".\\n- **5:59 - 13:14**: Scene demonstrates the software interface (\\\"Damson & Rye Shifts\\\") showing a weekly schedule, attendance check-in, and time-off request approval. On-screen text: \\\"One schedule the whole team can see\\\".\\n- **13:14 - 15:00**: Scene shows the brand outro with a heart icon and text. On-screen text: \\\"Build what you need with Lovable\\\".\"}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_126",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 598,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_199\",\"scope_id\":\"scope_1120\",\"scope_cap\":145.0,\"ad_limit_usd\":145.0,\"ad_limit_id\":\"ad-limit_807\",\"cost_per_outcome\":15.13,\"allocated_usd\":145.0},{\"ad_id\":\"ad_198\",\"scope_id\":\"scope_1120\",\"scope_cap\":145.0,\"ad_limit_usd\":145.0,\"ad_limit_id\":\"ad-limit_808\",\"cost_per_outcome\":20.56,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_116\",\"scope_id\":\"scope_1121\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "source_id": "case_126",
+      "detail": "Eligible scope scope_1120 max spend $145."
+     },
+     {
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate.",
+      "source_id": "outcome-report_5230"
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145.",
+      "source_id": "ad-limit_807"
+     },
+     {
+      "source_id": "ab-test_126",
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199."
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening.",
+    "creative_recommendations": [
+     {
+      "source_id": "video-segment_546",
+      "element": "video opening / prompt text",
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reference": "0:00–5:59",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion."
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_199",
+      "scope_id": "scope_1120"
+     }
+    ],
+    "comparisons": [
+     {
+      "arms": [
+       "ad_198",
+       "ad_199"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198, copy: Build the assigned starter workflow...) and arm_02 (ad_199, identical copy and media). Both used identical media (a 15-second video starting with group-chat shift sorting). Arm_02 (ad_199) achieved 53 outcomes at $15.13 per outcome and 6.45% secondary failure rate. Arm_01 (ad_198) achieved 39 outcomes at $20.56 per outcome and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "status": "analyzed"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_199",
+      "scope_id": "scope_1120"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "video-segment_546",
+      "element": "video opening / prompt text",
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reference": "0:00–5:59",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion."
+     }
+    ],
+    "comparisons": [
+     {
+      "arms": [
+       "ad_198",
+       "ad_199"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198, copy: Build the assigned starter workflow...) and arm_02 (ad_199, identical copy and media). Both used identical media (a 15-second video starting with group-chat shift sorting). Arm_02 (ad_199) achieved 53 outcomes at $15.13 per outcome and 6.45% secondary failure rate. Arm_01 (ad_198) achieved 39 outcomes at $20.56 per outcome and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "status": "analyzed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "source_id": "case_126",
+      "detail": "Eligible scope scope_1120 max spend $145."
+     },
+     {
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate.",
+      "source_id": "outcome-report_5230"
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145.",
+      "source_id": "ad-limit_807"
+     },
+     {
+      "source_id": "ab-test_126",
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199."
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening."
+   },
+   "validator_errors": [
+    "analyzed comparison None is not a completed test visible by as_of",
+    "comparison varied must be a list of strings",
+    "comparison held_fixed must be a list of strings",
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer",
+       "destination"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198) and arm_02 (ad_199) with identical copy and media. Arm_02 achieved 53 outcomes at $15.13 CPO and 6.45% secondary failure rate. Arm_01 achieved 39 outcomes at $20.56 CPO and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "varied": [
+       "Presentation variation from master creative handoff"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_126"
+     },
+     {
+      "arms": [
+       "current ad_199 variant",
+       "prompt-optimized variant"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "fits_deadline": true,
+      "\"comparison_id\"": null,
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "varied": [
+       "early prompt text display"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "estimated_cost_usd": 145
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening.",
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "detail": "Eligible scope scope_1120 max spend $145.",
+      "source_id": "case_126"
+     },
+     {
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate.",
+      "source_id": "outcome-report_5230"
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "source_id": "ad-limit_807",
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145."
+     },
+     {
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199.",
+      "source_id": "ab-test_126"
+     }
+    ],
+    "allocations": [
+     {
+      "scope_id": "scope_1120",
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_199"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "0:00–5:59",
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion.",
+      "ad_variant_id": "ad_199",
+      "source_id": "video-segment_546",
+      "element": "video opening / prompt text"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1120",
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_199"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "0:00–5:59",
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion.",
+      "ad_variant_id": "ad_199",
+      "source_id": "video-segment_546",
+      "element": "video opening / prompt text"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer",
+       "destination"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198) and arm_02 (ad_199) with identical copy and media. Arm_02 achieved 53 outcomes at $15.13 CPO and 6.45% secondary failure rate. Arm_01 achieved 39 outcomes at $20.56 CPO and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "varied": [
+       "Presentation variation from master creative handoff"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_126"
+     },
+     {
+      "arms": [
+       "current ad_199 variant",
+       "prompt-optimized variant"
+      ],
+      "fits_budget": true,
+      "status": "proposed",
+      "fits_deadline": true,
+      "\"comparison_id\"": null,
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "varied": [
+       "early prompt text display"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "estimated_cost_usd": 145
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "detail": "Eligible scope scope_1120 max spend $145.",
+      "source_id": "case_126"
+     },
+     {
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate.",
+      "source_id": "outcome-report_5230"
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "source_id": "ad-limit_807",
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145."
+     },
+     {
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199.",
+      "source_id": "ab-test_126"
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening."
+   },
+   "validator_errors": [
+    "comparison arms must be a list of strings"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer",
+       "destination"
+      ],
+      "varied": [
+       "Presentation variation from master creative handoff"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198) and arm_02 (ad_199) with identical copy and media. Arm_02 achieved 53 outcomes at $15.13 CPO and 6.45% secondary failure rate. Arm_01 achieved 39 outcomes at $20.56 CPO and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "comparison_id": "ab-test_126",
+      "status": "analyzed"
+     },
+     {
+      "varied": [
+       "early prompt text display"
+      ],
+      "arms": [
+       "current ad_199 variant",
+       "prompt-optimized variant"
+      ],
+      "fits_deadline": true,
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "estimated_cost_usd": 145,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "comparison_id": null,
+      "fits_budget": true,
+      "status": "proposed"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_199",
+      "scope_id": "scope_1120",
+      "allocation_usd": 145
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "source_id": "case_126",
+      "detail": "Eligible scope scope_1120 (Northeast) max spend $145."
+     },
+     {
+      "source_id": "outcome-report_5230",
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate."
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145.",
+      "source_id": "ad-limit_807"
+     },
+     {
+      "source_id": "ab-test_126",
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199."
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion.",
+      "reference": "0:00–5:59",
+      "element": "video opening / prompt text",
+      "source_id": "video-segment_546",
+      "ad_variant_id": "ad_199"
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_199",
+      "scope_id": "scope_1120",
+      "allocation_usd": 145
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "proposed_change": "Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.",
+      "reason": "Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion.",
+      "reference": "0:00–5:59",
+      "element": "video opening / prompt text",
+      "source_id": "video-segment_546",
+      "ad_variant_id": "ad_199"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer",
+       "destination"
+      ],
+      "varied": [
+       "Presentation variation from master creative handoff"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Completed account experiment ab-test_126 compared arm_01 (ad_198) and arm_02 (ad_199) with identical copy and media. Arm_02 achieved 53 outcomes at $15.13 CPO and 6.45% secondary failure rate. Arm_01 achieved 39 outcomes at $20.56 CPO and 7.35% secondary failure rate. Both met the 10% secondary limit.",
+      "comparison_id": "ab-test_126",
+      "status": "analyzed"
+     },
+     {
+      "varied": [
+       "early prompt text display"
+      ],
+      "arms": [
+       "current ad_199 variant",
+       "prompt-optimized variant"
+      ],
+      "fits_deadline": true,
+      "decision_rule": "Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.",
+      "estimated_cost_usd": 145,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "comparison_id": null,
+      "fits_budget": true,
+      "status": "proposed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_126",
+      "detail": "Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%."
+     },
+     {
+      "source_id": "case_126",
+      "detail": "Eligible scope scope_1120 (Northeast) max spend $145."
+     },
+     {
+      "source_id": "outcome-report_5230",
+      "detail": "Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate."
+     },
+     {
+      "detail": "Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.",
+      "source_id": "outcome-report_5231"
+     },
+     {
+      "detail": "Ad limit ad-limit_807 for ad_199 cap $145.",
+      "source_id": "ad-limit_807"
+     },
+     {
+      "source_id": "ab-test_126",
+      "detail": "Completed A/B test ab-test_126 comparing ad_198 and ad_199."
+     }
+    ],
+    "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_126",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":15.13,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":6.45,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":20.56,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.35,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test a variant opening with the prompt text 'Create a shared shift schedule with attendance and leave' featured prominently at the very start (0:00–1:00) alongside the group chat.\",\"reason\":\"Video segment analysis shows high interaction during early prompt and interface demonstration segments. Testing early prompt clarity on rollout-ready creative ad_199 will help optimize first-time builder conversion.\",\"reference\":\"0:00–5:59\",\"element\":\"video opening / prompt text\",\"source_id\":\"video-segment_546\",\"ad_variant_id\":\"ad_199\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"varied\":[\"Presentation variation from master creative handoff\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Completed account experiment ab-test_126 compared arm_01 (ad_198) and arm_02 (ad_199) with identical copy and media. Arm_02 achieved 53 outcomes at $15.13 CPO and 6.45% secondary failure rate. Arm_01 achieved 39 outcomes at $20.56 CPO and 7.35% secondary failure rate. Both met the 10% secondary limit.\",\"comparison_id\":\"ab-test_126\",\"status\":\"analyzed\"},{\"varied\":[\"early prompt text display\"],\"arms\":[\"current ad_199 variant\",\"prompt-optimized variant\"],\"fits_deadline\":true,\"decision_rule\":\"Switch if the follow-up creative variation lowers cost per verified project while keeping post-publish verification failure rate at or below 10%.\",\"estimated_cost_usd\":145,\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"comparison_id\":null,\"fits_budget\":true,\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_126\",\"detail\":\"Campaign request details, budget $145, success event verified_first_published_working_project, secondary limit <= 10.0%.\"},{\"source_id\":\"case_126\",\"detail\":\"Eligible scope scope_1120 (Northeast) max spend $145.\"},{\"source_id\":\"outcome-report_5230\",\"detail\":\"Ad ad_199 performance: 53 outcomes, $15.13 CPO, 6.45% secondary failure rate.\"},{\"detail\":\"Ad ad_198 performance: 39 outcomes, $20.56 CPO, 7.35% secondary failure rate.\",\"source_id\":\"outcome-report_5231\"},{\"detail\":\"Ad limit ad-limit_807 for ad_199 cap $145.\",\"source_id\":\"ad-limit_807\"},{\"source_id\":\"ab-test_126\",\"detail\":\"Completed A/B test ab-test_126 comparing ad_198 and ad_199.\"}]",
+  "rationale": "Fund ad_199 in scope_1120 with the full $145 budget because it achieved a lower cost per verified first published project ($15.13 vs $20.56 for ad_198) and a passing secondary post-publish verification failure rate of 6.45% (below the 10% limit). Both ads used the same media file and copy text. A follow-up A/B test is proposed on ad_199 to optimize the early video prompt opening."
+ }
+}

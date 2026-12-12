@@ -1,0 +1,144 @@
+{
+ "case_id": "case_177",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_177"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3630,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_177\",\"campaign_id\":\"campaign_11\",\"question\":\"Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\",\"as_of\":\"2026-12-16\",\"decision_deadline\":\"2026-12-19\",\"budget_usd\":125.0,\"objective\":\"net_value\",\"success_event\":\"retained_eligible_playset_order\",\"outcome_value_usd\":26.0,\"incentive_cost_usd\":null,\"secondary_metric\":\"late_gift_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:barnes-and-noble\",\"text\":\"# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble\\n\\n- **Campaign ID** `campaign_11`\\n\\n## What the campaign is about\\n\\nSell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend.\\n- **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\\n\\n## Budget\\n\\n- **Total budget** USD 440.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date.\\n\"},\"scopes\":[{\"scope_id\":\"scope_408\",\"case_id\":\"case_177\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":125.0}],\"ads\":[{\"ad_id\":\"ad_159\",\"campaign_id\":\"campaign_11\",\"ad_copy\":\"Check when the Cozy Cottage playset can arrive before ordering.\\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media_path\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Barnes & Noble\"},{\"ad_id\":\"ad_50\",\"campaign_id\":\"campaign_11\",\"ad_copy\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"cta\":\"Shop now\",\"media_path\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Barnes & Noble\"},{\"ad_id\":\"ad_51\",\"campaign_id\":\"campaign_11\",\"ad_copy\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"cta\":\"Shop Now\",\"media_path\":\"media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Barnes & Noble\"},{\"ad_id\":\"ad_52\",\"campaign_id\":\"campaign_11\",\"ad_copy\":\"Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨\",\"cta\":\"Shop now\",\"media_path\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Barnes & Noble\"},{\"ad_id\":\"ad_53\",\"campaign_id\":\"campaign_11\",\"ad_copy\":\"Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\",\"cta\":\"Shop Now\",\"media_path\":\"media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Barnes & Noble\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_177"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3008,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_408\",\"case_id\":\"case_177\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Adults comparing Cozy Cottage and Country Home as gifts\",\"platform\":\"YouTube\",\"channel\":\"youtube_in_feed\",\"device\":\"tablet\",\"os\":\"iPadOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_50\",\"deliveries\":[{\"delivery_id\":\"delivery_935\",\"scope_id\":\"scope_408\",\"delivery_date\":\"2026-12-05\",\"impressions\":7396,\"clicks\":319,\"interactions\":409,\"video_starts\":1621,\"spend_usd\":119.68,\"ad_id\":\"ad_50\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1907\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":99,\"reported_on\":\"2026-12-07\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1911\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":22,\"reported_on\":\"2026-12-16\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1911\",\"count\":22,\"reported_on\":\"2026-12-16\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1004\",\"numerator\":6,\"denominator\":99,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":119.68,\"qualifying_outcomes\":22,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.44,\"outcomes_per_100usd\":18.38,\"net_value\":452.32,\"secondary_numerator\":6,\"secondary_denominator\":99,\"secondary_rate_pct\":6.06,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_51\",\"deliveries\":[{\"delivery_id\":\"delivery_936\",\"scope_id\":\"scope_408\",\"delivery_date\":\"2026-12-05\",\"impressions\":6548,\"clicks\":358,\"interactions\":450,\"video_starts\":1514,\"spend_usd\":119.68,\"ad_id\":\"ad_51\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1908\",\"event\":\"playset_order_placed\",\"stage\":\"funnel\",\"count\":88,\"reported_on\":\"2026-12-08\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1909\",\"event\":\"retained_eligible_playset_order\",\"stage\":\"outcome\",\"count\":13,\"reported_on\":\"2026-12-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1909\",\"count\":13,\"reported_on\":\"2026-12-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1005\",\"numerator\":5,\"denominator\":88,\"window_days\":3,\"reported_on\":\"2026-12-09\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_89\",\"scope_id\":\"scope_408\",\"ad_id\":\"ad_51\",\"max_spend_usd\":62.0,\"remaining_capacity\":null,\"effective_on\":\"2026-12-15\",\"reported_on\":\"2026-12-15\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":119.68,\"qualifying_outcomes\":13,\"primary_status\":\"confirmed\",\"cost_per_outcome\":9.21,\"outcomes_per_100usd\":10.86,\"net_value\":218.32,\"secondary_numerator\":5,\"secondary_denominator\":88,\"secondary_rate_pct\":5.68,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_177"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_177"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "value_per_outcome_by_ad": {
+     "ad_51": 26,
+     "ad_50": 26
+    },
+    "objective": "net_value",
+    "case_id": "case_177",
+    "only_scopes": [
+     "scope_408"
+    ]
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 526,
+   "images": [],
+   "content": "{\"objective\":\"net_value\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_50\",\"scope_id\":\"scope_408\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"net_value\":452.32,\"net_per_usd\":3.78,\"allocated_usd\":125.0},{\"ad_id\":\"ad_51\",\"scope_id\":\"scope_408\",\"scope_cap\":125.0,\"ad_limit_usd\":62.0,\"ad_limit_id\":\"ad-limit_89\",\"net_value\":218.32,\"net_per_usd\":1.82,\"allocated_usd\":0.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "scope_408",
+      "detail": "scope_408 cap is $125.0, eligible=1"
+     },
+     {
+      "detail": "ad_50: 22 outcomes, $119.68 spend, 6.06% late_gift_delivery_rate (meets 8% limit), net_value $452.32 (outcomes*26 - spend)",
+      "source_id": "outcome-report_1911"
+     },
+     {
+      "detail": "ad_51: 13 outcomes, $119.68 spend, 5.68% late_gift_delivery_rate (meets 8% limit), net_value $218.32 (outcomes*26 - spend), ad limit $62.0 effective Dec 15",
+      "source_id": "outcome-report_1909"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_50",
+      "allocation_usd": 125,
+      "scope_id": "scope_408"
+     }
+    ],
+    "rationale": "Ad 50 is the clear choice as it yields higher net contribution than ad 51 ($452.32 vs $218.32) and maintains a late delivery rate of 6.06%, safely within the 8% limit. Ad 51 is also restricted by a $62 ad spend limit effective December 15. The remaining $125 budget is fully allocated to ad 50 to maximize net value.",
+    "comparisons": [],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_50",
+      "allocation_usd": 125,
+      "scope_id": "scope_408"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "scope_408",
+      "detail": "scope_408 cap is $125.0, eligible=1"
+     },
+     {
+      "detail": "ad_50: 22 outcomes, $119.68 spend, 6.06% late_gift_delivery_rate (meets 8% limit), net_value $452.32 (outcomes*26 - spend)",
+      "source_id": "outcome-report_1911"
+     },
+     {
+      "detail": "ad_51: 13 outcomes, $119.68 spend, 5.68% late_gift_delivery_rate (meets 8% limit), net_value $218.32 (outcomes*26 - spend), ad limit $62.0 effective Dec 15",
+      "source_id": "outcome-report_1909"
+     }
+    ],
+    "rationale": "Ad 50 is the clear choice as it yields higher net contribution than ad 51 ($452.32 vs $218.32) and maintains a late delivery rate of 6.06%, safely within the 8% limit. Ad 51 is also restricted by a $62 ad spend limit effective December 15. The remaining $125 budget is fully allocated to ad 50 to maximize net value."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_177",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":452.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":218.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.68,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_408\",\"detail\":\"scope_408 cap is $125.0, eligible=1\"},{\"detail\":\"ad_50: 22 outcomes, $119.68 spend, 6.06% late_gift_delivery_rate (meets 8% limit), net_value $452.32 (outcomes*26 - spend)\",\"source_id\":\"outcome-report_1911\"},{\"detail\":\"ad_51: 13 outcomes, $119.68 spend, 5.68% late_gift_delivery_rate (meets 8% limit), net_value $218.32 (outcomes*26 - spend), ad limit $62.0 effective Dec 15\",\"source_id\":\"outcome-report_1909\"}]",
+  "rationale": "Ad 50 is the clear choice as it yields higher net contribution than ad 51 ($452.32 vs $218.32) and maintains a late delivery rate of 6.06%, safely within the 8% limit. Ad 51 is also restricted by a $62 ad spend limit effective December 15. The remaining $125 budget is fully allocated to ad 50 to maximize net value."
+ }
+}

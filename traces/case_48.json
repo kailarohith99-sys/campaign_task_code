@@ -1,0 +1,207 @@
+{
+ "case_id": "case_48",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_48"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4076,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_48\",\"campaign_id\":\"campaign_12\",\"question\":\"The account team credits a single creative edit for the improvement in attended qualified demos. What can we claim and where could we repeat it? Count one attended Token Spend Management demo per qualifying company.\",\"as_of\":\"2026-01-16\",\"decision_deadline\":\"2026-01-20\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"attended_qualified_token_spend_demo\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"qualified_demo_no_show_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":20.0},\"brief\":{\"source_id\":\"brief:ramp\",\"text\":\"# Ramp · Get finance teams to attend a Ramp AI-spend demo\\n\\n- **Campaign ID** `campaign_12`\\n\\n## What the campaign is about\\n\\nGet finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per attended qualified demo.\\n- **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow.\\n\\n## Budget\\n\\n- **Total budget** USD 770.\\n- **Testing allowance** Up to USD 380 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled.\\n\"},\"scopes\":[{\"scope_id\":\"scope_173\",\"case_id\":\"case_48\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Finance leads trying to trace AI charges to teams\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0},{\"scope_id\":\"scope_174\",\"case_id\":\"case_48\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Finance leads trying to trace AI charges to teams\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_160\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_161\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"See which team owns a charge before your next AI-spend review.\\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"See Details\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_54\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_55\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Request a demo\",\"media_path\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_56\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Ramp\"},{\"ad_id\":\"ad_57\",\"campaign_id\":\"campaign_12\",\"ad_copy\":\"Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\",\"cta\":\"Learn More\",\"media_path\":\"media/ramp/ai-spen"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_48"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4258,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_173\",\"case_id\":\"case_48\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Finance leads trying to trace AI charges to teams\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":130.0},\"ads\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_593\",\"scope_id\":\"scope_173\",\"delivery_date\":\"2025-10-13\",\"impressions\":23827,\"clicks\":1033,\"interactions\":1222,\"video_starts\":null,\"spend_usd\":342.36,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1241\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":186,\"reported_on\":\"2025-10-15\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1242\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2025-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1242\",\"count\":44,\"reported_on\":\"2025-10-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_685\",\"numerator\":33,\"denominator\":176,\"window_days\":3,\"reported_on\":\"2025-10-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":342.36,\"qualifying_outcomes\":44,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.78,\"outcomes_per_100usd\":12.85,\"net_value\":null,\"secondary_numerator\":33,\"secondary_denominator\":176,\"secondary_rate_pct\":18.75,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_160\",\"deliveries\":[{\"delivery_id\":\"delivery_594\",\"scope_id\":\"scope_173\",\"delivery_date\":\"2025-10-13\",\"impressions\":23827,\"clicks\":1442,\"interactions\":1605,\"video_starts\":null,\"spend_usd\":342.36,\"ad_id\":\"ad_160\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1243\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":145,\"reported_on\":\"2025-10-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1244\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2025-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1244\",\"count\":100,\"reported_on\":\"2025-10-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_686\",\"numerator\":24,\"denominator\":125,\"window_days\":3,\"reported_on\":\"2025-10-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":342.36,\"qualifying_outcomes\":100,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.42,\"outcomes_per_100usd\":29.21,\"net_value\":null,\"secondary_numerator\":24,\"secondary_denominator\":125,\"secondary_rate_pct\":19.2,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_174\",\"case_id\":\"case_48\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Finance leads trying to trace AI charges to teams\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_55\",\"deliveries\":[{\"delivery_id\":\"delivery_595\",\"scope_id\":\"scope_174\",\"delivery_date\":\"2025-10-13\",\"impressions\":15805,\"clicks\":1274,\"interactions\":1494,\"video_starts\":null,\"spend_usd\":291.0,\"ad_id\":\"ad_55\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1245\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":215,\"reported_on\":\"2025-10-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1246\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2025-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1246\",\"count\":120,\"reported_on\":\"2025-10-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_687\",\"numerator\":34,\"denominator\":174,\"window_days\":3,\"reported_on\":\"2025-10-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":291.0,\"qualifying_outcome"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_48"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 3937,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_48\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Arm A drew its control group at random from “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.\",\"changed_element\":\"This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-13.\",\"reported_on\":\"2025-10-22\",\"deliveries\":[{\"ad_id\":\"ad_54\",\"deliveries\":[{\"delivery_id\":\"delivery_593\",\"scope_id\":\"scope_173\",\"delivery_date\":\"2025-10-13\",\"impressions\":23827,\"clicks\":1033,\"interactions\":1222,\"video_starts\":null,\"spend_usd\":342.36,\"ad_id\":\"ad_54\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1241\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":186,\"reported_on\":\"2025-10-15\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1242\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":44,\"reported_on\":\"2025-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1242\",\"count\":44,\"reported_on\":\"2025-10-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_685\",\"numerator\":33,\"denominator\":176,\"window_days\":3,\"reported_on\":\"2025-10-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":342.36,\"qualifying_outcomes\":44,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.78,\"outcomes_per_100usd\":12.85,\"net_value\":null,\"secondary_numerator\":33,\"secondary_denominator\":176,\"secondary_rate_pct\":18.75,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_173\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Arm B received a randomized share of “Finance leads trying to trace AI charges to teams”. Ramp ran this ad in Northeast on 2025-10-13.\",\"changed_element\":\"This is the Ramp treatment in Northeast. The caption opens with “See which team owns a charge before your next AI-spend review.” The button reads “Learn More”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp treatment ran on LinkedIn feed in Northeast on 2025-10-13.\",\"reported_on\":\"2025-10-22\",\"deliveries\":[{\"ad_id\":\"ad_160\",\"deliveries\":[{\"delivery_id\":\"delivery_594\",\"scope_id\":\"scope_173\",\"delivery_date\":\"2025-10-13\",\"impressions\":23827,\"clicks\":1442,\"interactions\":1605,\"video_starts\":null,\"spend_usd\":342.36,\"ad_id\":\"ad_160\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1243\",\"event\":\"demo_booked\",\"stage\":\"funnel\",\"count\":145,\"reported_on\":\"2025-10-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1244\",\"event\":\"attended_qualified_token_spend_demo\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2025-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1244\",\"count\":100,\"reported_on\":\"2025-10-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_686\",\"numerator\":24,\"denominator\":125,\"window_days\":3,\"reported_on\":\"2025-10-23\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":342.36,\"qualifying_outcomes\":100,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.42,\"outcomes_per_100usd\":29.21,\"net_value\":null,\"secondary_numerator\":24,\"secondary_denominator\":125,\"secondary_rate_pct\":19.2,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_173\"}]}]}]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_48"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_48",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 568,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_160\",\"scope_id\":\"scope_173\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.42,\"allocated_usd\":130.0},{\"ad_id\":\"ad_54\",\"scope_id\":\"scope_173\",\"scope_cap\":130.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.78,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_55\",\"scope_id\":\"scope_174\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [],
+    "rationale": "We can claim that adding the opening hook “See which team owns a charge before your next AI-spend review.” (ad_160) improved performance, lowering cost per attended qualified demo from $7.78 to $3.42 while maintaining a 19.2% no-show rate (under the 20% limit). We can repeat this creative edit in eligible Northeast scope_173, funding ad_160 up to the $130 budget cap. West Coast scope_174 is ineligible and cannot be funded.",
+    "allocations": [
+     {
+      "scope_id": "scope_173",
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_160"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "comparison_id": "ab-test_48",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm 2 (ad_160 with the added opening hook “See which team owns a charge before your next AI-spend review.”) achieved 100 attended qualified demos at $3.42 per outcome with a 19.2% no-show rate, compared to Arm 1 (ad_54 control) which achieved 44 demos at $7.78 per outcome with an 18.75% no-show rate. Both met the 20% no-show ceiling.",
+      "varied": [
+       "added opening line to existing ad copy"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request details for case_48",
+      "source_id": "case_48"
+     },
+     {
+      "source_id": "scope_173",
+      "detail": "Eligible scope scope_173 cap and settings"
+     },
+     {
+      "detail": "Performance and outcomes for ad_54 and ad_160 in scope_173",
+      "source_id": "outcome-report_1242"
+     },
+     {
+      "source_id": "secondary-report_685",
+      "detail": "Secondary report for ad_54"
+     },
+     {
+      "detail": "Secondary report for ad_160",
+      "source_id": "secondary-report_686"
+     },
+     {
+      "source_id": "ab-test_48",
+      "detail": "Completed A/B test ab-test_48 isolating the creative headline hook"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_173",
+      "allocation_usd": 130,
+      "ad_variant_id": "ad_160"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "comparison_id": "ab-test_48",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm 2 (ad_160 with the added opening hook “See which team owns a charge before your next AI-spend review.”) achieved 100 attended qualified demos at $3.42 per outcome with a 19.2% no-show rate, compared to Arm 1 (ad_54 control) which achieved 44 demos at $7.78 per outcome with an 18.75% no-show rate. Both met the 20% no-show ceiling.",
+      "varied": [
+       "added opening line to existing ad copy"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request details for case_48",
+      "source_id": "case_48"
+     },
+     {
+      "source_id": "scope_173",
+      "detail": "Eligible scope scope_173 cap and settings"
+     },
+     {
+      "detail": "Performance and outcomes for ad_54 and ad_160 in scope_173",
+      "source_id": "outcome-report_1242"
+     },
+     {
+      "source_id": "secondary-report_685",
+      "detail": "Secondary report for ad_54"
+     },
+     {
+      "detail": "Secondary report for ad_160",
+      "source_id": "secondary-report_686"
+     },
+     {
+      "source_id": "ab-test_48",
+      "detail": "Completed A/B test ab-test_48 isolating the creative headline hook"
+     }
+    ],
+    "rationale": "We can claim that adding the opening hook “See which team owns a charge before your next AI-spend review.” (ad_160) improved performance, lowering cost per attended qualified demo from $7.78 to $3.42 while maintaining a 19.2% no-show rate (under the 20% limit). We can repeat this creative edit in eligible Northeast scope_173, funding ad_160 up to the $130 budget cap. West Coast scope_174 is ineligible and cannot be funded."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_48",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.78,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.75,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.42,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":19.2,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"comparison_id\":\"ab-test_48\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 2 (ad_160 with the added opening hook “See which team owns a charge before your next AI-spend review.”) achieved 100 attended qualified demos at $3.42 per outcome with a 19.2% no-show rate, compared to Arm 1 (ad_54 control) which achieved 44 demos at $7.78 per outcome with an 18.75% no-show rate. Both met the 20% no-show ceiling.\",\"varied\":[\"added opening line to existing ad copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and request details for case_48\",\"source_id\":\"case_48\"},{\"source_id\":\"scope_173\",\"detail\":\"Eligible scope scope_173 cap and settings\"},{\"detail\":\"Performance and outcomes for ad_54 and ad_160 in scope_173\",\"source_id\":\"outcome-report_1242\"},{\"source_id\":\"secondary-report_685\",\"detail\":\"Secondary report for ad_54\"},{\"detail\":\"Secondary report for ad_160\",\"source_id\":\"secondary-report_686\"},{\"source_id\":\"ab-test_48\",\"detail\":\"Completed A/B test ab-test_48 isolating the creative headline hook\"}]",
+  "rationale": "We can claim that adding the opening hook “See which team owns a charge before your next AI-spend review.” (ad_160) improved performance, lowering cost per attended qualified demo from $7.78 to $3.42 while maintaining a 19.2% no-show rate (under the 20% limit). We can repeat this creative edit in eligible Northeast scope_173, funding ad_160 up to the $130 budget cap. West Coast scope_174 is ineligible and cannot be funded."
+ }
+}

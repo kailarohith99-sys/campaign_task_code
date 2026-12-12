@@ -1,0 +1,215 @@
+{
+ "case_id": "case_176",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4618,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_176\",\"campaign_id\":\"campaign_09\",\"question\":\"Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2064 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"as_of\":\"2026-03-28\",\"decision_deadline\":\"2026-03-31\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:samsung\",\"text\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1154\",\"case_id\":\"case_176\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1155\",\"case_id\":\"case_176\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_156\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"See what happens to your group chats when you switch to the Fold8.\\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_194\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_195\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_41\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_42\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_43\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\""
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4569,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1154\",\"case_id\":\"case_176\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_41\",\"deliveries\":[{\"delivery_id\":\"delivery_2061\",\"scope_id\":\"scope_1154\",\"delivery_date\":\"2026-03-17\",\"impressions\":91429,\"clicks\":2574,\"interactions\":3692,\"video_starts\":24206,\"spend_usd\":1205.36,\"ad_id\":\"ad_41\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4330\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":507,\"reported_on\":\"2026-03-18\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4336\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2574,\"reported_on\":\"2026-03-18\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-03-11 through 2026-03-17.\"},{\"report_id\":\"outcome-report_4331\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":195,\"reported_on\":\"2026-03-25\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4331\",\"count\":195,\"reported_on\":\"2026-03-25\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2116\",\"numerator\":39,\"denominator\":507,\"window_days\":7,\"reported_on\":\"2026-03-26\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.18,\"outcomes_per_100usd\":16.18,\"net_value\":null,\"secondary_numerator\":39,\"secondary_denominator\":507,\"secondary_rate_pct\":7.69,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_42\",\"deliveries\":[{\"delivery_id\":\"delivery_2062\",\"scope_id\":\"scope_1154\",\"delivery_date\":\"2026-03-17\",\"impressions\":97165,\"clicks\":2763,\"interactions\":3455,\"video_starts\":24492,\"spend_usd\":1205.36,\"ad_id\":\"ad_42\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4332\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":693,\"reported_on\":\"2026-03-20\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4333\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":143,\"reported_on\":\"2026-03-25\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4333\",\"count\":143,\"reported_on\":\"2026-03-25\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2117\",\"numerator\":55,\"denominator\":693,\"window_days\":7,\"reported_on\":\"2026-03-25\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.43,\"outcomes_per_100usd\":11.86,\"net_value\":null,\"secondary_numerator\":55,\"secondary_denominator\":693,\"secondary_rate_pct\":7.94,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1155\",\"case_id\":\"case_176\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_42\",\"deliveries\":[{\"delivery_id\":\"delivery_2063\",\"scope_id\":\"scope_1155\",\"delivery_date\":\"2026-02-17\",\"impressions\":92012,\"clicks\":2304,\"interactions\":2868,\"video_starts\":27404,\"spend_usd\":1419.6,\"ad_id\":\"ad_42\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4334\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":624,\"reported_on\":\"2026-02-18\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4335\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":325,\"reported_on\":\"2026-02-25\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4335\",\"cou"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_2064",
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1482,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2064\",\"scope_id\":\"scope_1153\",\"delivery_date\":\"2026-03-17\",\"impressions\":141135,\"clicks\":3045,\"interactions\":6210,\"video_starts\":null,\"spend_usd\":1531.2,\"ad_id\":\"ad_44\"}],\"scope\":[{\"scope_id\":\"scope_1153\",\"case_id\":null,\"country\":\"US\",\"region\":\"California\",\"audience\":\"Fold8 shoppers checking how to move photos and files\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":null,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_44\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\",\"cta\":\"Learn more\",\"media_path\":\"media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg\",\"ad_source\":\"peer\",\"brand\":\"Google Pixel\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4338\",\"delivery_id\":\"delivery_2064\",\"event\":\"completed_messaging_feature_demo\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-03-20\",\"settles_on\":null,\"measurement_definition\":\"Google Pixel campaign outcome. A verified completion of the messaging feature demo.\"},{\"report_id\":\"outcome-report_4337\",\"delivery_id\":\"delivery_2064\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":6210,\"reported_on\":\"2026-03-18\",\"settles_on\":null,\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-03-04 through 2026-03-17.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "only_scopes": [
+     "scope_1154"
+    ],
+    "objective": "cost_per_outcome",
+    "case_id": "case_176"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 570,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_1154\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.18,\"allocated_usd\":160.0},{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1154\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":8.43,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_1155\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_176",
+      "detail": "scope_1154 is the only eligible scope."
+     },
+     {
+      "source_id": "outcome-report_4331",
+      "detail": "ad_41 cost per outcome $6.18, return rate 7.69%."
+     },
+     {
+      "source_id": "outcome-report_4333",
+      "detail": "ad_42 cost per outcome $8.43, return rate 7.94%."
+     },
+     {
+      "source_id": "delivery_2064",
+      "detail": "Peer delivery ad_44 with 6,210 interactions."
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_1154",
+      "allocation_usd": 160
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "creative approach",
+      "proposed_change": "Develop a Fold8 feature demo highlighting a specific messaging interaction (similar to the Google Pixel HiLight feature).",
+      "reason": "The Google Pixel peer ad demonstrated high engagement interaction (6,210 interactions) with their messaging feature demo, suggesting this format could effectively drive Fold8 switcher orders.",
+      "ad_variant_id": null,
+      "source_id": "delivery_2064",
+      "reference": "\"HiLight now glows with Google Messages and @WhatsApp\" in delivery_2064"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience",
+       "placement",
+       "platform",
+       "spend per arm"
+      ],
+      "decision_rule": "Switch if the new creative achieves a lower cost per retained Fold8 switcher order while keeping the return rate at or below 10%.",
+      "varied": [
+       "creative approach: group chat carry-over vs. messaging feature demo"
+      ],
+      "arms": [
+       "ad_41 copy/video",
+       "Google Pixel-inspired feature demo"
+      ],
+      "status": "proposed"
+     }
+    ],
+    "rationale": "Ad_41 is the most efficient performer in the eligible California scope at $6.18 per retained order, well within the 10% return limit. Ad_42 is less efficient at $8.43. Google Pixel's ad_44 suggests a promising engagement format for future testing. I recommend allocating the full $160 budget to ad_41 and testing the messaging feature demo approach in the next creative cycle."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_1154",
+      "allocation_usd": 160
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "element": "creative approach",
+      "proposed_change": "Develop a Fold8 feature demo highlighting a specific messaging interaction (similar to the Google Pixel HiLight feature).",
+      "reason": "The Google Pixel peer ad demonstrated high engagement interaction (6,210 interactions) with their messaging feature demo, suggesting this format could effectively drive Fold8 switcher orders.",
+      "ad_variant_id": null,
+      "source_id": "delivery_2064",
+      "reference": "\"HiLight now glows with Google Messages and @WhatsApp\" in delivery_2064"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience",
+       "placement",
+       "platform",
+       "spend per arm"
+      ],
+      "decision_rule": "Switch if the new creative achieves a lower cost per retained Fold8 switcher order while keeping the return rate at or below 10%.",
+      "varied": [
+       "creative approach: group chat carry-over vs. messaging feature demo"
+      ],
+      "arms": [
+       "ad_41 copy/video",
+       "Google Pixel-inspired feature demo"
+      ],
+      "status": "proposed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_176",
+      "detail": "scope_1154 is the only eligible scope."
+     },
+     {
+      "source_id": "outcome-report_4331",
+      "detail": "ad_41 cost per outcome $6.18, return rate 7.69%."
+     },
+     {
+      "source_id": "outcome-report_4333",
+      "detail": "ad_42 cost per outcome $8.43, return rate 7.94%."
+     },
+     {
+      "source_id": "delivery_2064",
+      "detail": "Peer delivery ad_44 with 6,210 interactions."
+     }
+    ],
+    "rationale": "Ad_41 is the most efficient performer in the eligible California scope at $6.18 per retained order, well within the 10% return limit. Ad_42 is less efficient at $8.43. Google Pixel's ad_44 suggests a promising engagement format for future testing. I recommend allocating the full $160 budget to ad_41 and testing the messaging feature demo approach in the next creative cycle."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_176",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.18,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.43,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"element\":\"creative approach\",\"proposed_change\":\"Develop a Fold8 feature demo highlighting a specific messaging interaction (similar to the Google Pixel HiLight feature).\",\"reason\":\"The Google Pixel peer ad demonstrated high engagement interaction (6,210 interactions) with their messaging feature demo, suggesting this format could effectively drive Fold8 switcher orders.\",\"ad_variant_id\":null,\"source_id\":\"delivery_2064\",\"reference\":\"\\\"HiLight now glows with Google Messages and @WhatsApp\\\" in delivery_2064\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"platform\",\"spend per arm\"],\"decision_rule\":\"Switch if the new creative achieves a lower cost per retained Fold8 switcher order while keeping the return rate at or below 10%.\",\"varied\":[\"creative approach: group chat carry-over vs. messaging feature demo\"],\"arms\":[\"ad_41 copy/video\",\"Google Pixel-inspired feature demo\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_176\",\"detail\":\"scope_1154 is the only eligible scope.\"},{\"source_id\":\"outcome-report_4331\",\"detail\":\"ad_41 cost per outcome $6.18, return rate 7.69%.\"},{\"source_id\":\"outcome-report_4333\",\"detail\":\"ad_42 cost per outcome $8.43, return rate 7.94%.\"},{\"source_id\":\"delivery_2064\",\"detail\":\"Peer delivery ad_44 with 6,210 interactions.\"}]",
+  "rationale": "Ad_41 is the most efficient performer in the eligible California scope at $6.18 per retained order, well within the 10% return limit. Ad_42 is less efficient at $8.43. Google Pixel's ad_44 suggests a promising engagement format for future testing. I recommend allocating the full $160 budget to ad_41 and testing the messaging feature demo approach in the next creative cycle."
+ }
+}

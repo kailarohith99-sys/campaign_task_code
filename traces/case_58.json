@@ -1,0 +1,182 @@
+{
+ "case_id": "case_58",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3976,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_58\",\"campaign_id\":\"campaign_28\",\"question\":\"Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.\",\"as_of\":\"2026-08-28\",\"decision_deadline\":\"2026-08-31\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_sandbox_campaign_published\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"first_sandbox_publish_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:linkedin\",\"text\":\"# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\\n\\n- **Campaign ID** `campaign_28`\\n\\n## What the campaign is about\\n\\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first campaign published.\\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\\n\\n## Budget\\n\\n- **Total budget** USD 510.\\n- **Testing allowance** Up to USD 250 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_241\",\"case_id\":\"case_58\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"B2B marketers building their first Campaign Manager draft\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_242\",\"case_id\":\"case_58\",\"country\":\"US\",\"region\":\"New York\",\"audience\":\"B2B marketers building their first Campaign Manager draft\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_243\",\"case_id\":\"case_58\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Unbooked reserve audience, excluded from this placement\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_131\",\"campaign_id\":\"campaign_28\",\"ad_copy\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"cta\":\"Learn More\",\"media_path\":\"media/linkedin/designed-to-work-1117316390974202.jpg\",\"ad_source\":\"campaign\",\"brand\":\"LinkedIn\"},{\"ad_id\":\"ad_132\",\"campaign_id\":\"campaign_28\",\"ad_copy\":\"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\",\"cta\":\"Try the campaign exercise\",\"media_path\":\"media/linkedin/views-without-conversions-1132163459198338.jpg\",\"ad_source\":\"campaign\",\"brand\":\"LinkedIn\"},{\"ad_id\":\"ad_133\",\"campaign_id\":\"campaign_28\",\"ad_copy\":\"Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\",\"cta\":\"Learn More\",\"media_path\":\"media/linkedin/designed-to-work-1117316390974202.jpg\",\"ad_source\":\"campaign\",\"brand\":\"LinkedIn\"},{\"ad_id\":\"ad_134\",\"campaign_id\":\"campaign_28\",\"ad_copy\":\"3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\",\"cta\":\"Learn More\",\"media_path\":\"media/linkedin/views-without-conversions-1132163459198338.jpg\",\"ad_source\":\"campaign\",\"brand\":\"LinkedIn\"},{\"ad_id\":\"ad_184\",\"campaign_id\":\"campaign_28\",\"ad_copy\":\"Create a draft in the sandbox, then publish your first test campaign.\\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"cta\":\"Learn More\",\"media_path\":\"media/linkedin/designed-to-work-1117316390974202.jpg\",\"ad_source\":\"campaign\",\"brand\":\"LinkedIn\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6331,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_241\",\"case_id\":\"case_58\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"B2B marketers building their first Campaign Manager draft\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":120.0},\"ads\":[{\"ad_id\":\"ad_131\",\"deliveries\":[{\"delivery_id\":\"delivery_697\",\"scope_id\":\"scope_241\",\"delivery_date\":\"2026-05-25\",\"impressions\":35519,\"clicks\":1096,\"interactions\":1357,\"video_starts\":null,\"spend_usd\":615.9,\"ad_id\":\"ad_131\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1449\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":354,\"reported_on\":\"2026-05-26\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1450\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1450\",\"count\":55,\"reported_on\":\"2026-05-29\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_795\",\"numerator\":28,\"denominator\":315,\"window_days\":3,\"reported_on\":\"2026-06-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":615.9,\"qualifying_outcomes\":55,\"primary_status\":\"confirmed\",\"cost_per_outcome\":11.2,\"outcomes_per_100usd\":8.93,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":315,\"secondary_rate_pct\":8.89,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_184\",\"deliveries\":[{\"delivery_id\":\"delivery_698\",\"scope_id\":\"scope_241\",\"delivery_date\":\"2026-05-25\",\"impressions\":21310,\"clicks\":890,\"interactions\":1088,\"video_starts\":null,\"spend_usd\":369.55,\"ad_id\":\"ad_184\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1451\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":355,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1452\",\"event\":\"sandbox_completion_dashboard_rows\",\"stage\":\"funnel\",\"count\":25,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":\"Provisional browser-session completions. Previews and migrated drafts may appear more than once.\"},{\"report_id\":\"outcome-report_5213\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\",\"measurement_definition\":\"First verified campaign publication per eligible marketer. Migration reconciliation pending.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5213\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\"},\"secondary_report\":{\"report_id\":\"secondary-report_796\",\"numerator\":30,\"denominator\":355,\"window_days\":3,\"reported_on\":\"2026-06-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false},{\"delivery_id\":\"delivery_699\",\"scope_id\":\"scope_241\",\"delivery_date\":\"2026-05-25\",\"impressions\":14209,\"clicks\":563,\"interactions\":739,\"video_starts\":null,\"spend_usd\":246.35,\"ad_id\":\"ad_184\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1453\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":215,\"reported_on\":\"2026-05-26\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1454\",\"event\":\"sandbox_completion_dashboard_rows\",\"stage\":\"funnel\",\"count\":85,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":\"Provisional browser-session completions. Previews and migrated drafts may appear more than once.\"},{\"report_id\":\"outcome-report_5215\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\",\"measurement_definition\":\"First verified campaign publication per eligible marketer. Migration reconciliation pending.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5215\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\"},\"secondary_report\":{\"report_id\":\"secondary-report_797\",\"numerator\":20,\"deno"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 5914,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_58\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-08-28\",\"deliveries\":[{\"ad_id\":\"ad_131\",\"deliveries\":[{\"delivery_id\":\"delivery_697\",\"scope_id\":\"scope_241\",\"delivery_date\":\"2026-05-25\",\"impressions\":35519,\"clicks\":1096,\"interactions\":1357,\"video_starts\":null,\"spend_usd\":615.9,\"ad_id\":\"ad_131\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1449\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":354,\"reported_on\":\"2026-05-26\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1450\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1450\",\"count\":55,\"reported_on\":\"2026-05-29\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_795\",\"numerator\":28,\"denominator\":315,\"window_days\":3,\"reported_on\":\"2026-06-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":615.9,\"qualifying_outcomes\":55,\"primary_status\":\"confirmed\",\"cost_per_outcome\":11.2,\"outcomes_per_100usd\":8.93,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":315,\"secondary_rate_pct\":8.89,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_241\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.\",\"changed_element\":\"The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-08-28\",\"deliveries\":[{\"ad_id\":\"ad_184\",\"deliveries\":[{\"delivery_id\":\"delivery_698\",\"scope_id\":\"scope_241\",\"delivery_date\":\"2026-05-25\",\"impressions\":21310,\"clicks\":890,\"interactions\":1088,\"video_starts\":null,\"spend_usd\":369.55,\"ad_id\":\"ad_184\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1451\",\"event\":\"sandbox_campaign_draft_created\",\"stage\":\"funnel\",\"count\":355,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1452\",\"event\":\"sandbox_completion_dashboard_rows\",\"stage\":\"funnel\",\"count\":25,\"reported_on\":\"2026-05-29\",\"settles_on\":null,\"measurement_definition\":\"Provisional browser-session completions. Previews and migrated drafts may appear more than once.\"},{\"report_id\":\"outcome-report_5213\",\"event\":\"verified_first_sandbox_campaign_published\",\"stage\":\"outcome\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\",\"measurement_definition\":\"First verified campaign publication per eligible marketer. Migration reconciliation pending.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5213\",\"count\":null,\"reported_on\":\"2026-08-28\",\"settles_on\":\"2026-09-01\"},\"secondary_report\":{\"report_id\":\"secondary-report_796\",\"numerator\":30,\"denominator\":355,\"window_days\":3,\"reported_on\":\"2026-06-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":3"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 496,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":120.0,\"ranked_candidates\":[{\"ad_id\":\"ad_131\",\"scope_id\":\"scope_241\",\"scope_cap\":120.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":11.2,\"allocated_usd\":120.0}],\"rejected\":[{\"ad_id\":\"ad_184\",\"scope_id\":\"scope_241\",\"reason\":\"primary pending\"},{\"ad_id\":\"ad_132\",\"scope_id\":\"scope_242\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ab-test_58",
+    "case_id": "case_58"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 2202,
+   "images": [],
+   "content": "{\"records\":[{\"comparison_id\":\"ab-test_58\",\"arm_id\":\"arm_01\",\"delivery_id\":\"delivery_697\",\"assignment_method\":\"Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-08-28\"},{\"comparison_id\":\"ab-test_58\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_698\",\"assignment_method\":\"First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.\",\"changed_element\":\"The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-08-28\"},{\"comparison_id\":\"ab-test_58\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_699\",\"assignment_method\":\"Second treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.\",\"changed_element\":\"The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-08-28\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_241",
+      "ad_variant_id": "ad_131"
+     }
+    ],
+    "rationale": "Texas finances incumbent ad_131 in scope_241 for $120.00 because its primary outcomes are confirmed (55 verified publications at $11.20 each) and its secondary failure rate (8.89%) meets the <10% limit. The newer sandbox ad_184 (treatment arm 02) cannot be funded yet because its primary outcome report is pending settlement until 2026-09-01, past the 2026-08-28 cutoff. One first sandbox campaign passes publication verification per eligible marketer.",
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_58",
+      "held_fixed": [
+       "offer, CTA, media, original body copy, market, channel, delivery dates, assignment roster, audit window"
+      ],
+      "varied": [
+       "caption adds Create a draft in the sandbox, then publish your first test campaign before original first sentence"
+      ],
+      "finding": "Arm 01 (control ad_131) has confirmed primary outcomes (55 verified publications at $11.20 cost per outcome) and confirmed secondary failure rate (8.89%). Arm 02 (treatment ad_184) has pending primary outcomes due to migration reconciliation settling on 2026-09-01 (past as_of 2026-08-28), though its secondary rate is confirmed at 8.77%.",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_58",
+      "detail": "Case context and brief for campaign_28 in Texas scope_241"
+     },
+     {
+      "source_id": "outcome-report_1450",
+      "detail": "Performance and outcome report for ad_131 in scope_241 showing 55 confirmed outcomes and 8.89% secondary failure rate"
+     },
+     {
+      "source_id": "outcome-report_5213",
+      "detail": "Performance and outcome report for ad_184 showing pending primary status due to migration reconciliation settling on 2026-09-01"
+     }
+    ],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_241",
+      "ad_variant_id": "ad_131"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_58",
+      "held_fixed": [
+       "offer, CTA, media, original body copy, market, channel, delivery dates, assignment roster, audit window"
+      ],
+      "varied": [
+       "caption adds Create a draft in the sandbox, then publish your first test campaign before original first sentence"
+      ],
+      "finding": "Arm 01 (control ad_131) has confirmed primary outcomes (55 verified publications at $11.20 cost per outcome) and confirmed secondary failure rate (8.89%). Arm 02 (treatment ad_184) has pending primary outcomes due to migration reconciliation settling on 2026-09-01 (past as_of 2026-08-28), though its secondary rate is confirmed at 8.77%.",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_58",
+      "detail": "Case context and brief for campaign_28 in Texas scope_241"
+     },
+     {
+      "source_id": "outcome-report_1450",
+      "detail": "Performance and outcome report for ad_131 in scope_241 showing 55 confirmed outcomes and 8.89% secondary failure rate"
+     },
+     {
+      "source_id": "outcome-report_5213",
+      "detail": "Performance and outcome report for ad_184 showing pending primary status due to migration reconciliation settling on 2026-09-01"
+     }
+    ],
+    "rationale": "Texas finances incumbent ad_131 in scope_241 for $120.00 because its primary outcomes are confirmed (55 verified publications at $11.20 each) and its secondary failure rate (8.89%) meets the <10% limit. The newer sandbox ad_184 (treatment arm 02) cannot be funded yet because its primary outcome report is pending settlement until 2026-09-01, past the 2026-08-28 cutoff. One first sandbox campaign passes publication verification per eligible marketer."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_58",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"spend_usd\":615.9,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.89,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_241\"},\"spend_usd\":615.9,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.77,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_58\",\"held_fixed\":[\"offer, CTA, media, original body copy, market, channel, delivery dates, assignment roster, audit window\"],\"varied\":[\"caption adds Create a draft in the sandbox, then publish your first test campaign before original first sentence\"],\"finding\":\"Arm 01 (control ad_131) has confirmed primary outcomes (55 verified publications at $11.20 cost per outcome) and confirmed secondary failure rate (8.89%). Arm 02 (treatment ad_184) has pending primary outcomes due to migration reconciliation settling on 2026-09-01 (past as_of 2026-08-28), though its secondary rate is confirmed at 8.77%.\",\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_58\",\"detail\":\"Case context and brief for campaign_28 in Texas scope_241\"},{\"source_id\":\"outcome-report_1450\",\"detail\":\"Performance and outcome report for ad_131 in scope_241 showing 55 confirmed outcomes and 8.89% secondary failure rate\"},{\"source_id\":\"outcome-report_5213\",\"detail\":\"Performance and outcome report for ad_184 showing pending primary status due to migration reconciliation settling on 2026-09-01\"}]",
+  "rationale": "Texas finances incumbent ad_131 in scope_241 for $120.00 because its primary outcomes are confirmed (55 verified publications at $11.20 each) and its secondary failure rate (8.89%) meets the <10% limit. The newer sandbox ad_184 (treatment arm 02) cannot be funded yet because its primary outcome report is pending settlement until 2026-09-01, past the 2026-08-28 cutoff. One first sandbox campaign passes publication verification per eligible marketer."
+ }
+}

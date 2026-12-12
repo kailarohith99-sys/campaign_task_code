@@ -1,0 +1,137 @@
+{
+ "case_id": "case_169",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_169"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4291,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_169\",\"campaign_id\":\"campaign_10\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for unique confirmed AI factory guide downloads? Explain which breakdown matters. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.\",\"as_of\":\"2026-08-22\",\"decision_deadline\":\"2026-08-25\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"unique_confirmed_ai_factory_guide_download\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"failed_guide_delivery_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:nvidia\",\"text\":\"# NVIDIA · Get infrastructure teams to download the AI factory guide\\n\\n- **Campaign ID** `campaign_10`\\n\\n## What the campaign is about\\n\\nGet infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per unique confirmed AI factory guide download.\\n- **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click.\\n\\n## Budget\\n\\n- **Total budget** USD 800.\\n- **Testing allowance** Up to USD 400 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff.\\n\"},\"scopes\":[{\"scope_id\":\"scope_732\",\"case_id\":\"case_169\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":0.0},{\"scope_id\":\"scope_733\",\"case_id\":\"case_169\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_734\",\"case_id\":\"case_169\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_157\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Start here if you are planning AI factory infrastructure.\\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_158\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Start here if you are planning AI factory infrastructure.\\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"See Details\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_46\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"cta\":\"Learn more\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_47\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\",\"cta\":\"Download\",\"media_path\":\"media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_id\":\"ad_48\",\"campaign_id\":\"campaign_10\",\"ad_copy\":\"GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.\",\"cta\":\"Download\",\"media_path\":\"media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"ad_source\":\"campaign\",\"brand\":\"NVIDIA\"},{\"ad_"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_169"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 8284,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_732\",\"case_id\":\"case_169\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":0.0},\"ads\":[{\"ad_id\":\"ad_46\",\"deliveries\":[{\"delivery_id\":\"delivery_1428\",\"scope_id\":\"scope_732\",\"delivery_date\":\"2026-06-08\",\"impressions\":27886,\"clicks\":709,\"interactions\":896,\"video_starts\":null,\"spend_usd\":231.81,\"ad_id\":\"ad_46\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3006\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":189,\"reported_on\":\"2026-06-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3007\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":51,\"reported_on\":\"2026-06-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3007\",\"count\":51,\"reported_on\":\"2026-06-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1497\",\"numerator\":9,\"denominator\":189,\"window_days\":3,\"reported_on\":\"2026-06-12\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":231.81,\"qualifying_outcomes\":51,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.55,\"outcomes_per_100usd\":22.0,\"net_value\":null,\"secondary_numerator\":9,\"secondary_denominator\":189,\"secondary_rate_pct\":4.76,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_47\",\"deliveries\":[{\"delivery_id\":\"delivery_1429\",\"scope_id\":\"scope_732\",\"delivery_date\":\"2026-06-08\",\"impressions\":16922,\"clicks\":582,\"interactions\":865,\"video_starts\":null,\"spend_usd\":231.81,\"ad_id\":\"ad_47\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3008\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":144,\"reported_on\":\"2026-06-10\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3009\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":27,\"reported_on\":\"2026-06-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3009\",\"count\":27,\"reported_on\":\"2026-06-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1498\",\"numerator\":9,\"denominator\":144,\"window_days\":3,\"reported_on\":\"2026-06-11\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":231.81,\"qualifying_outcomes\":27,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.59,\"outcomes_per_100usd\":11.65,\"net_value\":null,\"secondary_numerator\":9,\"secondary_denominator\":144,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_733\",\"case_id\":\"case_169\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Infrastructure teams pricing their first DGX deployment\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"45-54\",\"eligible\":1,\"max_spend_usd\":120.0},\"ads\":[{\"ad_id\":\"ad_46\",\"deliveries\":[{\"delivery_id\":\"delivery_1430\",\"scope_id\":\"scope_733\",\"delivery_date\":\"2026-06-08\",\"impressions\":26011,\"clicks\":1441,\"interactions\":1682,\"video_starts\":null,\"spend_usd\":231.81,\"ad_id\":\"ad_46\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3010\",\"event\":\"guide_form_submitted\",\"stage\":\"funnel\",\"count\":426,\"reported_on\":\"2026-06-10\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3011\",\"event\":\"unique_confirmed_ai_factory_guide_download\",\"stage\":\"outcome\",\"count\":24,\"reported_on\":\"2026-06-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3011\",\"count\":24,\"reported_on\":\"2026-06-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1499\",\"numerator\":24,\"denominator\":426,\"window_days\":3,\"reported_on\":\"2026-06-11\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_169"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_169"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_169",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 773,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":120.0,\"ranked_candidates\":[{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_733\",\"scope_cap\":120.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.68,\"allocated_usd\":120.0},{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_733\",\"scope_cap\":120.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":9.66,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_732\",\"reason\":\"scope cap is $0\"},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_732\",\"reason\":\"scope cap is $0\"},{\"ad_id\":\"ad_46\",\"scope_id\":\"scope_734\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_47\",\"scope_id\":\"scope_734\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_variant_id": "ad_47",
+      "scope_id": "scope_733"
+     }
+    ],
+    "rationale": "The most efficient qualified delivery for unique confirmed AI factory guide downloads is achieved by ad_47 in scope_733 (Northeast desktop), with a cost per outcome of $3.68. This is well within the 8.0% failed delivery rate limit (actual 6.29%). All remaining budget of $120.0 is allocated here to maximize confirmed outcomes. The Northeast desktop breakdown matters most as it provides the lowest cost per outcome among eligible scopes.",
+    "creative_recommendations": [],
+    "evidence_refs": [
+     {
+      "source_id": "scope_733",
+      "detail": "Scope 733 has a budget of $120.0 and is eligible."
+     },
+     {
+      "source_id": "outcome-report_3013",
+      "detail": "Cost per outcome for ad_47 in scope_733 is 3.68, which is the most efficient. Secondary rate of 6.29% meets the 8.0% limit."
+     },
+     {
+      "detail": "Secondary report for ad_47 in scope_733.",
+      "source_id": "secondary-report_1500"
+     }
+    ],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_variant_id": "ad_47",
+      "scope_id": "scope_733"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "scope_733",
+      "detail": "Scope 733 has a budget of $120.0 and is eligible."
+     },
+     {
+      "source_id": "outcome-report_3013",
+      "detail": "Cost per outcome for ad_47 in scope_733 is 3.68, which is the most efficient. Secondary rate of 6.29% meets the 8.0% limit."
+     },
+     {
+      "detail": "Secondary report for ad_47 in scope_733.",
+      "source_id": "secondary-report_1500"
+     }
+    ],
+    "rationale": "The most efficient qualified delivery for unique confirmed AI factory guide downloads is achieved by ad_47 in scope_733 (Northeast desktop), with a cost per outcome of $3.68. This is well within the 8.0% failed delivery rate limit (actual 6.29%). All remaining budget of $120.0 is allocated here to maximize confirmed outcomes. The Northeast desktop breakdown matters most as it provides the lowest cost per outcome among eligible scopes."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_169",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.59,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.66,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.63,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.29,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_733\",\"detail\":\"Scope 733 has a budget of $120.0 and is eligible.\"},{\"source_id\":\"outcome-report_3013\",\"detail\":\"Cost per outcome for ad_47 in scope_733 is 3.68, which is the most efficient. Secondary rate of 6.29% meets the 8.0% limit.\"},{\"detail\":\"Secondary report for ad_47 in scope_733.\",\"source_id\":\"secondary-report_1500\"}]",
+  "rationale": "The most efficient qualified delivery for unique confirmed AI factory guide downloads is achieved by ad_47 in scope_733 (Northeast desktop), with a cost per outcome of $3.68. This is well within the 8.0% failed delivery rate limit (actual 6.29%). All remaining budget of $120.0 is allocated here to maximize confirmed outcomes. The Northeast desktop breakdown matters most as it provides the lowest cost per outcome among eligible scopes."
+ }
+}

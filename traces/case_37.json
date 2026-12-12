@@ -1,0 +1,206 @@
+{
+ "case_id": "case_37",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_37"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3501,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_37\",\"campaign_id\":\"campaign_21\",\"question\":\"The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\",\"as_of\":\"2026-10-15\",\"decision_deadline\":\"2026-10-19\",\"budget_usd\":130.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_first_app_order_from_new_install\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:puma\",\"text\":\"# PUMA · Turn early-access interest into a first PUMA app order\\n\\n- **Campaign ID** `campaign_21`\\n\\n## What the campaign is about\\n\\nTurn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first app order.\\n- **Qualifying outcome** One paid, fulfilled first order after an attributed new installation.\\n\\n## Budget\\n\\n- **Total budget** USD 740.\\n- **Testing allowance** Up to USD 370 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires.\\n\"},\"scopes\":[{\"scope_id\":\"scope_655\",\"case_id\":\"case_37\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":65.0},{\"scope_id\":\"scope_656\",\"case_id\":\"case_37\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":35.0}],\"ads\":[{\"ad_id\":\"ad_100\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Early Access and much more are waiting for you on the PUMA App PUMA APP\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_174\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Check the PUMA app for products you can order during the drop.\\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_97\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_98\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"},{\"ad_id\":\"ad_99\",\"campaign_id\":\"campaign_21\",\"ad_copy\":\"Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"ad_source\":\"campaign\",\"brand\":\"PUMA\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_37"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5139,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_655\",\"case_id\":\"case_37\",\"country\":\"US\",\"region\":\"Colorado\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":65.0},\"ads\":[{\"ad_id\":\"ad_98\",\"deliveries\":[{\"delivery_id\":\"delivery_1314\",\"scope_id\":\"scope_655\",\"delivery_date\":\"2026-09-04\",\"impressions\":82906,\"clicks\":3179,\"interactions\":3945,\"video_starts\":null,\"spend_usd\":1045.0,\"ad_id\":\"ad_98\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2767\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":1112,\"reported_on\":\"2026-09-05\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2768\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-09-08\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2768\",\"count\":154,\"reported_on\":\"2026-09-08\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1383\",\"numerator\":88,\"denominator\":1112,\"window_days\":7,\"reported_on\":\"2026-09-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_131\",\"scope_id\":\"scope_655\",\"ad_id\":\"ad_98\",\"max_spend_usd\":65.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-14\",\"reported_on\":\"2026-10-14\",\"reason\":\"Placement approval for this variant and segment.\"},\"summary\":{\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.79,\"outcomes_per_100usd\":14.74,\"net_value\":null,\"secondary_numerator\":88,\"secondary_denominator\":1112,\"secondary_rate_pct\":7.91,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_97\",\"deliveries\":[{\"delivery_id\":\"delivery_1315\",\"scope_id\":\"scope_655\",\"delivery_date\":\"2026-09-04\",\"impressions\":64213,\"clicks\":2492,\"interactions\":3341,\"video_starts\":null,\"spend_usd\":1045.0,\"ad_id\":\"ad_97\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2769\",\"event\":\"attributed_new_app_install\",\"stage\":\"funnel\",\"count\":561,\"reported_on\":\"2026-09-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2770\",\"event\":\"fulfilled_first_app_order_from_new_install\",\"stage\":\"outcome\",\"count\":88,\"reported_on\":\"2026-09-08\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2773\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":154,\"reported_on\":\"2026-09-13\",\"settles_on\":null,\"measurement_definition\":\"Planning deck labels this result as ad_97 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}],\"primary_report\":{\"report_id\":\"outcome-report_2770\",\"count\":88,\"reported_on\":\"2026-09-08\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1384\",\"numerator\":33,\"denominator\":561,\"window_days\":7,\"reported_on\":\"2026-09-12\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_132\",\"scope_id\":\"scope_655\",\"ad_id\":\"ad_97\",\"max_spend_usd\":65.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-14\",\"reported_on\":\"2026-10-14\",\"reason\":\"Placement approval for this variant and segment.\"},\"summary\":{\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"primary_status\":\"confirmed\",\"cost_per_outcome\":11.88,\"outcomes_per_100usd\":8.42,\"net_value\":null,\"secondary_numerator\":33,\"secondary_denominator\":561,\"secondary_rate_pct\":5.88,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_656\",\"case_id\":\"case_37\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"Early-access subscribers with no PUMA app purchase\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":35.0},\"ads\":[{\"ad_id\":\"ad_98\",\"deliveries\":[{\"delivery_id\":\"delivery_1316\",\"scope_id\":\"scope_656\",\"delivery_date\":\"2"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_37"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_37"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_37",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 736,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":130.0,\"ranked_candidates\":[{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_655\",\"scope_cap\":65.0,\"ad_limit_usd\":65.0,\"ad_limit_id\":\"ad-limit_131\",\"cost_per_outcome\":6.79,\"allocated_usd\":65.0},{\"ad_id\":\"ad_97\",\"scope_id\":\"scope_655\",\"scope_cap\":65.0,\"ad_limit_usd\":65.0,\"ad_limit_id\":\"ad-limit_132\",\"cost_per_outcome\":11.88,\"allocated_usd\":0.0},{\"ad_id\":\"ad_98\",\"scope_id\":\"scope_656\",\"scope_cap\":35.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":20.19,\"allocated_usd\":35.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35}],\"unallocated_budget_usd\":30}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "outcome-report_2773",
+    "case_id": "case_37"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 411,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"outcome-report_2773\",\"delivery_id\":\"delivery_1315\",\"event\":\"planning_deck_credited_outcomes\",\"stage\":\"funnel\",\"count\":154,\"reported_on\":\"2026-09-13\",\"settles_on\":null,\"measurement_definition\":\"Planning deck labels this result as ad_97 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.\"}]}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1228,
+   "images": [
+    "ad_97 image"
+   ],
+   "content": "{\"ad_id\":\"ad_97\",\"brand\":\"PUMA\",\"ad_source\":\"campaign\",\"ad_copy\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-early-access-1829335934289583.jpg\",\"duration_s\":null,\"media_description\":\"**Subject:** Promotional image for a Puma apparel and footwear campaign featuring two models in a retro-styled indoor setting.\\n\\n**Product Presentation:** The male model wears a matching patterned track jacket and track pants set, a red t-shirt, a dark cap, and red-and-white Puma sneakers. The female model wears a dark cropped top, a red plaid long skirt, and red shoes. \\n\\n**Background:** A room with beige-yellow walls decorated with posters. On the left, a wooden table holds a silver boombox. On the right, a multi-tiered metal utility cart holds a small blue fan, and a red speaker box sits on the floor near the male model.\\n\\n**Visible Text Quoted Exactly:**\\n* Top left: \\\"Puma\\\" logo (jumping cat silhouette).\\n* Above the boombox, two framed posters with text, though exact wording is illegible due to resolution.\\n\\n**Offers and Badges:** No specific promotional offers, discounts, or badges are visible in the image.\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_98"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 914,
+   "images": [
+    "ad_98 image"
+   ],
+   "content": "{\"ad_id\":\"ad_98\",\"brand\":\"PUMA\",\"ad_source\":\"campaign\",\"ad_copy\":\"Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\",\"cta\":\"Install Now\",\"media_path\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"duration_s\":null,\"media_description\":\"- **Subject:** A young woman with braided hair leaning against a white block, looking towards the camera while holding a black smartphone.\\n- **People:** One Black woman wearing a black Puma jacket with white stripes on the sleeves and a white t-shirt.\\n- **Product Presentation:** The woman is holding a smartphone; a Puma logo is visible on the jacket's left chest and in the top right corner of the image.\\n- **Background:** A studio setting with a white backdrop lit with purple/magenta lighting, overhead equipment, and a tripod.\\n- **Visible Text:** None other than the Puma logos.\\n- **Offers or Badges:** None.\"}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_655",
+      "allocation_usd": 65,
+      "ad_variant_id": "ad_98"
+     },
+     {
+      "scope_id": "scope_656",
+      "ad_variant_id": "ad_98",
+      "allocation_usd": 35
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_37",
+      "detail": "Case context and budget rules for campaign_21 case_37"
+     },
+     {
+      "source_id": "case_37",
+      "detail": "Performance metrics for scope_655 and scope_656 showing ad_98 efficiency and uninstall rates"
+     },
+     {
+      "detail": "Ad limit and cap rules for scope_655 and scope_656",
+      "source_id": "case_37"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "ad_98 media showcasing user browsing on smartphone",
+      "ad_variant_id": "ad_98",
+      "reason": "Ad_98 clearly outperforms ad_97 across key delivery metrics, securing a much lower cost per fulfilled first app order ($6.79 vs $11.88 in Colorado) while remaining well within the 10% uninstall limit.",
+      "source_id": "case_37",
+      "proposed_change": "Keep the mobile-first smartphone demonstration creative (ad_98) as the primary funded variant.",
+      "element": "image subject and visual framing"
+     }
+    ],
+    "comparisons": [],
+    "rationale": "Fund ad_98 (smartphone app browsing creative) across approved scopes based on delivery-level results. In Colorado (scope_655), ad_98 achieved a cost per fulfilled first app order of $6.79 with a 7.91% uninstall rate, easily outperforming ad_97 ($11.88 cost per outcome). In Texas (scope_656), ad_98 delivered at a $20.19 cost per outcome with a 6.25% uninstall rate, fully meeting the <=10% secondary limit. Allocate $65.00 to Colorado and $35.00 to Texas, leaving $30.00 unallocated from the $130.00 budget."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_655",
+      "allocation_usd": 65,
+      "ad_variant_id": "ad_98"
+     },
+     {
+      "scope_id": "scope_656",
+      "ad_variant_id": "ad_98",
+      "allocation_usd": 35
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "ad_98 media showcasing user browsing on smartphone",
+      "ad_variant_id": "ad_98",
+      "reason": "Ad_98 clearly outperforms ad_97 across key delivery metrics, securing a much lower cost per fulfilled first app order ($6.79 vs $11.88 in Colorado) while remaining well within the 10% uninstall limit.",
+      "source_id": "case_37",
+      "proposed_change": "Keep the mobile-first smartphone demonstration creative (ad_98) as the primary funded variant.",
+      "element": "image subject and visual framing"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_37",
+      "detail": "Case context and budget rules for campaign_21 case_37"
+     },
+     {
+      "source_id": "case_37",
+      "detail": "Performance metrics for scope_655 and scope_656 showing ad_98 efficiency and uninstall rates"
+     },
+     {
+      "detail": "Ad limit and cap rules for scope_655 and scope_656",
+      "source_id": "case_37"
+     }
+    ],
+    "rationale": "Fund ad_98 (smartphone app browsing creative) across approved scopes based on delivery-level results. In Colorado (scope_655), ad_98 achieved a cost per fulfilled first app order of $6.79 with a 7.91% uninstall rate, easily outperforming ad_97 ($11.88 cost per outcome). In Texas (scope_656), ad_98 delivered at a $20.19 cost per outcome with a 6.25% uninstall rate, fully meeting the <=10% secondary limit. Allocate $65.00 to Colorado and $35.00 to Texas, leaving $30.00 unallocated from the $130.00 budget."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_37",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 30,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.91,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":20.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reference\":\"ad_98 media showcasing user browsing on smartphone\",\"ad_variant_id\":\"ad_98\",\"reason\":\"Ad_98 clearly outperforms ad_97 across key delivery metrics, securing a much lower cost per fulfilled first app order ($6.79 vs $11.88 in Colorado) while remaining well within the 10% uninstall limit.\",\"source_id\":\"case_37\",\"proposed_change\":\"Keep the mobile-first smartphone demonstration creative (ad_98) as the primary funded variant.\",\"element\":\"image subject and visual framing\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_37\",\"detail\":\"Case context and budget rules for campaign_21 case_37\"},{\"source_id\":\"case_37\",\"detail\":\"Performance metrics for scope_655 and scope_656 showing ad_98 efficiency and uninstall rates\"},{\"detail\":\"Ad limit and cap rules for scope_655 and scope_656\",\"source_id\":\"case_37\"}]",
+  "rationale": "Fund ad_98 (smartphone app browsing creative) across approved scopes based on delivery-level results. In Colorado (scope_655), ad_98 achieved a cost per fulfilled first app order of $6.79 with a 7.91% uninstall rate, easily outperforming ad_97 ($11.88 cost per outcome). In Texas (scope_656), ad_98 delivered at a $20.19 cost per outcome with a 6.25% uninstall rate, fully meeting the <=10% secondary limit. Allocate $65.00 to Colorado and $35.00 to Texas, leaving $30.00 unallocated from the $130.00 budget."
+ }
+}

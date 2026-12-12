@@ -1,0 +1,148 @@
+{
+ "case_id": "case_152",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_152"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5771,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_152\",\"campaign_id\":\"campaign_07\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-17\",\"decision_deadline\":\"2026-05-19\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:dailyobjects\",\"text\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1138\",\"case_id\":\"case_152\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1139\",\"case_id\":\"case_152\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_1140\",\"case_id\":\"case_152\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_153\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Check your iPhone model before choosing a Stack Leatherette color.\\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\",\"ad_source\":\"campaign\",\"brand\":\"DailyObjects\"},{\"ad_id\":\"ad_32\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.\",\"cta\":\"Shop now\",\"media_path\":\"media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4\",\"ad_source\":\"campaign\",\"brand\":\"DailyObjects\"},{\"ad_id\":\"ad_33\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dai"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_152"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5724,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1138\",\"case_id\":\"case_152\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_33\",\"deliveries\":[{\"delivery_id\":\"delivery_2043\",\"scope_id\":\"scope_1138\",\"delivery_date\":\"2026-04-15\",\"impressions\":74380,\"clicks\":2165,\"interactions\":2885,\"video_starts\":null,\"spend_usd\":310.3,\"ad_id\":\"ad_33\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4293\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2165,\"reported_on\":\"2026-04-16\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":310.3,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1139\",\"case_id\":\"case_152\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"Compatible iPhone owners checking delivery by PIN code\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":150.0},\"ads\":[{\"ad_id\":\"ad_33\",\"deliveries\":[{\"delivery_id\":\"delivery_2040\",\"scope_id\":\"scope_1139\",\"delivery_date\":\"2026-05-06\",\"impressions\":67845,\"clicks\":1160,\"interactions\":1580,\"video_starts\":null,\"spend_usd\":328.55,\"ad_id\":\"ad_33\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4292\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1160,\"reported_on\":\"2026-05-07\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-30 through 2026-05-06.\"},{\"report_id\":\"outcome-report_4286\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":165,\"reported_on\":\"2026-05-08\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4287\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":100,\"reported_on\":\"2026-05-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4287\",\"count\":100,\"reported_on\":\"2026-05-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2098\",\"numerator\":10,\"denominator\":165,\"window_days\":7,\"reported_on\":\"2026-05-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.29,\"outcomes_per_100usd\":30.44,\"net_value\":null,\"secondary_numerator\":10,\"secondary_denominator\":165,\"secondary_rate_pct\":6.06,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_34\",\"deliveries\":[{\"delivery_id\":\"delivery_2041\",\"scope_id\":\"scope_1139\",\"delivery_date\":\"2026-05-06\",\"impressions\":66086,\"clicks\":1670,\"interactions\":2270,\"video_starts\":null,\"spend_usd\":328.55,\"ad_id\":\"ad_34\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4288\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-05-07\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4289\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-05-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4289\",\"count\":80,\"reported_on\":\"2026-05-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2099\",\"numerator\":15,\"denominator\":220,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.11,\"outcomes_per_"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_152"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_152"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_152",
+    "only_scopes": [
+     "scope_1139"
+    ],
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 642,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":150.0,\"ranked_candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1139\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.29,\"allocated_usd\":150.0},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1139\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.11,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_1138\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_1140\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "rationale": "Delivery 2043 is not a usable benchmark because it lacks recorded qualifying outcomes (retained orders). For the current campaign, ad_33 is the more efficient choice in Mumbai (scope_1139), with a cost per retained order of $3.29 compared to $4.11 for ad_34. Both ads are well within the 10% maximum return rate limit. Allocate the full $150 budget to ad_33 in scope_1139 to maximize retained eligible case orders.",
+    "evidence_refs": [
+     {
+      "detail": "scope_1139 eligibility and $150 cap",
+      "source_id": "scope_1139"
+     },
+     {
+      "detail": "delivery_2043 (ad_33) shows no qualifying outcomes recorded, making it a poor benchmark.",
+      "source_id": "delivery_2043"
+     },
+     {
+      "detail": "ad_33 performance: 100 outcomes at $3.29 CPA and 6.06% return rate.",
+      "source_id": "outcome-report_4287"
+     },
+     {
+      "source_id": "outcome-report_4289",
+      "detail": "ad_34 performance: 80 outcomes at $4.11 CPA and 6.82% return rate."
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_1139"
+     }
+    ],
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_1139"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "scope_1139 eligibility and $150 cap",
+      "source_id": "scope_1139"
+     },
+     {
+      "detail": "delivery_2043 (ad_33) shows no qualifying outcomes recorded, making it a poor benchmark.",
+      "source_id": "delivery_2043"
+     },
+     {
+      "detail": "ad_33 performance: 100 outcomes at $3.29 CPA and 6.06% return rate.",
+      "source_id": "outcome-report_4287"
+     },
+     {
+      "source_id": "outcome-report_4289",
+      "detail": "ad_34 performance: 80 outcomes at $4.11 CPA and 6.82% return rate."
+     }
+    ],
+    "rationale": "Delivery 2043 is not a usable benchmark because it lacks recorded qualifying outcomes (retained orders). For the current campaign, ad_33 is the more efficient choice in Mumbai (scope_1139), with a cost per retained order of $3.29 compared to $4.11 for ad_34. Both ads are well within the 10% maximum return rate limit. Allocate the full $150 budget to ad_33 in scope_1139 to maximize retained eligible case orders."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_152",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.29,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.11,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"scope_1139 eligibility and $150 cap\",\"source_id\":\"scope_1139\"},{\"detail\":\"delivery_2043 (ad_33) shows no qualifying outcomes recorded, making it a poor benchmark.\",\"source_id\":\"delivery_2043\"},{\"detail\":\"ad_33 performance: 100 outcomes at $3.29 CPA and 6.06% return rate.\",\"source_id\":\"outcome-report_4287\"},{\"source_id\":\"outcome-report_4289\",\"detail\":\"ad_34 performance: 80 outcomes at $4.11 CPA and 6.82% return rate.\"}]",
+  "rationale": "Delivery 2043 is not a usable benchmark because it lacks recorded qualifying outcomes (retained orders). For the current campaign, ad_33 is the more efficient choice in Mumbai (scope_1139), with a cost per retained order of $3.29 compared to $4.11 for ad_34. Both ads are well within the 10% maximum return rate limit. Allocate the full $150 budget to ad_33 in scope_1139 to maximize retained eligible case orders."
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "case_id": "case_107",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_107"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4561,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_107\",\"campaign_id\":\"campaign_09\",\"question\":\"Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.\",\"as_of\":\"2026-03-27\",\"decision_deadline\":\"2026-03-30\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_fold8_switcher_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_fold8_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:samsung\",\"text\":\"# Samsung · Make the Galaxy switch feel easier\\n\\n- **Campaign ID** `campaign_09`\\n\\n## What the campaign is about\\n\\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained Fold8 switcher order.\\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_160\",\"case_id\":\"case_107\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_161\",\"case_id\":\"case_107\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_156\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"See what happens to your group chats when you switch to the Fold8.\\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_194\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_195\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Explore what you can do on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_41\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_42\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_43\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\",\"cta\":\"Learn More\",\"media_path\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Samsung\"},{\"ad_id\":\"ad_44\",\"campaign_id\":\"campaign_09\",\"ad_copy\":\"Your inne"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_107"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5204,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_160\",\"case_id\":\"case_107\",\"country\":\"US\",\"region\":\"California\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_41\",\"deliveries\":[{\"delivery_id\":\"delivery_573\",\"scope_id\":\"scope_160\",\"delivery_date\":\"2026-03-13\",\"impressions\":42497,\"clicks\":1642,\"interactions\":2211,\"video_starts\":3464,\"spend_usd\":582.48,\"ad_id\":\"ad_41\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1201\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":562,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1202\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1202\",\"count\":80,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_664\",\"numerator\":48,\"denominator\":552,\"window_days\":7,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.28,\"outcomes_per_100usd\":13.73,\"net_value\":null,\"secondary_numerator\":48,\"secondary_denominator\":552,\"secondary_rate_pct\":8.7,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_156\",\"deliveries\":[{\"delivery_id\":\"delivery_574\",\"scope_id\":\"scope_160\",\"delivery_date\":\"2026-03-13\",\"impressions\":25500,\"clicks\":1383,\"interactions\":1814,\"video_starts\":3136,\"spend_usd\":349.44,\"ad_id\":\"ad_156\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1203\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":600,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1204\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1204\",\"count\":40,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_665\",\"numerator\":48,\"denominator\":600,\"window_days\":7,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false},{\"delivery_id\":\"delivery_575\",\"scope_id\":\"scope_160\",\"delivery_date\":\"2026-03-13\",\"impressions\":16997,\"clicks\":840,\"interactions\":1178,\"video_starts\":2568,\"spend_usd\":233.04,\"ad_id\":\"ad_156\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1205\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":336,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1206\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":128,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1206\",\"count\":128,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_666\",\"numerator\":32,\"denominator\":336,\"window_days\":7,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.47,\"outcomes_per_100usd\":28.84,\"net_value\":null,\"secondary_numerator\":80,\"secondary_denominator\":936,\"secondary_rate_pct\":8.55,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_161\",\"case_id\":\"case_107\",\"country\":\"US\",\"region\":\"Texas\",\"audience\":\"People switching to Fold8 who want to keep their chats\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_42\",\"deliveries\":[{"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_107"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 5173,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_107\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-03-27\",\"deliveries\":[{\"ad_id\":\"ad_41\",\"deliveries\":[{\"delivery_id\":\"delivery_573\",\"scope_id\":\"scope_160\",\"delivery_date\":\"2026-03-13\",\"impressions\":42497,\"clicks\":1642,\"interactions\":2211,\"video_starts\":3464,\"spend_usd\":582.48,\"ad_id\":\"ad_41\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1201\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":562,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1202\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1202\",\"count\":80,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_664\",\"numerator\":48,\"denominator\":552,\"window_days\":7,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.28,\"outcomes_per_100usd\":13.73,\"net_value\":null,\"secondary_numerator\":48,\"secondary_denominator\":552,\"secondary_rate_pct\":8.7,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_160\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-03-27\",\"deliveries\":[{\"ad_id\":\"ad_156\",\"deliveries\":[{\"delivery_id\":\"delivery_574\",\"scope_id\":\"scope_160\",\"delivery_date\":\"2026-03-13\",\"impressions\":25500,\"clicks\":1383,\"interactions\":1814,\"video_starts\":3136,\"spend_usd\":349.44,\"ad_id\":\"ad_156\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1203\",\"event\":\"featured_fold8_order_placed\",\"stage\":\"funnel\",\"count\":600,\"reported_on\":\"2026-03-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1204\",\"event\":\"retained_eligible_fold8_switcher_order\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-03-21\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1204\",\"count\":40,\"reported_on\":\"2026-03-21\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_665\",\"numerator\":48,\"denominator\":600,\"window_days\":7,\"reported_on\":\"2026-03-24\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.74,\"outcomes_per_100usd\":11.45,\"net_value\":null,\"secondary_numerator\":48,\"secondary_denominator\":600,\"secondary_rate_pct\":8.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_160\"},{\"ad_id\":\"ad_156\",\"deliveries\":[{\"delivery_id\":\"delivery_575\",\"scope_id\""
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_107"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_107",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 568,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_156\",\"scope_id\":\"scope_160\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.47,\"allocated_usd\":160.0},{\"ad_id\":\"ad_41\",\"scope_id\":\"scope_160\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.28,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_42\",\"scope_id\":\"scope_161\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ab-test_107",
+    "case_id": "case_107"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 2268,
+   "images": [],
+   "content": "{\"records\":[{\"comparison_id\":\"ab-test_107\",\"arm_id\":\"arm_01\",\"delivery_id\":\"delivery_573\",\"assignment_method\":\"Main control delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The incumbent retains the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-03-27\"},{\"comparison_id\":\"ab-test_107\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_574\",\"assignment_method\":\"First treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-03-27\"},{\"comparison_id\":\"ab-test_107\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_575\",\"assignment_method\":\"Second treatment delivery. The independent post-flight roster reconciliation found one eligible assignment per subject across both arms. The second treatment batch was preassigned on the same roster, with disjoint subjects. The event export used distinct eligible keys across the entire experiment.\",\"changed_element\":\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"reported_on\":\"2026-03-27\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [],
+    "rationale": "Allocate the full $160 California budget to ad_156 (arm 02), which achieved a superior cost per retained Fold8 switcher order of $3.47 compared to $7.28 for control ad_41, while comfortably meeting the 10.0% return rate limit at 8.55%. The winning caption variation (\"See what happens to your group chats when you switch to the Fold8.\") can be carried forward as part of the rerun. Texas scope remains ineligible.",
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "varied": [
+       "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence."
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm 02 (ad_156) achieved 168 qualifying outcomes at $3.47 per outcome with an 8.55% secondary return rate, outperforming control arm 01 (ad_41) which cost $7.28 per outcome with an 8.70% return rate. Both met the 10.0% secondary limit.",
+      "held_fixed": [
+       "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+      ],
+      "comparison_id": "ab-test_107"
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_160",
+      "ad_variant_id": "ad_156"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_107",
+      "source_id": "case_107"
+     },
+     {
+      "detail": "Scope 160 eligibility and cap ($160.0)",
+      "source_id": "scope_160"
+     },
+     {
+      "source_id": "delivery_574",
+      "detail": "Performance and secondary rate (8.55%) for ad_156 in scope 160"
+     },
+     {
+      "detail": "Completed A/B test ab-test_107 results",
+      "source_id": "ab-test_107"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_160",
+      "ad_variant_id": "ad_156"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "varied": [
+       "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence."
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm 02 (ad_156) achieved 168 qualifying outcomes at $3.47 per outcome with an 8.55% secondary return rate, outperforming control arm 01 (ad_41) which cost $7.28 per outcome with an 8.70% return rate. Both met the 10.0% secondary limit.",
+      "held_fixed": [
+       "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+      ],
+      "comparison_id": "ab-test_107"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_107",
+      "source_id": "case_107"
+     },
+     {
+      "detail": "Scope 160 eligibility and cap ($160.0)",
+      "source_id": "scope_160"
+     },
+     {
+      "source_id": "delivery_574",
+      "detail": "Performance and secondary rate (8.55%) for ad_156 in scope 160"
+     },
+     {
+      "detail": "Completed A/B test ab-test_107 results",
+      "source_id": "ab-test_107"
+     }
+    ],
+    "rationale": "Allocate the full $160 California budget to ad_156 (arm 02), which achieved a superior cost per retained Fold8 switcher order of $3.47 compared to $7.28 for control ad_41, while comfortably meeting the 10.0% return rate limit at 8.55%. The winning caption variation (\"See what happens to your group chats when you switch to the Fold8.\") can be carried forward as part of the rerun. Texas scope remains ineligible."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_107",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.7,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.55,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"varied\":[\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 02 (ad_156) achieved 168 qualifying outcomes at $3.47 per outcome with an 8.55% secondary return rate, outperforming control arm 01 (ad_41) which cost $7.28 per outcome with an 8.70% return rate. Both met the 10.0% secondary limit.\",\"held_fixed\":[\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\"],\"comparison_id\":\"ab-test_107\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and request parameters for case_107\",\"source_id\":\"case_107\"},{\"detail\":\"Scope 160 eligibility and cap ($160.0)\",\"source_id\":\"scope_160\"},{\"source_id\":\"delivery_574\",\"detail\":\"Performance and secondary rate (8.55%) for ad_156 in scope 160\"},{\"detail\":\"Completed A/B test ab-test_107 results\",\"source_id\":\"ab-test_107\"}]",
+  "rationale": "Allocate the full $160 California budget to ad_156 (arm 02), which achieved a superior cost per retained Fold8 switcher order of $3.47 compared to $7.28 for control ad_41, while comfortably meeting the 10.0% return rate limit at 8.55%. The winning caption variation (\"See what happens to your group chats when you switch to the Fold8.\") can be carried forward as part of the rerun. Texas scope remains ineligible."
+ }
+}

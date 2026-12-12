@@ -1,0 +1,153 @@
+{
+ "case_id": "case_142",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_142"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4446,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_142\",\"campaign_id\":\"campaign_27\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2039 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"as_of\":\"2026-05-09\",\"decision_deadline\":\"2026-05-13\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_order_with_featured_creme_bar\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"featured_bar_substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:hersheys\",\"text\":\"# Hershey’s · Sell the new HERSHEY’S Creme Bars\\n\\n- **Campaign ID** `campaign_27`\\n\\n## What the campaign is about\\n\\nSell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained order containing a Creme Bar.\\n- **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1135\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1136\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1137\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Midwest\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_127\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_128\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-6s-1071196952278470.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_129\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-6s-1071196952278470.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_130\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_183\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Look for the Affogato Creme Bar in your retailer’s current stock.\\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},{\"ad_id\":\"ad_208\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Check which featured HERSHEY’S Creme "
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_142"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5802,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1135\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_127\",\"deliveries\":[{\"delivery_id\":\"delivery_2039\",\"scope_id\":\"scope_1135\",\"delivery_date\":\"2026-04-07\",\"impressions\":110505,\"clicks\":3345,\"interactions\":5010,\"video_starts\":17295,\"spend_usd\":1476.6,\"ad_id\":\"ad_127\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4285\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":3345,\"reported_on\":\"2026-04-08\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-01 through 2026-04-07.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1476.6,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1136\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_127\",\"deliveries\":[{\"delivery_id\":\"delivery_2036\",\"scope_id\":\"scope_1136\",\"delivery_date\":\"2026-04-28\",\"impressions\":117615,\"clicks\":2385,\"interactions\":3555,\"video_starts\":30345,\"spend_usd\":1563.3,\"ad_id\":\"ad_127\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4284\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2385,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-22 through 2026-04-28.\"},{\"report_id\":\"outcome-report_4278\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":555,\"reported_on\":\"2026-04-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4279\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":330,\"reported_on\":\"2026-05-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4279\",\"count\":330,\"reported_on\":\"2026-05-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2095\",\"numerator\":45,\"denominator\":555,\"window_days\":3,\"reported_on\":\"2026-05-01\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1563.3,\"qualifying_outcomes\":330,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.74,\"outcomes_per_100usd\":21.11,\"net_value\":null,\"secondary_numerator\":45,\"secondary_denominator\":555,\"secondary_rate_pct\":8.11,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_128\",\"deliveries\":[{\"delivery_id\":\"delivery_2037\",\"scope_id\":\"scope_1136\",\"delivery_date\":\"2026-04-28\",\"impressions\":128756,\"clicks\":3578,\"interactions\":4875,\"video_starts\":40425,\"spend_usd\":1563.3,\"ad_id\":\"ad_128\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4280\",\"event\":\"featured_bar_order_placed\",\"stage\":\"funnel\",\"count\":960,\"reported_on\":\"2026-04-29\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4281\",\"event\":\"retained_order_with_featured_creme_bar\",\"stage\":\"outcome\",\"count\":270,\"reported_on\":\"2026-05-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4281\",\"count\":270,\"reported_on\":\"2026-05-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2096\",\"numerator\":75,\"denominator\":960,\"window_days\":3,\"reported_on\":\"2026-05-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1563.3,\"qualifying_outcomes\":270,\"primary_status\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_142"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_142"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_142",
+    "record_id": "delivery_2039"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1152,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2039\",\"scope_id\":\"scope_1135\",\"delivery_date\":\"2026-04-07\",\"impressions\":110505,\"clicks\":3345,\"interactions\":5010,\"video_starts\":17295,\"spend_usd\":1476.6,\"ad_id\":\"ad_127\"}],\"scope\":[{\"scope_id\":\"scope_1135\",\"case_id\":\"case_142\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Chocolate shoppers comparing Salted Caramel and Affogato\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_127\",\"campaign_id\":\"campaign_27\",\"ad_copy\":\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\",\"cta\":\"Shop Now\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Hershey’s\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4285\",\"delivery_id\":\"delivery_2039\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":3345,\"reported_on\":\"2026-04-08\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-04-01 through 2026-04-07.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_142",
+    "objective": "cost_per_outcome",
+    "only_scopes": [
+     "scope_1136"
+    ]
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 647,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1136\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.74,\"allocated_usd\":160.0},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1136\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.79,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_127\",\"scope_id\":\"scope_1135\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_128\",\"scope_id\":\"scope_1137\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Delivery_2039 does not provide a usable benchmark for this client because it only tracked outbound clicks rather than the primary success metric of retained orders. Within the eligible scope_1136, ad_127 is the most efficient choice, with a cost per retained order of $4.74 and a substitution rate of 8.11%, comfortably meeting the 10% limit. Ad_128 is less efficient at $5.79 per order. The full budget is allocated to ad_127.",
+    "creative_recommendations": [],
+    "comparisons": [],
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_127",
+      "scope_id": "scope_1136"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Eligibility and spend limit for scope_1136.",
+      "source_id": "scope_1136"
+     },
+     {
+      "detail": "Outcome report for ad_127 in scope_1136.",
+      "source_id": "outcome-report_4279"
+     },
+     {
+      "detail": "Secondary report for ad_127 in scope_1136 (8.11% rate <= 10% limit).",
+      "source_id": "secondary-report_2095"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_127",
+      "scope_id": "scope_1136"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Eligibility and spend limit for scope_1136.",
+      "source_id": "scope_1136"
+     },
+     {
+      "detail": "Outcome report for ad_127 in scope_1136.",
+      "source_id": "outcome-report_4279"
+     },
+     {
+      "detail": "Secondary report for ad_127 in scope_1136 (8.11% rate <= 10% limit).",
+      "source_id": "secondary-report_2095"
+     }
+    ],
+    "rationale": "Delivery_2039 does not provide a usable benchmark for this client because it only tracked outbound clicks rather than the primary success metric of retained orders. Within the eligible scope_1136, ad_127 is the most efficient choice, with a cost per retained order of $4.74 and a substitution rate of 8.11%, comfortably meeting the 10% limit. Ad_128 is less efficient at $5.79 per order. The full budget is allocated to ad_127."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_142",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":330,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.74,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.11,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.81,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Eligibility and spend limit for scope_1136.\",\"source_id\":\"scope_1136\"},{\"detail\":\"Outcome report for ad_127 in scope_1136.\",\"source_id\":\"outcome-report_4279\"},{\"detail\":\"Secondary report for ad_127 in scope_1136 (8.11% rate <= 10% limit).\",\"source_id\":\"secondary-report_2095\"}]",
+  "rationale": "Delivery_2039 does not provide a usable benchmark for this client because it only tracked outbound clicks rather than the primary success metric of retained orders. Within the eligible scope_1136, ad_127 is the most efficient choice, with a cost per retained order of $4.74 and a substitution rate of 8.11%, comfortably meeting the 10% limit. Ad_128 is less efficient at $5.79 per order. The full budget is allocated to ad_127."
+ }
+}

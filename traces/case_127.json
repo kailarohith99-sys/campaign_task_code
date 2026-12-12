@@ -1,0 +1,583 @@
+{
+ "case_id": "case_127",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_127"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5525,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_127\",\"campaign_id\":\"campaign_06\",\"question\":\"AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.\",\"as_of\":\"2026-03-13\",\"decision_deadline\":\"2026-03-17\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"four_distinct_lines_active_and_ports_complete\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"number_transfer_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:att\",\"text\":\"# AT&T · Switch the whole household\\n\\n- **Campaign ID** `campaign_06`\\n\\n## What the campaign is about\\n\\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\\n\\n## Budget\\n\\n- **Total budget** USD 700.\\n- **Testing allowance** Up to USD 350 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1122\",\"case_id\":\"case_127\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Households pricing a switch while keeping their four phones\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1123\",\"case_id\":\"case_127\",\"country\":\"US\",\"region\":\"Houston\",\"audience\":\"Households pricing a switch while keeping their four phones\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_151\",\"campaign_id\":\"campaign_06\",\"ad_copy\":\"Check all four devices before you start switching your household.\\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Shop Now\",\"media_path\":\"media/att/bring-your-phone-still-1448495016928983.jpg\",\"ad_source\":\"campaign\",\"brand\":\"AT&T\"},{\"ad_id\":\"ad_152\",\"campaign_id\":\"campaign_06\",\"ad_copy\":\"Check all four devices before you start switching your household.\\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"cta\":\"Learn More\",\"media_path\":\"media/att/bring-your-phone-still-1448495016928983.jpg\",\"ad_source\":\"campaign\",\"brand\":\"AT&T\"},{\"ad_id\":\"ad_196\",\"campaign_id\":\"campaign_06\",\"ad_copy\":\"Check which of your household’s unlocked phones qualify before transferring four lines.\",\"cta\":\"Learn More\",\"media_path\":\"media/att/bring-your-phone-video-1001434886017838.mp4\",\"ad_source\":\"campaign\",\"brand\":\"AT&T\"},"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_127"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5827,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1122\",\"case_id\":\"case_127\",\"country\":\"US\",\"region\":\"Dallas–Fort Worth\",\"audience\":\"Households pricing a switch while keeping their four phones\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_196\",\"deliveries\":[{\"delivery_id\":\"delivery_2018\",\"scope_id\":\"scope_1122\",\"delivery_date\":\"2025-07-13\",\"impressions\":50368,\"clicks\":1194,\"interactions\":1486,\"video_starts\":11585,\"spend_usd\":599.76,\"ad_id\":\"ad_196\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4239\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":340,\"reported_on\":\"2025-07-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5226\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-03-13\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5226\",\"count\":19,\"reported_on\":\"2026-03-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2080\",\"numerator\":25,\"denominator\":340,\"window_days\":3,\"reported_on\":\"2025-07-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_795\",\"scope_id\":\"scope_1122\",\"ad_id\":\"ad_196\",\"max_spend_usd\":145.0,\"remaining_capacity\":null,\"effective_on\":\"2026-03-12\",\"reported_on\":\"2026-03-12\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},\"summary\":{\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary_status\":\"confirmed\",\"cost_per_outcome\":31.57,\"outcomes_per_100usd\":3.17,\"net_value\":null,\"secondary_numerator\":25,\"secondary_denominator\":340,\"secondary_rate_pct\":7.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_197\",\"deliveries\":[{\"delivery_id\":\"delivery_2019\",\"scope_id\":\"scope_1122\",\"delivery_date\":\"2025-07-13\",\"impressions\":54460,\"clicks\":1336,\"interactions\":1632,\"video_starts\":12526,\"spend_usd\":599.76,\"ad_id\":\"ad_197\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4241\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":372,\"reported_on\":\"2025-07-16\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5227\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-13\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5227\",\"count\":26,\"reported_on\":\"2026-03-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2081\",\"numerator\":24,\"denominator\":372,\"window_days\":3,\"reported_on\":\"2025-07-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_796\",\"scope_id\":\"scope_1122\",\"ad_id\":\"ad_197\",\"max_spend_usd\":145.0,\"remaining_capacity\":null,\"effective_on\":\"2026-03-12\",\"reported_on\":\"2026-03-12\",\"reason\":\"Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},\"summary\":{\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary_status\":\"confirmed\",\"cost_per_outcome\":"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_127"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 4205,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_127\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Account experiment export. Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2018 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-03-12\",\"deliveries\":[{\"ad_id\":\"ad_196\",\"deliveries\":[{\"delivery_id\":\"delivery_2018\",\"scope_id\":\"scope_1122\",\"delivery_date\":\"2025-07-13\",\"impressions\":50368,\"clicks\":1194,\"interactions\":1486,\"video_starts\":11585,\"spend_usd\":599.76,\"ad_id\":\"ad_196\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4239\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":340,\"reported_on\":\"2025-07-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5226\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":19,\"reported_on\":\"2026-03-13\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5226\",\"count\":19,\"reported_on\":\"2026-03-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2080\",\"numerator\":25,\"denominator\":340,\"window_days\":3,\"reported_on\":\"2025-07-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary_status\":\"confirmed\",\"cost_per_outcome\":31.57,\"outcomes_per_100usd\":3.17,\"net_value\":null,\"secondary_numerator\":25,\"secondary_denominator\":340,\"secondary_rate_pct\":7.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_1122\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Owner-signed pilot audit. Eligibility was established before randomization. Subjects were assigned to mutually exclusive arms; the settlement counted each eligible event once. The delivered payload follows delivery_2019 and its ad ID.\",\"changed_element\":\"The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.\",\"held_fixed\":\"Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.\",\"reported_on\":\"2026-03-12\",\"deliveries\":[{\"ad_id\":\"ad_197\",\"deliveries\":[{\"delivery_id\":\"delivery_2019\",\"scope_id\":\"scope_1122\",\"delivery_date\":\"2025-07-13\",\"impressions\":54460,\"clicks\":1336,\"interactions\":1632,\"video_starts\":12526,\"spend_usd\":599.76,\"ad_id\":\"ad_197\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4241\",\"event\":\"household_switch_started\",\"stage\":\"funnel\",\"count\":372,\"reported_on\":\"2025-07-16\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5227\",\"event\":\"four_distinct_lines_active_and_ports_complete\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-13\",\"settles_on\":null,\"measurement_definition\":\"Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"}],\"primary_report\":{\"report_id\":\"outcome-report_5227\",\"count\":26,\"reported_on\":\"2026-03-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2081\",\"numerator\":24,\"denominator\":372,\"window_days\":3,\"reported_on\":\"2025-07-16\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary_status\":\"confirmed\",\"cost_per_outcome\":23.0"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_127"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 1518,
+   "images": [],
+   "content": "[{\"segment_report_id\":\"video-segment_531\",\"delivery_id\":\"delivery_2018\",\"segment_start_ms\":1700,\"segment_end_ms\":2883,\"playbacks_at_start\":11585,\"playbacks_at_end\":9152,\"cta_clicks\":35,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_196\",\"scope_id\":\"scope_1122\"},{\"segment_report_id\":\"video-segment_532\",\"delivery_id\":\"delivery_2018\",\"segment_start_ms\":2883,\"segment_end_ms\":4326,\"playbacks_at_start\":9152,\"playbacks_at_end\":7182,\"cta_clicks\":59,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_196\",\"scope_id\":\"scope_1122\"},{\"segment_report_id\":\"video-segment_533\",\"delivery_id\":\"delivery_2018\",\"segment_start_ms\":4326,\"segment_end_ms\":5400,\"playbacks_at_start\":7182,\"playbacks_at_end\":6371,\"cta_clicks\":47,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_196\",\"scope_id\":\"scope_1122\"},{\"segment_report_id\":\"video-segment_534\",\"delivery_id\":\"delivery_2019\",\"segment_start_ms\":7200,\"segment_end_ms\":8607,\"playbacks_at_start\":12526,\"playbacks_at_end\":9895,\"cta_clicks\":40,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_197\",\"scope_id\":\"scope_1122\"},{\"segment_report_id\":\"video-segment_535\",\"delivery_id\":\"delivery_2019\",\"segment_start_ms\":8607,\"segment_end_ms\":10323,\"playbacks_at_start\":9895,\"playbacks_at_end\":7766,\"cta_clicks\":66,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_197\",\"scope_id\":\"scope_1122\"},{\"segment_report_id\":\"video-segment_536\",\"delivery_id\":\"delivery_2019\",\"segment_start_ms\":10323,\"segment_end_ms\":11600,\"playbacks_at_start\":7766,\"playbacks_at_end\":6889,\"cta_clicks\":53,\"reported_on\":\"2026-03-12\",\"ad_id\":\"ad_197\",\"scope_id\":\"scope_1122\"}]"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_196"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1574,
+   "images": [],
+   "content": "{\"ad_id\":\"ad_196\",\"brand\":\"AT&T\",\"ad_source\":\"campaign\",\"ad_copy\":\"Check which of your household’s unlocked phones qualify before transferring four lines.\",\"cta\":\"Learn More\",\"media_path\":\"media/att/bring-your-phone-video-1001434886017838.mp4\",\"duration_s\":12.005011,\"media_description\":\"**Scene Timeline:**\\n- **00:00 - 00:01:** Opening logo sequence with the AT&T globe on a blue background.\\n- **00:01 - 00:04:** Transition to the first tagline on-screen.\\n- **00:04 - 00:06:** A hand holding up three smartphones with colorful cases.\\n- **00:06 - 00:07:** Return to the tagline on screen.\\n- **00:07 - 00:12:** Final offer screen showing four hands holding phones together.\\n\\n---\\n\\n**Creative Description:**\\n\\n- **Product:** AT&T unlimited mobile phone plans.\\n- **People:** A person's hand holding colorful smartphones, and later four individuals holding their phones together in a group shot.\\n- **Setting:** Solid blue background with animated graphic waves and brand typography.\\n- **Offer / CTA / Product Demo First Appearance:** The product offer (\\\"AT&T unlimited starting at $25 mo per line for 4 lines\\\") first appears at **00:08** in the video timeline.\\n\\n---\\n\\n**On-Screen Text Quotes (Chronological):**\\n- *\\\"Same phones. New plan.\\\"* (00:01 - 00:06)\\n- *\\\"Learn how to get\\\"* (00:07 - 00:12)\\n- *\\\"AT&T unlimited starting at\\\"* (00:07 - 00:12)\\n- *\\\"$25 mo per line\\\"* (00:08 - 00:12)\\n- *\\\"for 4 lines\\\"* (00:08 - 00:12)\\n- *\\\"AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply.\\\"* (00:08 - 00:12)\"}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_127"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 598,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_197\",\"scope_id\":\"scope_1122\",\"scope_cap\":145.0,\"ad_limit_usd\":145.0,\"ad_limit_id\":\"ad-limit_796\",\"cost_per_outcome\":23.07,\"allocated_usd\":145.0},{\"ad_id\":\"ad_196\",\"scope_id\":\"scope_1122\",\"scope_cap\":145.0,\"ad_limit_usd\":145.0,\"ad_limit_id\":\"ad-limit_795\",\"cost_per_outcome\":31.57,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_151\",\"scope_id\":\"scope_1123\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_127",
+      "detail": "Case context and scope definitions for case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "detail": "Completed A/B test comparison ab-test_127",
+      "source_id": "ab-test_127"
+     },
+     {
+      "detail": "Video segment engagement data for delivery_2019",
+      "source_id": "video-segment_535"
+     },
+     {
+      "source_id": "ad-limit_796",
+      "detail": "Ad limit and trafficking handoff for scope_1122"
+     }
+    ],
+    "comparisons": [
+     {
+      "fitting_deadline": true,
+      "arms": [
+       "ad_196 (Learn More)",
+       "ad_197 (Shop Now)"
+      ],
+      "fitting_budget": true,
+      "decision_rule": "Switch the video's opening tag from 'Same phones. New plan.' to highlight the group device shot earlier, and measure if cost per qualifying household switch drops while keeping transfer failure rates at or below 10%.",
+      "status": "analyzed",
+      "estimated_cost_usd": 145,
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate. Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate. Both met the 10% secondary ceiling."
+     },
+     {
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot at 00:04)"
+      ],
+      "fitting_deadline": true,
+      "status": "proposed",
+      "fitting_budget": true,
+      "estimated_cost_usd": 145
+     }
+    ],
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency.",
+    "creative_recommendations": [
+     {
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "source_id": "video-segment_535",
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront.",
+      "element": "video opening / visual sequencing"
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "source_id": "video-segment_535",
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront.",
+      "element": "video opening / visual sequencing"
+     }
+    ],
+    "comparisons": [
+     {
+      "fitting_deadline": true,
+      "arms": [
+       "ad_196 (Learn More)",
+       "ad_197 (Shop Now)"
+      ],
+      "fitting_budget": true,
+      "decision_rule": "Switch the video's opening tag from 'Same phones. New plan.' to highlight the group device shot earlier, and measure if cost per qualifying household switch drops while keeping transfer failure rates at or below 10%.",
+      "status": "analyzed",
+      "estimated_cost_usd": 145,
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate. Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate. Both met the 10% secondary ceiling."
+     },
+     {
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot at 00:04)"
+      ],
+      "fitting_deadline": true,
+      "status": "proposed",
+      "fitting_budget": true,
+      "estimated_cost_usd": 145
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_127",
+      "detail": "Case context and scope definitions for case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "detail": "Completed A/B test comparison ab-test_127",
+      "source_id": "ab-test_127"
+     },
+     {
+      "detail": "Video segment engagement data for delivery_2019",
+      "source_id": "video-segment_535"
+     },
+     {
+      "source_id": "ad-limit_796",
+      "detail": "Ad limit and trafficking handoff for scope_1122"
+     }
+    ],
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency."
+   },
+   "validator_errors": [
+    "analyzed comparison None is not a completed test visible by as_of",
+    "comparison varied must be a list of strings",
+    "comparison held_fixed must be a list of strings",
+    "comparison varied must be a list of strings",
+    "comparison held_fixed must be a list of strings",
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency.",
+    "comparisons": [
+     {
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate (25/340). Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate (24/372). Both met the 10% secondary ceiling.",
+      "comparison_id": "ab-test_127",
+      "status": "analyzed",
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer and destination"
+      ],
+      "varied": [
+       "CTA button (Learn More vs Shop Now)",
+       "associated traffic handoff presentation"
+      ]
+     },
+     {
+      "varied": [
+       "opening video sequence and visual pacing"
+      ],
+      "fitting_deadline": true,
+      "fitting_budget": true,
+      "estimated_cost_usd": 145,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "status": "proposed",
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot earlier)"
+      ]
+     }
+    ],
+    "allocations": [
+     {
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197",
+      "allocation_usd": 145
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront.",
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "source_id": "video-segment_535",
+      "element": "video opening / visual sequencing",
+      "ad_variant_id": "ad_197"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_127",
+      "detail": "Case context and scope definitions for case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "detail": "Completed A/B test comparison ab-test_127",
+      "source_id": "ab-test_127"
+     },
+     {
+      "detail": "Video segment engagement data for delivery_2019",
+      "source_id": "video-segment_535"
+     },
+     {
+      "detail": "Ad limit and trafficking handoff for scope_1122",
+      "source_id": "ad-limit_796"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197",
+      "allocation_usd": 145
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront.",
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "source_id": "video-segment_535",
+      "element": "video opening / visual sequencing",
+      "ad_variant_id": "ad_197"
+     }
+    ],
+    "comparisons": [
+     {
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate (25/340). Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate (24/372). Both met the 10% secondary ceiling.",
+      "comparison_id": "ab-test_127",
+      "status": "analyzed",
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer and destination"
+      ],
+      "varied": [
+       "CTA button (Learn More vs Shop Now)",
+       "associated traffic handoff presentation"
+      ]
+     },
+     {
+      "varied": [
+       "opening video sequence and visual pacing"
+      ],
+      "fitting_deadline": true,
+      "fitting_budget": true,
+      "estimated_cost_usd": 145,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "status": "proposed",
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot earlier)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_127",
+      "detail": "Case context and scope definitions for case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "detail": "Completed A/B test comparison ab-test_127",
+      "source_id": "ab-test_127"
+     },
+     {
+      "detail": "Video segment engagement data for delivery_2019",
+      "source_id": "video-segment_535"
+     },
+     {
+      "detail": "Ad limit and trafficking handoff for scope_1122",
+      "source_id": "ad-limit_796"
+     }
+    ],
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency."
+   },
+   "validator_errors": [
+    "comparison arms must be a list of strings"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "element": "video opening / visual sequencing",
+      "source_id": "video-segment_535",
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "ad_variant_id": "ad_197",
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and scope definitions for case_127",
+      "source_id": "case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "source_id": "ab-test_127",
+      "detail": "Completed A/B test comparison ab-test_127"
+     },
+     {
+      "source_id": "video-segment_535",
+      "detail": "Video segment engagement data for delivery_2019"
+     },
+     {
+      "source_id": "ad-limit_796",
+      "detail": "Ad limit and trafficking handoff for scope_1122"
+     }
+    ],
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency.",
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer and destination"
+      ],
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate (25/340). Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate (24/372). Both met the 10% secondary ceiling.",
+      "comparison_id": "ab-test_127",
+      "varied": [
+       "CTA button (Learn More vs Shop Now)",
+       "associated traffic handoff presentation"
+      ],
+      "arms": [
+       "ad_196",
+       "ad_197"
+      ]
+     },
+     {
+      "comparison_id": null,
+      "fitting_budget": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "varied": [
+       "opening video sequence and visual pacing"
+      ],
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot earlier)"
+      ],
+      "fitting_deadline": true,
+      "estimated_cost_usd": 145,
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "status": "proposed"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_1122",
+      "ad_variant_id": "ad_197"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.",
+      "element": "video opening / visual sequencing",
+      "source_id": "video-segment_535",
+      "reference": "00:04–00:06 and 00:08–00:12",
+      "ad_variant_id": "ad_197",
+      "proposed_change": "Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront."
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "held_fixed": [
+       "Same eligible randomized audience",
+       "placement",
+       "delivery dates",
+       "qualifying cohort",
+       "offer and destination"
+      ],
+      "finding": "Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate (25/340). Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate (24/372). Both met the 10% secondary ceiling.",
+      "comparison_id": "ab-test_127",
+      "varied": [
+       "CTA button (Learn More vs Shop Now)",
+       "associated traffic handoff presentation"
+      ],
+      "arms": [
+       "ad_196",
+       "ad_197"
+      ]
+     },
+     {
+      "comparison_id": null,
+      "fitting_budget": true,
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "destination",
+       "CTA"
+      ],
+      "varied": [
+       "opening video sequence and visual pacing"
+      ],
+      "arms": [
+       "Current rollout (ad_197)",
+       "Proposed test creative (opening with group phone shot earlier)"
+      ],
+      "fitting_deadline": true,
+      "estimated_cost_usd": 145,
+      "decision_rule": "Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.",
+      "status": "proposed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and scope definitions for case_127",
+      "source_id": "case_127"
+     },
+     {
+      "source_id": "outcome-report_5226",
+      "detail": "Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)"
+     },
+     {
+      "source_id": "ab-test_127",
+      "detail": "Completed A/B test comparison ab-test_127"
+     },
+     {
+      "source_id": "video-segment_535",
+      "detail": "Video segment engagement data for delivery_2019"
+     },
+     {
+      "source_id": "ad-limit_796",
+      "detail": "Ad limit and trafficking handoff for scope_1122"
+     }
+    ],
+    "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_127",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1122\"},\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":31.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.35,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":23.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.45,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"The segment between 00:08–00:10 generated strong CTA clicks per playback in testing, indicating heightened engagement when devices and offers are displayed.\",\"element\":\"video opening / visual sequencing\",\"source_id\":\"video-segment_535\",\"reference\":\"00:04–00:06 and 00:08–00:12\",\"ad_variant_id\":\"ad_197\",\"proposed_change\":\"Move the group phone shot (visible at 00:04–00:06) earlier in the opening sequence or feature the active devices upfront.\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer and destination\"],\"finding\":\"Arm ad_196 (Learn More CTA) cost $31.57 per outcome with a 7.35% transfer failure rate (25/340). Arm ad_197 (Shop Now CTA) achieved a lower cost per outcome of $23.07 with a 6.45% transfer failure rate (24/372). Both met the 10% secondary ceiling.\",\"comparison_id\":\"ab-test_127\",\"varied\":[\"CTA button (Learn More vs Shop Now)\",\"associated traffic handoff presentation\"],\"arms\":[\"ad_196\",\"ad_197\"]},{\"comparison_id\":null,\"fitting_budget\":true,\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"varied\":[\"opening video sequence and visual pacing\"],\"arms\":[\"Current rollout (ad_197)\",\"Proposed test creative (opening with group phone shot earlier)\"],\"fitting_deadline\":true,\"estimated_cost_usd\":145,\"decision_rule\":\"Switch if the early group-shot edit lowers cost per outcome and transfer failure rates stay at or below 10% after settling.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and scope definitions for case_127\",\"source_id\":\"case_127\"},{\"source_id\":\"outcome-report_5226\",\"detail\":\"Ad performance and outcome reports for scope_1122 (ad_196 and ad_197)\"},{\"source_id\":\"ab-test_127\",\"detail\":\"Completed A/B test comparison ab-test_127\"},{\"source_id\":\"video-segment_535\",\"detail\":\"Video segment engagement data for delivery_2019\"},{\"source_id\":\"ad-limit_796\",\"detail\":\"Ad limit and trafficking handoff for scope_1122\"}]",
+  "rationale": "Allocate the full $145 budget to ad_197 in Dallas–Fort Worth (scope_1122). Ad_197 delivered qualifying household switches at $23.07 each with a 6.45% transfer failure rate, outperforming ad_196 ($31.57 per outcome, 7.35% failure rate). Both variants met the 10% secondary ceiling. A follow-up test moving the group phone shot earlier in the video is proposed to drive further efficiency."
+ }
+}

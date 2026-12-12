@@ -1,0 +1,339 @@
+{
+ "case_id": "case_80",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_80"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5389,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_80\",\"campaign_id\":\"campaign_23\",\"question\":\"The account team credits a single creative edit for the improvement in first completed assigned test-mode checkouts. What can we claim and where could we repeat it? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\",\"as_of\":\"2026-10-24\",\"decision_deadline\":\"2026-10-27\",\"budget_usd\":140.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_completed_assigned_test_mode_checkout\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"live_mode_misrouting_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":2.0},\"brief\":{\"source_id\":\"brief:stripe\",\"text\":\"# Stripe · Get merchants to complete their first Payment Link checkout\\n\\n- **Campaign ID** `campaign_23`\\n\\n## What the campaign is about\\n\\nGet small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed test checkout.\\n- **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise.\\n\\n## Budget\\n\\n- **Total budget** USD 620.\\n- **Testing allowance** Up to USD 310 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events.\\n\"},\"scopes\":[{\"scope_id\":\"scope_221\",\"case_id\":\"case_80\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":140.0},{\"scope_id\":\"scope_222\",\"case_id\":\"case_80\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_107\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\",\"cta\":\"Sign Up\",\"media_path\":\"media/stripe/share-a-payment-link-1683921193299585.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Stripe\"},{\"ad_id\":\"ad_108\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\",\"cta\":\"Sign Up\",\"media_path\":\"media/stripe/get-paid-without-code-956203527035969.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Stripe\"},{\"ad_id\":\"ad_109\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\",\"cta\":\"Learn More\",\"media_path\":\"media/square/stored-card-invoice-workflow-1035355455972728.jpg\",\"ad_source\":\"peer\",\"brand\":\"Square\"},{\"ad_id\":\"ad_110\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\",\"cta\":\"See details\",\"media_path\":\"media/square/merchant-payment-setup-1430259711995845.jpg\",\"ad_source\":\"peer\",\"brand\":\"Square\"},{\"ad_id\":\"ad_111\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Create a payment link and share with your customers across multiple channels. Get started with Stripe\",\"cta\":\"Sign Up\",\"media_path\":\"media/stripe/share-a-payment-link-1683921193299585.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Stripe\"},{\"ad_id\":\"ad_112\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Get paid today with no code, no website. Launch today\",\"cta\":\"Sign Up\",\"media_path\":\"media/stripe/get-paid-without-code-956203527035969.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Stripe\"},{\"ad_id\":\"ad_177\",\"campaign_id\":\"campaign_23\",\"ad_copy\":\"Open the assigned Payment Link in test mode before starting checkout.\\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and "
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_80"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4359,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_221\",\"case_id\":\"case_80\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":1,\"max_spend_usd\":140.0},\"ads\":[{\"ad_id\":\"ad_107\",\"deliveries\":[{\"delivery_id\":\"delivery_666\",\"scope_id\":\"scope_221\",\"delivery_date\":\"2025-12-25\",\"impressions\":20005,\"clicks\":740,\"interactions\":880,\"video_starts\":1980,\"spend_usd\":369.9,\"ad_id\":\"ad_107\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1387\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":331,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1388\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":42,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1388\",\"count\":42,\"reported_on\":\"2025-12-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_761\",\"numerator\":3,\"denominator\":303,\"window_days\":3,\"reported_on\":\"2026-01-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":369.9,\"qualifying_outcomes\":42,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.81,\"outcomes_per_100usd\":11.35,\"net_value\":null,\"secondary_numerator\":3,\"secondary_denominator\":303,\"secondary_rate_pct\":0.99,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_178\",\"deliveries\":[{\"delivery_id\":\"delivery_667\",\"scope_id\":\"scope_221\",\"delivery_date\":\"2025-12-25\",\"impressions\":20005,\"clicks\":864,\"interactions\":993,\"video_starts\":2070,\"spend_usd\":369.9,\"ad_id\":\"ad_178\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1389\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":464,\"reported_on\":\"2025-12-27\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1390\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1390\",\"count\":84,\"reported_on\":\"2025-12-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_762\",\"numerator\":3,\"denominator\":315,\"window_days\":3,\"reported_on\":\"2026-01-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":369.9,\"qualifying_outcomes\":84,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.4,\"outcomes_per_100usd\":22.71,\"net_value\":null,\"secondary_numerator\":3,\"secondary_denominator\":315,\"secondary_rate_pct\":0.95,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_222\",\"case_id\":\"case_80\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"Small merchants working through their assigned Payment Link exercise\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"35-44\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_108\",\"deliveries\":[{\"delivery_id\":\"delivery_668\",\"scope_id\":\"scope_222\",\"delivery_date\":\"2025-12-25\",\"impressions\":16221,\"clicks\":1154,\"interactions\":1277,\"video_starts\":2058,\"spend_usd\":314.4,\"ad_id\":\"ad_108\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1391\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":538,\"reported_on\":\"2025-12-26\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1392\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":99,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1392\",\"count\":99,\"reported_on\":\"2025-12-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_763\",\"numerator\":3,\"denominator\":267,\"window_days\":3,\"reported_on\":\"2026-01-04\",\"settles_on\":null},\"s"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_80"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 4112,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_80\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Arm A drew its control group at random from “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2025-12-25.\",\"changed_element\":\"This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Sign Up” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Stripe control ran on LinkedIn feed in US Eastern on 2025-12-25.\",\"reported_on\":\"2026-01-03\",\"deliveries\":[{\"ad_id\":\"ad_107\",\"deliveries\":[{\"delivery_id\":\"delivery_666\",\"scope_id\":\"scope_221\",\"delivery_date\":\"2025-12-25\",\"impressions\":20005,\"clicks\":740,\"interactions\":880,\"video_starts\":1980,\"spend_usd\":369.9,\"ad_id\":\"ad_107\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1387\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":331,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1388\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":42,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1388\",\"count\":42,\"reported_on\":\"2025-12-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_761\",\"numerator\":3,\"denominator\":303,\"window_days\":3,\"reported_on\":\"2026-01-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":369.9,\"qualifying_outcomes\":42,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.81,\"outcomes_per_100usd\":11.35,\"net_value\":null,\"secondary_numerator\":3,\"secondary_denominator\":303,\"secondary_rate_pct\":0.99,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_221\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Arm B received a randomized share of “Small merchants working through their assigned Payment Link exercise”. Stripe ran this ad in US Eastern on 2025-12-25.\",\"changed_element\":\"This is the Stripe treatment in US Eastern. The caption opens with “Open the assigned Payment Link in test mode before starting checkout.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Sign Up” to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Stripe treatment ran on LinkedIn feed in US Eastern on 2025-12-25.\",\"reported_on\":\"2026-01-03\",\"deliveries\":[{\"ad_id\":\"ad_178\",\"deliveries\":[{\"delivery_id\":\"delivery_667\",\"scope_id\":\"scope_221\",\"delivery_date\":\"2025-12-25\",\"impressions\":20005,\"clicks\":864,\"interactions\":993,\"video_starts\":2070,\"spend_usd\":369.9,\"ad_id\":\"ad_178\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1389\",\"event\":\"assigned_test_checkout_started\",\"stage\":\"funnel\",\"count\":464,\"reported_on\":\"2025-12-27\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1390\",\"event\":\"first_completed_assigned_test_mode_checkout\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2025-12-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1390\",\"count\":84,\"reported_on\":\"2025-12-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_762\",\"numerator\":3,\"denominator\":315,\"window_days\":3,\"reported_on\":\"2026-01-04\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":369.9,\"qualifying_outcomes\":84,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.4,\"outcomes_per_100usd\":22.71,\"net_value\":null,\"secondary_numerator\":3,\"secondary_denominato"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_80"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_80"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 569,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":140.0,\"ranked_candidates\":[{\"ad_id\":\"ad_178\",\"scope_id\":\"scope_221\",\"scope_cap\":140.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.4,\"allocated_usd\":140.0},{\"ad_id\":\"ad_107\",\"scope_id\":\"scope_221\",\"scope_cap\":140.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":8.81,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_108\",\"scope_id\":\"scope_222\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_178\",\"scope\":{\"scope_id\":\"scope_221\"},\"allocation_usd\":140}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Fund ad_178 in scope_221 with the full $140.00 budget. Ad_178 doubled qualifying outcomes (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) compared to control ad_107, while keeping the live-mode misrouting rate well below the 2.0% limit (0.95% vs 0.99%). We can claim that prepending the instruction and changing the CTA to 'Learn More' drove this efficiency, and repeat it across eligible US Eastern desktop feeds.",
+    "creative_recommendations": [
+     {
+      "reference": "ad_178 ad_copy",
+      "element": "headline/opening line and CTA",
+      "reason": "The A/B test (ab-test_80) proved this creative edit doubled first completed test-mode checkouts (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) while maintaining a safe secondary misrouting rate (0.95% vs 0.99%).",
+      "source_id": "ab-test_80",
+      "proposed_change": "Prepend the instruction 'Open the assigned Payment Link in test mode before starting checkout.' and set CTA to 'Learn More'."
+     }
+    ],
+    "comparisons": [
+     {
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "total arm spend"
+      ],
+      "varied": [
+       "added opening instruction line",
+       "CTA changed from Sign Up to Learn More"
+      ],
+      "finding": "Arm B (ad_178), featuring the prepended instruction 'Open the assigned Payment Link in test mode before starting checkout.' and CTA 'Learn More', achieved 84 qualifying outcomes at $4.40 per outcome (0.95% secondary misrouting rate), doubling the performance of Arm A (ad_107) which yielded 42 outcomes at $8.81 per outcome (0.99% secondary misrouting rate). Both met the <= 2.0% secondary limit.",
+      "comparison_id": "ab-test_80",
+      "status": "analyzed"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_178",
+      "scope_id": "scope_221",
+      "allocation_usd": 140
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_80",
+      "detail": "Case context and scope eligibility for scope_221"
+     },
+     {
+      "source_id": "delivery_666",
+      "detail": "Performance for ad_107 in scope_221 (spend $369.90, 42 outcomes, CPO $8.81, secondary rate 0.99%)"
+     },
+     {
+      "detail": "Performance for ad_178 in scope_221 (spend $369.90, 84 outcomes, CPO $4.40, secondary rate 0.95%)",
+      "source_id": "delivery_667"
+     },
+     {
+      "detail": "A/B test ab-test_80 comparing ad_107 (control) and ad_178 (treatment)",
+      "source_id": "ab-test_80"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_178",
+      "scope_id": "scope_221",
+      "allocation_usd": 140
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "ad_178 ad_copy",
+      "element": "headline/opening line and CTA",
+      "reason": "The A/B test (ab-test_80) proved this creative edit doubled first completed test-mode checkouts (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) while maintaining a safe secondary misrouting rate (0.95% vs 0.99%).",
+      "source_id": "ab-test_80",
+      "proposed_change": "Prepend the instruction 'Open the assigned Payment Link in test mode before starting checkout.' and set CTA to 'Learn More'."
+     }
+    ],
+    "comparisons": [
+     {
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "total arm spend"
+      ],
+      "varied": [
+       "added opening instruction line",
+       "CTA changed from Sign Up to Learn More"
+      ],
+      "finding": "Arm B (ad_178), featuring the prepended instruction 'Open the assigned Payment Link in test mode before starting checkout.' and CTA 'Learn More', achieved 84 qualifying outcomes at $4.40 per outcome (0.95% secondary misrouting rate), doubling the performance of Arm A (ad_107) which yielded 42 outcomes at $8.81 per outcome (0.99% secondary misrouting rate). Both met the <= 2.0% secondary limit.",
+      "comparison_id": "ab-test_80",
+      "status": "analyzed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_80",
+      "detail": "Case context and scope eligibility for scope_221"
+     },
+     {
+      "source_id": "delivery_666",
+      "detail": "Performance for ad_107 in scope_221 (spend $369.90, 42 outcomes, CPO $8.81, secondary rate 0.99%)"
+     },
+     {
+      "detail": "Performance for ad_178 in scope_221 (spend $369.90, 84 outcomes, CPO $4.40, secondary rate 0.95%)",
+      "source_id": "delivery_667"
+     },
+     {
+      "detail": "A/B test ab-test_80 comparing ad_107 (control) and ad_178 (treatment)",
+      "source_id": "ab-test_80"
+     }
+    ],
+    "rationale": "Fund ad_178 in scope_221 with the full $140.00 budget. Ad_178 doubled qualifying outcomes (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) compared to control ad_107, while keeping the live-mode misrouting rate well below the 2.0% limit (0.95% vs 0.99%). We can claim that prepending the instruction and changing the CTA to 'Learn More' drove this efficiency, and repeat it across eligible US Eastern desktop feeds."
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_80",
+      "detail": "Case context and scope eligibility for scope_221"
+     },
+     {
+      "detail": "Performance for ad_107 in scope_221 (spend $369.90, 42 outcomes, CPO $8.81, secondary rate 0.99%)",
+      "source_id": "delivery_666"
+     },
+     {
+      "source_id": "delivery_667",
+      "detail": "Performance for ad_178 in scope_221 (spend $369.90, 84 outcomes, CPO $4.40, secondary rate 0.95%)"
+     },
+     {
+      "source_id": "ab-test_80",
+      "detail": "A/B test ab-test_80 comparing ad_107 (control) and ad_178 (treatment)"
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "added opening instruction line",
+       "CTA changed from Sign Up to Learn More"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "total arm spend"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm B (ad_178), featuring the prepended instruction 'Open the assigned Payment Link in test mode before starting checkout.' and CTA 'Learn More', achieved 84 qualifying outcomes at $4.40 per outcome (0.95% secondary misrouting rate), doubling the performance of Arm A (ad_107) which yielded 42 outcomes at $8.81 per outcome (0.99% secondary misrouting rate). Both met the <= 2.0% secondary limit.",
+      "status": "analyzed",
+      "comparison_id": "ab-test_80"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_178",
+      "reference": "ad_178 ad_copy",
+      "proposed_change": "Prepend the instruction 'Open the assigned Payment Link in test mode before starting checkout.' and set CTA to 'Learn More'.",
+      "source_id": "ab-test_80",
+      "element": "headline/opening line and CTA",
+      "reason": "The A/B test (ab-test_80) proved this creative edit doubled first completed test-mode checkouts (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) while maintaining a safe secondary misrouting rate (0.95% vs 0.99%)."
+     }
+    ],
+    "allocations": [
+     {
+      "scope_id": "scope_221",
+      "allocation_usd": 140,
+      "ad_variant_id": "ad_178"
+     }
+    ],
+    "rationale": "Fund ad_178 in scope_221 with the full $140.00 budget. Ad_178 doubled qualifying outcomes (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) compared to control ad_107, while keeping the live-mode misrouting rate well below the 2.0% limit (0.95% vs 0.99%). We can claim that prepending the instruction and changing the CTA to 'Learn More' drove this efficiency, and repeat it across eligible US Eastern desktop feeds."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_221",
+      "allocation_usd": 140,
+      "ad_variant_id": "ad_178"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_178",
+      "reference": "ad_178 ad_copy",
+      "proposed_change": "Prepend the instruction 'Open the assigned Payment Link in test mode before starting checkout.' and set CTA to 'Learn More'.",
+      "source_id": "ab-test_80",
+      "element": "headline/opening line and CTA",
+      "reason": "The A/B test (ab-test_80) proved this creative edit doubled first completed test-mode checkouts (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) while maintaining a safe secondary misrouting rate (0.95% vs 0.99%)."
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "added opening instruction line",
+       "CTA changed from Sign Up to Learn More"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "total arm spend"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm B (ad_178), featuring the prepended instruction 'Open the assigned Payment Link in test mode before starting checkout.' and CTA 'Learn More', achieved 84 qualifying outcomes at $4.40 per outcome (0.95% secondary misrouting rate), doubling the performance of Arm A (ad_107) which yielded 42 outcomes at $8.81 per outcome (0.99% secondary misrouting rate). Both met the <= 2.0% secondary limit.",
+      "status": "analyzed",
+      "comparison_id": "ab-test_80"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_80",
+      "detail": "Case context and scope eligibility for scope_221"
+     },
+     {
+      "detail": "Performance for ad_107 in scope_221 (spend $369.90, 42 outcomes, CPO $8.81, secondary rate 0.99%)",
+      "source_id": "delivery_666"
+     },
+     {
+      "source_id": "delivery_667",
+      "detail": "Performance for ad_178 in scope_221 (spend $369.90, 84 outcomes, CPO $4.40, secondary rate 0.95%)"
+     },
+     {
+      "source_id": "ab-test_80",
+      "detail": "A/B test ab-test_80 comparing ad_107 (control) and ad_178 (treatment)"
+     }
+    ],
+    "rationale": "Fund ad_178 in scope_221 with the full $140.00 budget. Ad_178 doubled qualifying outcomes (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) compared to control ad_107, while keeping the live-mode misrouting rate well below the 2.0% limit (0.95% vs 0.99%). We can claim that prepending the instruction and changing the CTA to 'Learn More' drove this efficiency, and repeat it across eligible US Eastern desktop feeds."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_80",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_178\",\"scope\":{\"scope_id\":\"scope_221\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_221\"},\"spend_usd\":369.9,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.81,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.99,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_178\",\"scope\":{\"scope_id\":\"scope_221\"},\"spend_usd\":369.9,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.4,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.95,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_178\",\"reference\":\"ad_178 ad_copy\",\"proposed_change\":\"Prepend the instruction 'Open the assigned Payment Link in test mode before starting checkout.' and set CTA to 'Learn More'.\",\"source_id\":\"ab-test_80\",\"element\":\"headline/opening line and CTA\",\"reason\":\"The A/B test (ab-test_80) proved this creative edit doubled first completed test-mode checkouts (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) while maintaining a safe secondary misrouting rate (0.95% vs 0.99%).\"}]",
+  "comparisons_json": "[{\"varied\":[\"added opening instruction line\",\"CTA changed from Sign Up to Learn More\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm B (ad_178), featuring the prepended instruction 'Open the assigned Payment Link in test mode before starting checkout.' and CTA 'Learn More', achieved 84 qualifying outcomes at $4.40 per outcome (0.95% secondary misrouting rate), doubling the performance of Arm A (ad_107) which yielded 42 outcomes at $8.81 per outcome (0.99% secondary misrouting rate). Both met the <= 2.0% secondary limit.\",\"status\":\"analyzed\",\"comparison_id\":\"ab-test_80\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_80\",\"detail\":\"Case context and scope eligibility for scope_221\"},{\"detail\":\"Performance for ad_107 in scope_221 (spend $369.90, 42 outcomes, CPO $8.81, secondary rate 0.99%)\",\"source_id\":\"delivery_666\"},{\"source_id\":\"delivery_667\",\"detail\":\"Performance for ad_178 in scope_221 (spend $369.90, 84 outcomes, CPO $4.40, secondary rate 0.95%)\"},{\"source_id\":\"ab-test_80\",\"detail\":\"A/B test ab-test_80 comparing ad_107 (control) and ad_178 (treatment)\"}]",
+  "rationale": "Fund ad_178 in scope_221 with the full $140.00 budget. Ad_178 doubled qualifying outcomes (84 vs 42) and halved the cost per outcome ($4.40 vs $8.81) compared to control ad_107, while keeping the live-mode misrouting rate well below the 2.0% limit (0.95% vs 0.99%). We can claim that prepending the instruction and changing the CTA to 'Learn More' drove this efficiency, and repeat it across eligible US Eastern desktop feeds."
+ }
+}

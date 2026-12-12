@@ -1,0 +1,314 @@
+{
+ "case_id": "case_89",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5390,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_89\",\"campaign_id\":\"campaign_07\",\"question\":\"Review the A/B report for retained eligible case orders. Can the team apply the proposed creative edit in Mumbai before the next flight? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\",\"as_of\":\"2026-05-16\",\"decision_deadline\":\"2026-05-18\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"retained_eligible_stack_case_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"eligible_case_return_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:dailyobjects\",\"text\":\"# DailyObjects · Sell the Stack Leatherette case\\n\\n- **Campaign ID** `campaign_07`\\n\\n## What the campaign is about\\n\\nSell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per retained eligible case order.\\n- **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\\n\\n## Budget\\n\\n- **Total budget** USD 460.\\n- **Testing allowance** Up to USD 230 of the total.\\n- **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh.\\n\"},\"scopes\":[{\"scope_id\":\"scope_154\",\"case_id\":\"case_89\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_155\",\"case_id\":\"case_89\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_153\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Check your iPhone model before choosing a Stack Leatherette color.\\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\",\"ad_source\":\"campaign\",\"brand\":\"DailyObjects\"},{\"ad_id\":\"ad_32\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.\",\"cta\":\"Shop now\",\"media_path\":\"media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4\",\"ad_source\":\"campaign\",\"brand\":\"DailyObjects\"},{\"ad_id\":\"ad_33\",\"campaign_id\":\"campaign_07\",\"ad_copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"cta\":null,\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\",\"ad_s"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4274,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_154\",\"case_id\":\"case_89\",\"country\":\"IN\",\"region\":\"Mumbai\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},\"ads\":[{\"ad_id\":\"ad_33\",\"deliveries\":[{\"delivery_id\":\"delivery_564\",\"scope_id\":\"scope_154\",\"delivery_date\":\"2026-05-04\",\"impressions\":81346,\"clicks\":2816,\"interactions\":3402,\"video_starts\":null,\"spend_usd\":686.16,\"ad_id\":\"ad_33\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1183\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":839,\"reported_on\":\"2026-05-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1184\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-05-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1184\",\"count\":84,\"reported_on\":\"2026-05-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_654\",\"numerator\":54,\"denominator\":618,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.17,\"outcomes_per_100usd\":12.24,\"net_value\":null,\"secondary_numerator\":54,\"secondary_denominator\":618,\"secondary_rate_pct\":8.74,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_153\",\"deliveries\":[{\"delivery_id\":\"delivery_565\",\"scope_id\":\"scope_154\",\"delivery_date\":\"2026-05-04\",\"impressions\":81346,\"clicks\":2873,\"interactions\":3443,\"video_starts\":null,\"spend_usd\":686.16,\"ad_id\":\"ad_153\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1185\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":814,\"reported_on\":\"2026-05-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1186\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":138,\"reported_on\":\"2026-05-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1186\",\"count\":138,\"reported_on\":\"2026-05-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_655\",\"numerator\":null,\"denominator\":522,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":\"2026-05-19\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.97,\"outcomes_per_100usd\":20.11,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_155\",\"case_id\":\"case_89\",\"country\":\"IN\",\"region\":\"Delhi NCR\",\"audience\":\"iPhone owners browsing Stack Leatherette colors\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_34\",\"deliveries\":[{\"delivery_id\":\"delivery_566\",\"scope_id\":\"scope_155\",\"delivery_date\":\"2026-05-04\",\"impressions\":80488,\"clicks\":4881,\"interactions\":5771,\"video_starts\":null,\"spend_usd\":583.26,\"ad_id\":\"ad_34\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1187\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":1559,\"reported_on\":\"2026-05-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1188\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":168,\"reported_on\":\"2026-05-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1188\",\"count\":168,\"reported_on\":\"2026-05-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_657\",\"numerator\":66,\"denominator\":708,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":583.26,\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 3961,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_89\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.\",\"changed_element\":\"This is the DailyObjects control in Mumbai. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2026-05-04.\",\"reported_on\":\"2026-05-14\",\"deliveries\":[{\"ad_id\":\"ad_33\",\"deliveries\":[{\"delivery_id\":\"delivery_564\",\"scope_id\":\"scope_154\",\"delivery_date\":\"2026-05-04\",\"impressions\":81346,\"clicks\":2816,\"interactions\":3402,\"video_starts\":null,\"spend_usd\":686.16,\"ad_id\":\"ad_33\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1183\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":839,\"reported_on\":\"2026-05-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1184\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":84,\"reported_on\":\"2026-05-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1184\",\"count\":84,\"reported_on\":\"2026-05-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_654\",\"numerator\":54,\"denominator\":618,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.17,\"outcomes_per_100usd\":12.24,\"net_value\":null,\"secondary_numerator\":54,\"secondary_denominator\":618,\"secondary_rate_pct\":8.74,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_154\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.\",\"changed_element\":\"This is the DailyObjects treatment in Mumbai. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2026-05-04.\",\"reported_on\":\"2026-05-14\",\"deliveries\":[{\"ad_id\":\"ad_153\",\"deliveries\":[{\"delivery_id\":\"delivery_565\",\"scope_id\":\"scope_154\",\"delivery_date\":\"2026-05-04\",\"impressions\":81346,\"clicks\":2873,\"interactions\":3443,\"video_starts\":null,\"spend_usd\":686.16,\"ad_id\":\"ad_153\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1185\",\"event\":\"case_order_placed\",\"stage\":\"funnel\",\"count\":814,\"reported_on\":\"2026-05-06\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1186\",\"event\":\"retained_eligible_stack_case_order\",\"stage\":\"outcome\",\"count\":138,\"reported_on\":\"2026-05-12\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1186\",\"count\":138,\"reported_on\":\"2026-05-12\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_655\",\"numerator\":null,\"denominator\":522,\"window_days\":7,\"reported_on\":\"2026-05-15\",\"settles_on\":\"2026-05-19\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.97,\"outcomes_per_100usd\":20.11,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null},\"scope_id\":\"scope_154\"}]}]}]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 495,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":150.0,\"ranked_candidates\":[{\"ad_id\":\"ad_33\",\"scope_id\":\"scope_154\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":8.17,\"allocated_usd\":150.0}],\"rejected\":[{\"ad_id\":\"ad_153\",\"scope_id\":\"scope_154\",\"reason\":\"secondary pending\"},{\"ad_id\":\"ad_34\",\"scope_id\":\"scope_155\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "ab-test_89",
+    "case_id": "case_89"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1535,
+   "images": [],
+   "content": "{\"records\":[{\"comparison_id\":\"ab-test_89\",\"arm_id\":\"arm_01\",\"delivery_id\":\"delivery_564\",\"assignment_method\":\"Arm A drew its control group at random from “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.\",\"changed_element\":\"This is the DailyObjects control in Mumbai. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects control ran on Instagram feed in Mumbai on 2026-05-04.\",\"reported_on\":\"2026-05-14\"},{\"comparison_id\":\"ab-test_89\",\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_565\",\"assignment_method\":\"Arm B received a randomized share of “iPhone owners browsing Stack Leatherette colors”. DailyObjects ran this ad in Mumbai on 2026-05-04.\",\"changed_element\":\"This is the DailyObjects treatment in Mumbai. The caption opens with “Check your iPhone model before choosing a Stack Leatherette color.” The ad has no CTA label. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The DailyObjects treatment ran on Instagram feed in Mumbai on 2026-05-04.\",\"reported_on\":\"2026-05-14\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "finding": "Arm B (ad_153) achieved a lower cost per outcome ($4.97 vs $8.17), but its secondary return-rate report is pending until May 19, 2026 (settles on May 19), which is past the decision deadline of May 18, 2026. Therefore, the team cannot apply the proposed creative edit in Mumbai before the next flight.",
+      "comparison_id": "ab-test_89",
+      "arms": [
+       "arm_01 (control / ad_33)",
+       "arm_02 (treatment / ad_153)"
+      ],
+      "varied": [
+       "Opening caption line (\\\"Check your iPhone model before choosing a Stack Leatherette color.\\\")"
+      ],
+      "status": "analyzed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_89",
+      "source_id": "case_89"
+     },
+     {
+      "source_id": "scope_154",
+      "detail": "Scope 154 eligibility and max spend USD 150.0"
+     },
+     {
+      "detail": "Outcome report 1184 and secondary report 654 for ad_33 in scope_154 showing confirmed 84 outcomes and 8.74% return rate meeting the <=10% limit",
+      "source_id": "outcome-report_1184"
+     },
+     {
+      "detail": "Outcome report 1186 and secondary report 655 for ad_153 in scope_154 showing 138 outcomes but pending secondary report publishing on May 15, 2026 with settlement on May 19, 2026 (after as_of May 16 and decision deadline May 18)",
+      "source_id": "outcome-report_1186"
+     },
+     {
+      "source_id": "ab-test_89",
+      "detail": "A/B test report ab-test_89 comparing control ad_33 and treatment ad_153 in Mumbai"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return-rate report is pending and settles on May 19, 2026, which is after the decision deadline of May 18, 2026. Fund control ad_33 in Mumbai for $150.00, achieving 84 confirmed outcomes at $8.17 per outcome with a confirmed 8.74% return rate meeting the 10.0% limit. Ad_153 cannot be funded due to its pending secondary status.",
+    "creative_recommendations": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_154",
+      "allocation_usd": 150
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_154",
+      "allocation_usd": 150
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "finding": "Arm B (ad_153) achieved a lower cost per outcome ($4.97 vs $8.17), but its secondary return-rate report is pending until May 19, 2026 (settles on May 19), which is past the decision deadline of May 18, 2026. Therefore, the team cannot apply the proposed creative edit in Mumbai before the next flight.",
+      "comparison_id": "ab-test_89",
+      "arms": [
+       "arm_01 (control / ad_33)",
+       "arm_02 (treatment / ad_153)"
+      ],
+      "varied": [
+       "Opening caption line (\\\"Check your iPhone model before choosing a Stack Leatherette color.\\\")"
+      ],
+      "status": "analyzed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_89",
+      "source_id": "case_89"
+     },
+     {
+      "source_id": "scope_154",
+      "detail": "Scope 154 eligibility and max spend USD 150.0"
+     },
+     {
+      "detail": "Outcome report 1184 and secondary report 654 for ad_33 in scope_154 showing confirmed 84 outcomes and 8.74% return rate meeting the <=10% limit",
+      "source_id": "outcome-report_1184"
+     },
+     {
+      "detail": "Outcome report 1186 and secondary report 655 for ad_153 in scope_154 showing 138 outcomes but pending secondary report publishing on May 15, 2026 with settlement on May 19, 2026 (after as_of May 16 and decision deadline May 18)",
+      "source_id": "outcome-report_1186"
+     },
+     {
+      "source_id": "ab-test_89",
+      "detail": "A/B test report ab-test_89 comparing control ad_33 and treatment ad_153 in Mumbai"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return-rate report is pending and settles on May 19, 2026, which is after the decision deadline of May 18, 2026. Fund control ad_33 in Mumbai for $150.00, achieving 84 confirmed outcomes at $8.17 per outcome with a confirmed 8.74% return rate meeting the 10.0% limit. Ad_153 cannot be funded due to its pending secondary status."
+   },
+   "validator_errors": [
+    "comparison held_fixed must be a list of strings"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_154",
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_33"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_89",
+      "source_id": "case_89"
+     },
+     {
+      "source_id": "scope_154",
+      "detail": "Scope 154 eligibility and max spend USD 150.0"
+     },
+     {
+      "source_id": "outcome-report_1184",
+      "detail": "Outcome report 1184 and secondary report 654 for ad_33 in scope_154 showing confirmed 84 outcomes and 8.74% return rate meeting the <=10% limit"
+     },
+     {
+      "detail": "Outcome report 1186 and secondary report 655 for ad_153 in scope_154 showing 138 outcomes but pending secondary report publishing on May 15, 2026 with settlement on May 19, 2026 (after as_of May 16 and decision deadline May 18)",
+      "source_id": "outcome-report_1186"
+     },
+     {
+      "detail": "A/B test report ab-test_89 comparing control ad_33 and treatment ad_153 in Mumbai",
+      "source_id": "ab-test_89"
+     }
+    ],
+    "comparisons": [
+     {
+      "comparison_id": "ab-test_89",
+      "status": "analyzed",
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Arm B (ad_153) achieved a lower cost per outcome ($4.97 vs $8.17), but its secondary return-rate report is pending until May 19, 2026 (settles on May 19), which is past the decision deadline of May 18, 2026. Therefore, the team cannot apply the proposed creative edit in Mumbai before the next flight.",
+      "varied": [
+       "Opening caption line (\\\"Check your iPhone model before choosing a Stack Leatherette color.\\\")"
+      ],
+      "arms": [
+       "arm_01 (control / ad_33)",
+       "arm_02 (treatment / ad_153)"
+      ]
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return-rate report is pending and settles on May 19, 2026, which is after the decision deadline of May 18, 2026. Fund control ad_33 in Mumbai for $150.00, achieving 84 confirmed outcomes at $8.17 per outcome with a confirmed 8.74% return rate meeting the 10.0% limit. Ad_153 cannot be funded due to its pending secondary status.",
+    "creative_recommendations": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_154",
+      "allocation_usd": 150,
+      "ad_variant_id": "ad_33"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "comparison_id": "ab-test_89",
+      "status": "analyzed",
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Arm B (ad_153) achieved a lower cost per outcome ($4.97 vs $8.17), but its secondary return-rate report is pending until May 19, 2026 (settles on May 19), which is past the decision deadline of May 18, 2026. Therefore, the team cannot apply the proposed creative edit in Mumbai before the next flight.",
+      "varied": [
+       "Opening caption line (\\\"Check your iPhone model before choosing a Stack Leatherette color.\\\")"
+      ],
+      "arms": [
+       "arm_01 (control / ad_33)",
+       "arm_02 (treatment / ad_153)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case context and request parameters for case_89",
+      "source_id": "case_89"
+     },
+     {
+      "source_id": "scope_154",
+      "detail": "Scope 154 eligibility and max spend USD 150.0"
+     },
+     {
+      "source_id": "outcome-report_1184",
+      "detail": "Outcome report 1184 and secondary report 654 for ad_33 in scope_154 showing confirmed 84 outcomes and 8.74% return rate meeting the <=10% limit"
+     },
+     {
+      "detail": "Outcome report 1186 and secondary report 655 for ad_153 in scope_154 showing 138 outcomes but pending secondary report publishing on May 15, 2026 with settlement on May 19, 2026 (after as_of May 16 and decision deadline May 18)",
+      "source_id": "outcome-report_1186"
+     },
+     {
+      "detail": "A/B test report ab-test_89 comparing control ad_33 and treatment ad_153 in Mumbai",
+      "source_id": "ab-test_89"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return-rate report is pending and settles on May 19, 2026, which is after the decision deadline of May 18, 2026. Fund control ad_33 in Mumbai for $150.00, achieving 84 confirmed outcomes at $8.17 per outcome with a confirmed 8.74% return rate meeting the 10.0% limit. Ad_153 cannot be funded due to its pending secondary status."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_89",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.74,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.97,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_89\",\"status\":\"analyzed\",\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_153) achieved a lower cost per outcome ($4.97 vs $8.17), but its secondary return-rate report is pending until May 19, 2026 (settles on May 19), which is past the decision deadline of May 18, 2026. Therefore, the team cannot apply the proposed creative edit in Mumbai before the next flight.\",\"varied\":[\"Opening caption line (\\\\\\\"Check your iPhone model before choosing a Stack Leatherette color.\\\\\\\")\"],\"arms\":[\"arm_01 (control / ad_33)\",\"arm_02 (treatment / ad_153)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case context and request parameters for case_89\",\"source_id\":\"case_89\"},{\"source_id\":\"scope_154\",\"detail\":\"Scope 154 eligibility and max spend USD 150.0\"},{\"source_id\":\"outcome-report_1184\",\"detail\":\"Outcome report 1184 and secondary report 654 for ad_33 in scope_154 showing confirmed 84 outcomes and 8.74% return rate meeting the <=10% limit\"},{\"detail\":\"Outcome report 1186 and secondary report 655 for ad_153 in scope_154 showing 138 outcomes but pending secondary report publishing on May 15, 2026 with settlement on May 19, 2026 (after as_of May 16 and decision deadline May 18)\",\"source_id\":\"outcome-report_1186\"},{\"detail\":\"A/B test report ab-test_89 comparing control ad_33 and treatment ad_153 in Mumbai\",\"source_id\":\"ab-test_89\"}]",
+  "rationale": "The team cannot apply the proposed creative edit (ad_153) in Mumbai before the next flight because its secondary return-rate report is pending and settles on May 19, 2026, which is after the decision deadline of May 18, 2026. Fund control ad_33 in Mumbai for $150.00, achieving 84 confirmed outcomes at $8.17 per outcome with a confirmed 8.74% return rate meeting the 10.0% limit. Ad_153 cannot be funded due to its pending secondary status."
+ }
+}

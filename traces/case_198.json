@@ -1,0 +1,161 @@
+{
+ "case_id": "case_198",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_198"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4470,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_198\",\"campaign_id\":\"campaign_18\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.\",\"as_of\":\"2026-07-05\",\"decision_deadline\":\"2026-07-09\",\"budget_usd\":160.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_eligible_first_grocery_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"substitution_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:amazon\",\"text\":\"# Amazon · Win the first Amazon Grocery basket\\n\\n- **Campaign ID** `campaign_18`\\n\\n## What the campaign is about\\n\\nGet shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled first grocery order.\\n- **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer.\\n\\n## Budget\\n\\n- **Total budget** USD 640.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1166\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1167\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},{\"scope_id\":\"scope_1168\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_170\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_220\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_221\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_81\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_82\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},{\"ad_id\":\"ad_83\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\",\"cta\":\"S"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_198"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6068,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1166\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_81\",\"deliveries\":[{\"delivery_id\":\"delivery_2082\",\"scope_id\":\"scope_1166\",\"delivery_date\":\"2026-06-03\",\"impressions\":105795,\"clicks\":2880,\"interactions\":5325,\"video_starts\":30495,\"spend_usd\":1185.9,\"ad_id\":\"ad_81\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4374\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-06-04\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03.\"},{\"report_id\":\"outcome-report_4375\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9750,\"reported_on\":\"2026-06-04\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1185.9,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1167\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":160.0},\"ads\":[{\"ad_id\":\"ad_81\",\"deliveries\":[{\"delivery_id\":\"delivery_2079\",\"scope_id\":\"scope_1167\",\"delivery_date\":\"2026-06-24\",\"impressions\":98595,\"clicks\":2415,\"interactions\":3180,\"video_starts\":28650,\"spend_usd\":1255.65,\"ad_id\":\"ad_81\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4373\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2415,\"reported_on\":\"2026-06-25\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-06-18 through 2026-06-24.\"},{\"report_id\":\"outcome-report_4367\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-06-27\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4368\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":315,\"reported_on\":\"2026-06-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4368\",\"count\":315,\"reported_on\":\"2026-06-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2131\",\"numerator\":30,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-06-28\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1255.65,\"qualifying_outcomes\":315,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.99,\"outcomes_per_100usd\":25.09,\"net_value\":null,\"secondary_numerator\":30,\"secondary_denominator\":480,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_82\",\"deliveries\":[{\"delivery_id\":\"delivery_2080\",\"scope_id\":\"scope_1167\",\"delivery_date\":\"2026-06-24\",\"impressions\":97664,\"clicks\":2499,\"interactions\":2951,\"video_starts\":25770,\"spend_usd\":1255.65,\"ad_id\":\"ad_82\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4369\",\"event\":\"first_grocery_cart_started\",\"stage\":\"funnel\",\"count\":945,\"reported_on\":\"2026-06-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4370\",\"event\":\"fulfilled_eligible_first_grocery_order\",\"stage\":\"outcome\",\"count\":255,\"reported_on\":\"2026-06-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4370\",\"count\":255,\"reported_on\":\"2026-06-28\",\"settles_on\":null},\"secondary_re"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_198"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_198"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_2082",
+    "case_id": "case_198"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1454,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2082\",\"scope_id\":\"scope_1166\",\"delivery_date\":\"2026-06-03\",\"impressions\":105795,\"clicks\":2880,\"interactions\":5325,\"video_starts\":30495,\"spend_usd\":1185.9,\"ad_id\":\"ad_81\"}],\"scope\":[{\"scope_id\":\"scope_1166\",\"case_id\":\"case_198\",\"country\":\"US\",\"region\":\"Atlanta\",\"audience\":\"First-time shoppers pricing their weekly grocery basket\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_81\",\"campaign_id\":\"campaign_18\",\"ad_copy\":\"Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Amazon\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4374\",\"delivery_id\":\"delivery_2082\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":240,\"reported_on\":\"2026-06-04\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-05-28 through 2026-06-03.\"},{\"report_id\":\"outcome-report_4375\",\"delivery_id\":\"delivery_2082\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9750,\"reported_on\":\"2026-06-04\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_198",
+    "only_scopes": [
+     "scope_1167"
+    ],
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 642,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":160.0,\"ranked_candidates\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1167\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.99,\"allocated_usd\":160.0},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1167\",\"scope_cap\":160.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.92,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_81\",\"scope_id\":\"scope_1166\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_82\",\"scope_id\":\"scope_1168\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"allocation_usd\":160}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1167",
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_81"
+     }
+    ],
+    "comparisons": [],
+    "creative_recommendations": [],
+    "rationale": "The past campaign report (delivery_2082) does not provide a usable benchmark for this client because it lacks primary outcome data (fulfilled first grocery orders). Within the current eligible Atlanta scope (scope_1167), ad_81 is the clear choice with a cost per order of $3.99, significantly more efficient than ad_82 at $4.92. Both ads maintain well below the 10% substitution rate limit (6.25% and 7.94% respectively), confirming ad_81 is the optimal spend.",
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4368",
+      "detail": "Primary outcome (fulfilled first grocery orders) and secondary metric (substitution rate) for ad_81 in scope_1167."
+     },
+     {
+      "source_id": "outcome-report_4370",
+      "detail": "Primary outcome and secondary metric for ad_82 in scope_1167."
+     },
+     {
+      "detail": "Eligible scope in Atlanta with $160 cap.",
+      "source_id": "scope_1167"
+     },
+     {
+      "source_id": "delivery_2082",
+      "detail": "Reference extract used to review past campaign performance."
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1167",
+      "allocation_usd": 160,
+      "ad_variant_id": "ad_81"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4368",
+      "detail": "Primary outcome (fulfilled first grocery orders) and secondary metric (substitution rate) for ad_81 in scope_1167."
+     },
+     {
+      "source_id": "outcome-report_4370",
+      "detail": "Primary outcome and secondary metric for ad_82 in scope_1167."
+     },
+     {
+      "detail": "Eligible scope in Atlanta with $160 cap.",
+      "source_id": "scope_1167"
+     },
+     {
+      "source_id": "delivery_2082",
+      "detail": "Reference extract used to review past campaign performance."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2082) does not provide a usable benchmark for this client because it lacks primary outcome data (fulfilled first grocery orders). Within the current eligible Atlanta scope (scope_1167), ad_81 is the clear choice with a cost per order of $3.99, significantly more efficient than ad_82 at $4.92. Both ads maintain well below the 10% substitution rate limit (6.25% and 7.94% respectively), confirming ad_81 is the optimal spend."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_198",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"spend_usd\":1255.65,\"qualifying_outcomes\":315,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.99,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1167\"},\"spend_usd\":1255.65,\"qualifying_outcomes\":255,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4368\",\"detail\":\"Primary outcome (fulfilled first grocery orders) and secondary metric (substitution rate) for ad_81 in scope_1167.\"},{\"source_id\":\"outcome-report_4370\",\"detail\":\"Primary outcome and secondary metric for ad_82 in scope_1167.\"},{\"detail\":\"Eligible scope in Atlanta with $160 cap.\",\"source_id\":\"scope_1167\"},{\"source_id\":\"delivery_2082\",\"detail\":\"Reference extract used to review past campaign performance.\"}]",
+  "rationale": "The past campaign report (delivery_2082) does not provide a usable benchmark for this client because it lacks primary outcome data (fulfilled first grocery orders). Within the current eligible Atlanta scope (scope_1167), ad_81 is the clear choice with a cost per order of $3.99, significantly more efficient than ad_82 at $4.92. Both ads maintain well below the 10% substitution rate limit (6.25% and 7.94% respectively), confirming ad_81 is the optimal spend."
+ }
+}

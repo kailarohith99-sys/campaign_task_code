@@ -1,0 +1,260 @@
+{
+ "case_id": "case_72",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_72"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 6190,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_72\",\"campaign_id\":\"campaign_19\",\"question\":\"Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_1984 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\",\"as_of\":\"2026-11-21\",\"decision_deadline\":\"2026-11-24\",\"budget_usd\":120.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_paid_delivered_eligible_app_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:flipkart\",\"text\":\"# Flipkart · Turn a Flipkart app visit into a first order\\n\\n- **Campaign ID** `campaign_19`\\n\\n## What the campaign is about\\n\\nGet eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per completed first app order.\\n- **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click.\\n\\n## Budget\\n\\n- **Total budget** USD 670.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the app offer changes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1097\",\"case_id\":\"case_72\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},{\"scope_id\":\"scope_1098\",\"case_id\":\"case_72\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_171\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"Check delivery for your PIN code before browsing the first-order offer.\\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Flipkart\"},{\"ad_id\":\"ad_172\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"Check delivery for your PIN code before browsing the first-order offer.\\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Learn More\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Flipkart\"},{\"ad_id\":\"ad_189\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"cta\":\"Shop Now\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Flipkart\"},{\"ad_id\":\"ad_190\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"cta\":\"Learn More\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Flipkart\"},{\"ad_id\":\"ad_216\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"cta\":\"Shop Now\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Flipkart\"},{\"ad_id\":\"ad_217\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"cta\":\"Shop Now\",\"media_path\":\""
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_72"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4573,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1097\",\"case_id\":\"case_72\",\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":120.0},\"ads\":[{\"ad_id\":\"ad_85\",\"deliveries\":[{\"delivery_id\":\"delivery_1981\",\"scope_id\":\"scope_1097\",\"delivery_date\":\"2026-11-10\",\"impressions\":134162,\"clicks\":2191,\"interactions\":2898,\"video_starts\":null,\"spend_usd\":768.74,\"ad_id\":\"ad_85\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4162\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":224,\"reported_on\":\"2026-11-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4168\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":2191,\"reported_on\":\"2026-11-11\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-11-04 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4163\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":147,\"reported_on\":\"2026-11-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4163\",\"count\":147,\"reported_on\":\"2026-11-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2047\",\"numerator\":14,\"denominator\":224,\"window_days\":3,\"reported_on\":\"2026-11-15\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.23,\"outcomes_per_100usd\":19.12,\"net_value\":null,\"secondary_numerator\":14,\"secondary_denominator\":224,\"secondary_rate_pct\":6.25,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_86\",\"deliveries\":[{\"delivery_id\":\"delivery_1982\",\"scope_id\":\"scope_1097\",\"delivery_date\":\"2026-11-10\",\"impressions\":101762,\"clicks\":1868,\"interactions\":2516,\"video_starts\":null,\"spend_usd\":768.74,\"ad_id\":\"ad_86\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4164\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":406,\"reported_on\":\"2026-11-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4165\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":119,\"reported_on\":\"2026-11-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4165\",\"count\":119,\"reported_on\":\"2026-11-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2048\",\"numerator\":28,\"denominator\":406,\"window_days\":3,\"reported_on\":\"2026-11-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.46,\"outcomes_per_100usd\":15.48,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":406,\"secondary_rate_pct\":6.9,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1098\",\"case_id\":\"case_72\",\"country\":\"IN\",\"region\":\"Pune\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_86\",\"deliveries\":[{\"delivery_id\":\"delivery_1983\",\"scope_id\":\"scope_1098\",\"delivery_date\":\"2026-10-13\",\"impressions\":116050,\"clicks\":3097,\"interactions\":3850,\"video_starts\":null,\"spend_usd\":905.38,\"ad_id\":\"ad_86\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4166\",\"event\":\"first_app_order_started\",\"stage\":\"funnel\",\"count\":819,\"reported_on\":\"2026-10-16\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4167\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":217,\"reported_on\":\"2026-10-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4167\","
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_72"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_72"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_72",
+    "record_id": "delivery_1984"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1518,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_1984\",\"scope_id\":\"scope_1096\",\"delivery_date\":\"2026-11-10\",\"impressions\":312970,\"clicks\":7098,\"interactions\":7868,\"video_starts\":null,\"spend_usd\":1387.82,\"ad_id\":\"ad_91\"}],\"scope\":[{\"scope_id\":\"scope_1096\",\"case_id\":null,\"country\":\"IN\",\"region\":\"Hyderabad\",\"audience\":\"First-time app shoppers browsing clothes with the welcome offer\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"18+\",\"eligible\":null,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_91\",\"campaign_id\":\"campaign_19\",\"ad_copy\":\"Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\",\"cta\":\"Shop Now\",\"media_path\":\"media/meesho/first-order-offer-953573607005202.jpg\",\"ad_source\":\"peer\",\"brand\":\"Meesho\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4169\",\"delivery_id\":\"delivery_1984\",\"event\":\"engagement_interaction\",\"stage\":\"funnel\",\"count\":7868,\"reported_on\":\"2026-11-11\",\"settles_on\":null,\"measurement_definition\":\"All counted interactions, including clicks and reactions. Reporting window 2026-10-28 through 2026-11-10.\"},{\"report_id\":\"outcome-report_4170\",\"delivery_id\":\"delivery_1984\",\"event\":\"first_paid_delivered_eligible_app_order\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-11-13\",\"settles_on\":null,\"measurement_definition\":\"Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_72",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 570,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":120.0,\"ranked_candidates\":[{\"ad_id\":\"ad_85\",\"scope_id\":\"scope_1097\",\"scope_cap\":120.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.23,\"allocated_usd\":120.0},{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1097\",\"scope_cap\":120.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.46,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_86\",\"scope_id\":\"scope_1098\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Yes, Meesho can set an engagement target: peer delivery_1984 (Meesho ad_91) achieved 7,868 engagement interactions and 154 qualifying orders, establishing a strong benchmark for future creative tests. For client spend, allocate the full $120.00 budget to ad_85 in scope_1097, which delivers the lowest cost per outcome at $5.23 with a 6.25% failure rate (well below the 10.0% limit). Ad_86 is less efficient at $6.46 per outcome. Unallocated budget is $0.00.",
+    "creative_recommendations": [
+     {
+      "source_id": "delivery_1984",
+      "reference": "ad_91 copy: “Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns”",
+      "proposed_change": "Highlight a specific discount percentage and perk icons (e.g. Free Delivery, Cash-on-delivery, Easy returns) in the opening copy similar to Meesho's peer ad style.",
+      "reason": "The peer ad (Meesho ad_91, delivery_1984) generated 7,868 engagement interactions and 154 qualifying orders, showing high engagement appeal that can set a target for future creative tests.",
+      "element": "ad copy / offer headline"
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_1097",
+      "ad_variant_id": "ad_85"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Scope scope_1097 is eligible with max spend USD 120.0.",
+      "source_id": "scope_1097"
+     },
+     {
+      "source_id": "delivery_1981",
+      "detail": "Ad ad_85 performance in scope_1097: spend USD 768.74, 147 qualifying outcomes, cost per outcome $5.23, secondary rate 6.25% (passing <= 10.0% limit)."
+     },
+     {
+      "source_id": "delivery_1982",
+      "detail": "Ad ad_86 performance in scope_1097: spend USD 768.74, 119 qualifying outcomes, cost per outcome $6.46, secondary rate 6.90% (passing)."
+     },
+     {
+      "detail": "Peer delivery reference extract delivery_1984 (Meesho ad_91) reports 7,868 interactions and 154 first paid delivered eligible app orders.",
+      "source_id": "delivery_1984"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_1097",
+      "ad_variant_id": "ad_85"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "delivery_1984",
+      "reference": "ad_91 copy: “Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns”",
+      "proposed_change": "Highlight a specific discount percentage and perk icons (e.g. Free Delivery, Cash-on-delivery, Easy returns) in the opening copy similar to Meesho's peer ad style.",
+      "reason": "The peer ad (Meesho ad_91, delivery_1984) generated 7,868 engagement interactions and 154 qualifying orders, showing high engagement appeal that can set a target for future creative tests.",
+      "element": "ad copy / offer headline"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Scope scope_1097 is eligible with max spend USD 120.0.",
+      "source_id": "scope_1097"
+     },
+     {
+      "source_id": "delivery_1981",
+      "detail": "Ad ad_85 performance in scope_1097: spend USD 768.74, 147 qualifying outcomes, cost per outcome $5.23, secondary rate 6.25% (passing <= 10.0% limit)."
+     },
+     {
+      "source_id": "delivery_1982",
+      "detail": "Ad ad_86 performance in scope_1097: spend USD 768.74, 119 qualifying outcomes, cost per outcome $6.46, secondary rate 6.90% (passing)."
+     },
+     {
+      "detail": "Peer delivery reference extract delivery_1984 (Meesho ad_91) reports 7,868 interactions and 154 first paid delivered eligible app orders.",
+      "source_id": "delivery_1984"
+     }
+    ],
+    "rationale": "Yes, Meesho can set an engagement target: peer delivery_1984 (Meesho ad_91) achieved 7,868 engagement interactions and 154 qualifying orders, establishing a strong benchmark for future creative tests. For client spend, allocate the full $120.00 budget to ad_85 in scope_1097, which delivers the lowest cost per outcome at $5.23 with a 6.25% failure rate (well below the 10.0% limit). Ad_86 is less efficient at $6.46 per outcome. Unallocated budget is $0.00."
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Scope scope_1097 is eligible with max spend USD 120.0.",
+      "source_id": "scope_1097"
+     },
+     {
+      "detail": "Ad ad_85 performance in scope_1097: spend USD 768.74, 147 qualifying outcomes, cost per outcome $5.23, secondary rate 6.25% (passing <= 10.0% limit).",
+      "source_id": "delivery_1981"
+     },
+     {
+      "detail": "Ad ad_86 performance in scope_1097: spend USD\t768.74, 119 qualifying outcomes, cost per outcome $6.46, secondary rate 6.90% (passing).",
+      "source_id": "delivery_1982"
+     },
+     {
+      "detail": "Peer delivery reference extract delivery_1984 (Meesho ad_91) reports 7,868 interactions and 154 first paid delivered eligible app orders.",
+      "source_id": "delivery_1984"
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_1097"
+     }
+    ],
+    "rationale": "Yes, Meesho can set an engagement target: peer delivery_1984 (Meesho ad_91) achieved 7,868 engagement interactions and 154 qualifying orders, establishing a strong benchmark for future creative tests. For client spend, allocate the full $120.00 budget to ad_85 in scope_1097, which delivers the lowest cost per outcome at $5.23 with a 6.25% failure rate (well below the 10.0% limit). Ad_86 is less efficient at $6.46 per outcome. Unallocated budget is $0.00.",
+    "creative_recommendations": [
+     {
+      "reason": "The peer ad (Meesho ad_91, delivery_1984) generated 7,868 engagement interactions and 154 qualifying orders, showing high engagement appeal that can set a target for future creative tests.",
+      "reference": "ad_91 copy: “Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns”",
+      "proposed_change": "Highlight a specific discount percentage and perk icons (e.g. Free Delivery, Cash-on-delivery, Easy returns) in the opening copy similar to Meesho's peer ad style.",
+      "source_id": "delivery_1984",
+      "element": "ad copy / offer headline",
+      "ad_variant_id": null
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_1097"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The peer ad (Meesho ad_91, delivery_1984) generated 7,868 engagement interactions and 154 qualifying orders, showing high engagement appeal that can set a target for future creative tests.",
+      "reference": "ad_91 copy: “Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns”",
+      "proposed_change": "Highlight a specific discount percentage and perk icons (e.g. Free Delivery, Cash-on-delivery, Easy returns) in the opening copy similar to Meesho's peer ad style.",
+      "source_id": "delivery_1984",
+      "element": "ad copy / offer headline",
+      "ad_variant_id": null
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "detail": "Scope scope_1097 is eligible with max spend USD 120.0.",
+      "source_id": "scope_1097"
+     },
+     {
+      "detail": "Ad ad_85 performance in scope_1097: spend USD 768.74, 147 qualifying outcomes, cost per outcome $5.23, secondary rate 6.25% (passing <= 10.0% limit).",
+      "source_id": "delivery_1981"
+     },
+     {
+      "detail": "Ad ad_86 performance in scope_1097: spend USD\t768.74, 119 qualifying outcomes, cost per outcome $6.46, secondary rate 6.90% (passing).",
+      "source_id": "delivery_1982"
+     },
+     {
+      "detail": "Peer delivery reference extract delivery_1984 (Meesho ad_91) reports 7,868 interactions and 154 first paid delivered eligible app orders.",
+      "source_id": "delivery_1984"
+     }
+    ],
+    "rationale": "Yes, Meesho can set an engagement target: peer delivery_1984 (Meesho ad_91) achieved 7,868 engagement interactions and 154 qualifying orders, establishing a strong benchmark for future creative tests. For client spend, allocate the full $120.00 budget to ad_85 in scope_1097, which delivers the lowest cost per outcome at $5.23 with a 6.25% failure rate (well below the 10.0% limit). Ad_86 is less efficient at $6.46 per outcome. Unallocated budget is $0.00."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_72",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.9,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"The peer ad (Meesho ad_91, delivery_1984) generated 7,868 engagement interactions and 154 qualifying orders, showing high engagement appeal that can set a target for future creative tests.\",\"reference\":\"ad_91 copy: “Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns”\",\"proposed_change\":\"Highlight a specific discount percentage and perk icons (e.g. Free Delivery, Cash-on-delivery, Easy returns) in the opening copy similar to Meesho's peer ad style.\",\"source_id\":\"delivery_1984\",\"element\":\"ad copy / offer headline\",\"ad_variant_id\":null}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Scope scope_1097 is eligible with max spend USD 120.0.\",\"source_id\":\"scope_1097\"},{\"detail\":\"Ad ad_85 performance in scope_1097: spend USD 768.74, 147 qualifying outcomes, cost per outcome $5.23, secondary rate 6.25% (passing <= 10.0% limit).\",\"source_id\":\"delivery_1981\"},{\"detail\":\"Ad ad_86 performance in scope_1097: spend USD\\t768.74, 119 qualifying outcomes, cost per outcome $6.46, secondary rate 6.90% (passing).\",\"source_id\":\"delivery_1982\"},{\"detail\":\"Peer delivery reference extract delivery_1984 (Meesho ad_91) reports 7,868 interactions and 154 first paid delivered eligible app orders.\",\"source_id\":\"delivery_1984\"}]",
+  "rationale": "Yes, Meesho can set an engagement target: peer delivery_1984 (Meesho ad_91) achieved 7,868 engagement interactions and 154 qualifying orders, establishing a strong benchmark for future creative tests. For client spend, allocate the full $120.00 budget to ad_85 in scope_1097, which delivers the lowest cost per outcome at $5.23 with a 6.25% failure rate (well below the 10.0% limit). Ad_86 is less efficient at $6.46 per outcome. Unallocated budget is $0.00."
+ }
+}

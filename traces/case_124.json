@@ -1,0 +1,177 @@
+{
+ "case_id": "case_124",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_124"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4381,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_124\",\"campaign_id\":\"campaign_24\",\"question\":\"The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.\",\"as_of\":\"2026-02-04\",\"decision_deadline\":\"2026-02-07\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_first_published_working_project\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"post_publish_verification_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:lovable\",\"text\":\"# Lovable · Get first-time builders to publish a working project\\n\\n- **Campaign ID** `campaign_24`\\n\\n## What the campaign is about\\n\\nHelp first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified first published project.\\n- **Qualifying outcome** One first project published per builder, with the published URL and prescribed workflow verified.\\n\\n## Budget\\n\\n- **Total budget** USD 600.\\n- **Testing allowance** Up to USD 300 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after project checks settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_381\",\"case_id\":\"case_124\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_382\",\"case_id\":\"case_124\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_113\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_114\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_115\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-35s-1553684446562893.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_116\",\"campaign_id\":\"campaign_24\",\"ad_copy\":null,\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_179\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_180\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":\"Learn More\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Lovable\"},{\"ad_id\":\"ad_198\",\"campaign_id\":\"campaign_24\",\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"cta\":null,\"media_"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_124"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4818,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_381\",\"case_id\":\"case_124\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_113\",\"deliveries\":[{\"delivery_id\":\"delivery_893\",\"scope_id\":\"scope_381\",\"delivery_date\":\"2026-01-20\",\"impressions\":31440,\"clicks\":1075,\"interactions\":1210,\"video_starts\":6915,\"spend_usd\":383.05,\"ad_id\":\"ad_113\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1809\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":648,\"reported_on\":\"2026-01-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1813\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":0,\"reported_on\":\"2026-02-04\",\"settles_on\":null,\"measurement_definition\":\"Final unique qualifying outcomes after reconciliation.\"},{\"report_id\":\"outcome-report_1816\",\"event\":\"dashboard_display_count\",\"stage\":\"funnel\",\"count\":0,\"reported_on\":\"2026-02-04\",\"settles_on\":null,\"measurement_definition\":\"Dashboard placeholder. The signed qualifying outcome report controls the decision.\"}],\"primary_report\":{\"report_id\":\"outcome-report_1813\",\"count\":0,\"reported_on\":\"2026-02-04\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_962\",\"numerator\":48,\"denominator\":648,\"window_days\":3,\"reported_on\":\"2026-01-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary_status\":\"confirmed\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":0.0,\"net_value\":null,\"secondary_numerator\":48,\"secondary_denominator\":648,\"secondary_rate_pct\":7.41,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_114\",\"deliveries\":[{\"delivery_id\":\"delivery_894\",\"scope_id\":\"scope_381\",\"delivery_date\":\"2026-01-20\",\"impressions\":28955,\"clicks\":914,\"interactions\":1136,\"video_starts\":6750,\"spend_usd\":454.85,\"ad_id\":\"ad_114\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1810\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":535,\"reported_on\":\"2026-01-25\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1811\",\"event\":\"verified_first_published_working_project\",\"stage\":\"outcome\",\"count\":50,\"reported_on\":\"2026-01-28\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1811\",\"count\":50,\"reported_on\":\"2026-01-28\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_963\",\"numerator\":40,\"denominator\":535,\"window_days\":3,\"reported_on\":\"2026-01-27\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_83\",\"scope_id\":\"scope_381\",\"ad_id\":\"ad_114\",\"max_spend_usd\":72.0,\"remaining_capacity\":null,\"effective_on\":\"2026-02-03\",\"reported_on\":\"2026-02-03\",\"reason\":\"Current approved ceiling for this delivery line.\"},\"summary\":{\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary_status\":\"confirmed\",\"cost_per_outcome\":9.1,\"outcomes_per_100usd\":10.99,\"net_value\":null,\"secondary_numerator\":40,\"secondary_denominator\":535,\"secondary_rate_pct\":7.48,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_382\",\"case_id\":\"case_124\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"New builders who opened the starter project\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_113\",\"deliveries\":[{\"delivery_id\":\"delivery_895\",\"scope_id\":\"scope_382\",\"delivery_date\":\"2026-01-11\",\"impressions\":17571,\"clicks\":431,\"interactions\":684,\"video_starts\":6720,\"spend_usd\":191.55,\"ad_id\":\"ad_113\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1814\",\"event\":\"starter_project_created\",\"stage\":\"funnel\",\"count\":220,\"reported_on\":\"2026-01-16\",\"settles_on\":null,\"measurement_definition\":nu"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_124"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_124"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_124",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 511,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_114\",\"scope_id\":\"scope_381\",\"scope_cap\":145.0,\"ad_limit_usd\":72.0,\"ad_limit_id\":\"ad-limit_83\",\"cost_per_outcome\":9.1,\"allocated_usd\":72.0}],\"rejected\":[{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_381\",\"reason\":\"zero confirmed outcomes\"},{\"ad_id\":\"ad_113\",\"scope_id\":\"scope_382\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}],\"unallocated_budget_usd\":73}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1027,
+   "images": [],
+   "content": "{\"ad_id\":\"ad_113\",\"brand\":\"Lovable\",\"ad_source\":\"campaign\",\"ad_copy\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"duration_s\":15.019,\"media_description\":\"- **0:00 - 0:59**: Scene features a mockup of a group chat (\\\"Damson & Rye crew • 10\\\") with messages discussing shifts. On-screen text: \\\"Still sorting shifts in the group\\\".\\n- **0:59 - 5:59**: Scene shows an AI prompt input box. On-screen text: \\\"Still sorting shifts in the group chat?\\\" and \\\"Create a shared shift schedule with attendance and leave\\\".\\n- **5:59 - 13:14**: Scene demonstrates the software interface (\\\"Damson & Rye Shifts\\\") showing a weekly schedule, attendance check-in, and time-off request approval. On-screen text: \\\"One schedule the whole team can see\\\".\\n- **13:14 - 15:00**: Scene shows the brand outro with a heart icon and text. On-screen text: \\\"Build what you need with Lovable\\\".\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_114"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1024,
+   "images": [],
+   "content": "{\"ad_id\":\"ad_114\",\"brand\":\"Lovable\",\"ad_source\":\"campaign\",\"ad_copy\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"cta\":null,\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"duration_s\":15.019,\"media_description\":\"- **0:00 - 0:59**: Scene features a mockup of a group chat (\\\"Damson & Rye crew • 10\\\") with messages discussing shifts. On-screen text: \\\"Still sorting shifts in the group\\\".\\n- **0:59 - 5:59**: Scene shows an AI prompt input box. On-screen text: \\\"Still sorting shifts in the group chat?\\\" and \\\"Create a shared shift schedule with attendance and leave\\\".\\n- **5:59 - 13:14**: Scene demonstrates the software interface (\\\"Damson & Rye Shifts\\\") showing a weekly schedule, attendance check-in, and time-off request approval. On-screen text: \\\"One schedule the whole team can see\\\".\\n- **13:14 - 15:00**: Scene shows the brand outro with a heart icon and text. On-screen text: \\\"Build what you need with Lovable\\\".\"}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Commit $72.00 to ad_114 in scope_381, capped by its ad limit, yielding a cost of $9.10 per verified published project with a 7.48% secondary failure rate below the 10% limit. Ad_113 has a settled count of zero confirmed outcomes in scope_381, meeting the account note condition to recommend a follow-up creative test. Leave $73.00 unallocated.",
+    "creative_recommendations": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_114",
+      "allocation_usd": 72,
+      "scope_id": "scope_381"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "brief:lovable",
+      "detail": "Campaign brief for Lovable (case_124)"
+     },
+     {
+      "detail": "Scope eligibility and caps for scope_381",
+      "source_id": "case_124"
+     },
+     {
+      "detail": "Performance delivery for ad_114 in scope_381",
+      "source_id": "delivery_894"
+     },
+     {
+      "detail": "Performance delivery for ad_113 in scope_381",
+      "source_id": "delivery_893"
+     },
+     {
+      "source_id": "ad-limit_83",
+      "detail": "Ad limit ad-limit_83 for ad_114 in scope_381"
+     }
+    ],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_114",
+      "allocation_usd": 72,
+      "scope_id": "scope_381"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "brief:lovable",
+      "detail": "Campaign brief for Lovable (case_124)"
+     },
+     {
+      "detail": "Scope eligibility and caps for scope_381",
+      "source_id": "case_124"
+     },
+     {
+      "detail": "Performance delivery for ad_114 in scope_381",
+      "source_id": "delivery_894"
+     },
+     {
+      "detail": "Performance delivery for ad_113 in scope_381",
+      "source_id": "delivery_893"
+     },
+     {
+      "source_id": "ad-limit_83",
+      "detail": "Ad limit ad-limit_83 for ad_114 in scope_381"
+     }
+    ],
+    "rationale": "Commit $72.00 to ad_114 in scope_381, capped by its ad limit, yielding a cost of $9.10 per verified published project with a 7.48% secondary failure rate below the 10% limit. Ad_113 has a settled count of zero confirmed outcomes in scope_381, meeting the account note condition to recommend a follow-up creative test. Leave $73.00 unallocated."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_124",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": 73,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.1,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.48,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"brief:lovable\",\"detail\":\"Campaign brief for Lovable (case_124)\"},{\"detail\":\"Scope eligibility and caps for scope_381\",\"source_id\":\"case_124\"},{\"detail\":\"Performance delivery for ad_114 in scope_381\",\"source_id\":\"delivery_894\"},{\"detail\":\"Performance delivery for ad_113 in scope_381\",\"source_id\":\"delivery_893\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Ad limit ad-limit_83 for ad_114 in scope_381\"}]",
+  "rationale": "Commit $72.00 to ad_114 in scope_381, capped by its ad limit, yielding a cost of $9.10 per verified published project with a 7.48% secondary failure rate below the 10% limit. Ad_113 has a settled count of zero confirmed outcomes in scope_381, meeting the account note condition to recommend a follow-up creative test. Leave $73.00 unallocated."
+ }
+}

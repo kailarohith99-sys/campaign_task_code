@@ -1,0 +1,148 @@
+{
+ "case_id": "case_173",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_173"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3820,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_173\",\"campaign_id\":\"campaign_15\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.\",\"as_of\":\"2026-12-19\",\"decision_deadline\":\"2026-12-22\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_featured_multipack_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"stock_related_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:red-bull\",\"text\":\"# Red Bull · Get Red Bull into the festive shop\\n\\n- **Campaign ID** `campaign_15`\\n\\n## What the campaign is about\\n\\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified multipack order.\\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\\n\\n## Budget\\n\\n- **Total budget** USD 720.\\n- **Testing allowance** Up to USD 360 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_735\",\"case_id\":\"case_173\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Holiday hosts checking Red Bull multipack availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_736\",\"case_id\":\"case_173\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Holiday hosts checking Red Bull multipack availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-GB\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_737\",\"case_id\":\"case_173\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Holiday hosts checking Red Bull multipack availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_166\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Check participating retailers for the featured multipack before the holidays.\\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_67\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_68\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_69\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_70\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_173"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 8289,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_735\",\"case_id\":\"case_173\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Holiday hosts checking Red Bull multipack availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"25-44\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_67\",\"deliveries\":[{\"delivery_id\":\"delivery_1434\",\"scope_id\":\"scope_735\",\"delivery_date\":\"2026-12-03\",\"impressions\":102489,\"clicks\":4091,\"interactions\":5122,\"video_starts\":31220,\"spend_usd\":929.6,\"ad_id\":\"ad_67\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3018\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":1309,\"reported_on\":\"2026-12-04\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3019\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":170,\"reported_on\":\"2026-12-08\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3019\",\"count\":170,\"reported_on\":\"2026-12-08\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1503\",\"numerator\":70,\"denominator\":1309,\"window_days\":3,\"reported_on\":\"2026-12-07\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":929.6,\"qualifying_outcomes\":170,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.47,\"outcomes_per_100usd\":18.29,\"net_value\":null,\"secondary_numerator\":70,\"secondary_denominator\":1309,\"secondary_rate_pct\":5.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_68\",\"deliveries\":[{\"delivery_id\":\"delivery_1435\",\"scope_id\":\"scope_735\",\"delivery_date\":\"2026-12-03\",\"impressions\":66632,\"clicks\":2054,\"interactions\":2884,\"video_starts\":20290,\"spend_usd\":929.6,\"ad_id\":\"ad_68\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3020\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":750,\"reported_on\":\"2026-12-04\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3021\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":90,\"reported_on\":\"2026-12-08\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3021\",\"count\":90,\"reported_on\":\"2026-12-08\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1504\",\"numerator\":40,\"denominator\":750,\"window_days\":3,\"reported_on\":\"2026-12-06\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":929.6,\"qualifying_outcomes\":90,\"primary_status\":\"confirmed\",\"cost_per_outcome\":10.33,\"outcomes_per_100usd\":9.68,\"net_value\":null,\"secondary_numerator\":40,\"secondary_denominator\":750,\"secondary_rate_pct\":5.33,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_736\",\"case_id\":\"case_173\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Holiday hosts checking Red Bull multipack availability\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-GB\",\"age_band\":\"25-44\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_67\",\"deliveries\":[{\"delivery_id\":\"delivery_1436\",\"scope_id\":\"scope_736\",\"delivery_date\":\"2026-12-03\",\"impressions\":68799,\"clicks\":1983,\"interactions\":2675,\"video_starts\":11330,\"spend_usd\":929.6,\"ad_id\":\"ad_67\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_3022\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":612,\"reported_on\":\"2026-12-05\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_3023\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-12-08\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_3023\",\"count\":80,\"reported_on\":\"2026-12-08\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1505\",\"numerator\":34,\"denominator\":612,\"window_days\":3,\"reported_on\":\"2026-12-08\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_173"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_173"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "only_scopes": [
+     "scope_736"
+    ],
+    "case_id": "case_173",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 780,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_736\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.43,\"allocated_usd\":145.0},{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_736\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":11.62,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_735\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_735\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_737\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_737\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_173",
+      "detail": "Eligibility: scope_736 is the only eligible scope in Greater London/desktop with a $145 cap."
+     },
+     {
+      "source_id": "outcome-report_3025",
+      "detail": "Performance: ad_68 in scope_736 achieved a cost per fulfilled multipack order of $4.43, with a 5.38% stock-related cancellation rate."
+     },
+     {
+      "detail": "Performance: ad_67 in scope_736 had a cost per outcome of $11.62 and a 5.56% cancellation rate.",
+      "source_id": "outcome-report_3023"
+     },
+     {
+      "detail": "Secondary metrics: both ads met the 8% stock-related cancellation rate limit.",
+      "source_id": "secondary-report_1506"
+     }
+    ],
+    "rationale": "Ad 68 is the most efficient choice in the eligible scope_736, delivering fulfilled orders at $4.43 compared to $11.62 for ad 67. Both ads are well within the 8% stock-related cancellation rate limit (5.38% for ad 68 vs 5.56% for ad 67). Allocating the full $145 budget to ad 68 maximizes qualified deliveries for featured multipack orders.",
+    "creative_recommendations": [],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_68",
+      "allocation_usd": 145,
+      "scope_id": "scope_736"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_68",
+      "allocation_usd": 145,
+      "scope_id": "scope_736"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_173",
+      "detail": "Eligibility: scope_736 is the only eligible scope in Greater London/desktop with a $145 cap."
+     },
+     {
+      "source_id": "outcome-report_3025",
+      "detail": "Performance: ad_68 in scope_736 achieved a cost per fulfilled multipack order of $4.43, with a 5.38% stock-related cancellation rate."
+     },
+     {
+      "detail": "Performance: ad_67 in scope_736 had a cost per outcome of $11.62 and a 5.56% cancellation rate.",
+      "source_id": "outcome-report_3023"
+     },
+     {
+      "detail": "Secondary metrics: both ads met the 8% stock-related cancellation rate limit.",
+      "source_id": "secondary-report_1506"
+     }
+    ],
+    "rationale": "Ad 68 is the most efficient choice in the eligible scope_736, delivering fulfilled orders at $4.43 compared to $11.62 for ad 67. Both ads are well within the 8% stock-related cancellation rate limit (5.38% for ad 68 vs 5.56% for ad 67). Allocating the full $145 budget to ad 68 maximizes qualified deliveries for featured multipack orders."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_173",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_736\"},\"spend_usd\":929.6,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"spend_usd\":929.6,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.43,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.38,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_173\",\"detail\":\"Eligibility: scope_736 is the only eligible scope in Greater London/desktop with a $145 cap.\"},{\"source_id\":\"outcome-report_3025\",\"detail\":\"Performance: ad_68 in scope_736 achieved a cost per fulfilled multipack order of $4.43, with a 5.38% stock-related cancellation rate.\"},{\"detail\":\"Performance: ad_67 in scope_736 had a cost per outcome of $11.62 and a 5.56% cancellation rate.\",\"source_id\":\"outcome-report_3023\"},{\"detail\":\"Secondary metrics: both ads met the 8% stock-related cancellation rate limit.\",\"source_id\":\"secondary-report_1506\"}]",
+  "rationale": "Ad 68 is the most efficient choice in the eligible scope_736, delivering fulfilled orders at $4.43 compared to $11.62 for ad 67. Both ads are well within the 8% stock-related cancellation rate limit (5.38% for ad 68 vs 5.56% for ad 67). Allocating the full $145 budget to ad 68 maximizes qualified deliveries for featured multipack orders."
+ }
+}

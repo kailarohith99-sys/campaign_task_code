@@ -1,0 +1,314 @@
+{
+ "case_id": "case_128",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_128"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4494,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_128\",\"campaign_id\":\"campaign_02\",\"question\":\"Review the A/B report for net fulfilled featured Apple units. Can the team apply the proposed creative edit in Twin Cities before the next flight? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"as_of\":\"2026-12-19\",\"decision_deadline\":\"2026-12-22\",\"budget_usd\":125.0,\"objective\":\"max_confirmed_outcomes\",\"success_event\":\"net_fulfilled_featured_apple_unit\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":6.0},\"brief\":{\"source_id\":\"brief:target\",\"text\":\"# Target · Sell more Apple gifts\\n\\n- **Campaign ID** `campaign_02`\\n\\n## What the campaign is about\\n\\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\\n\\n## Success criteria\\n\\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\\n\\n## Budget\\n\\n- **Total budget** USD 650.\\n- **Testing allowance** Up to USD 320 of the total.\\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\\n\"},\"scopes\":[{\"scope_id\":\"scope_133\",\"case_id\":\"case_128\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Holiday shoppers browsing Apple gifts at Target\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_134\",\"case_id\":\"case_128\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Holiday shoppers browsing Apple gifts at Target\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_06\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.\",\"cta\":\"Shop Now\",\"media_path\":\"media/target/apple-holiday-assortment-1332346628909092.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Target\"},{\"ad_id\":\"ad_07\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"Shop the latest at Target. Apple AirPods Max - Blue\",\"cta\":\"Shop Now\",\"media_path\":\"media/target/airpods-max-product-still-1136690552479592.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Target\"},{\"ad_id\":\"ad_08\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.\",\"cta\":\"Shop Now\",\"media_path\":\"media/target/apple-holiday-assortment-1332346628909092.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Target\"},{\"ad_id\":\"ad_09\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media_path\":\"media/target/apple-watch-series-12-1413050974101019.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Target\"},{\"ad_id\":\"ad_10\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"cta\":\"Shop Now\",\"media_path\":\"media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg\",\"ad_source\":\"peer\",\"brand\":\"Best Buy\"},{\"ad_id\":\"ad_11\",\"campaign_id\":\"campaign_02\",\"ad_copy\":\"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"cta\":\"Shop Now\",\"media_path\":\"media/target/"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_128"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4291,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_133\",\"case_id\":\"case_128\",\"country\":\"US\",\"region\":\"Twin Cities\",\"audience\":\"Holiday shoppers browsing Apple gifts at Target\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_09\",\"deliveries\":[{\"delivery_id\":\"delivery_532\",\"scope_id\":\"scope_133\",\"delivery_date\":\"2026-12-05\",\"impressions\":50095,\"clicks\":1838,\"interactions\":2412,\"video_starts\":null,\"spend_usd\":814.87,\"ad_id\":\"ad_09\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1119\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":731,\"reported_on\":\"2026-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1120\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-12-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1120\",\"count\":91,\"reported_on\":\"2026-12-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_621\",\"numerator\":35,\"denominator\":637,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.95,\"outcomes_per_100usd\":11.17,\"net_value\":null,\"secondary_numerator\":35,\"secondary_denominator\":637,\"secondary_rate_pct\":5.49,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_145\",\"deliveries\":[{\"delivery_id\":\"delivery_533\",\"scope_id\":\"scope_133\",\"delivery_date\":\"2026-12-05\",\"impressions\":50095,\"clicks\":2129,\"interactions\":2630,\"video_starts\":null,\"spend_usd\":814.87,\"ad_id\":\"ad_145\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1121\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":953,\"reported_on\":\"2026-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1122\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-12-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1122\",\"count\":154,\"reported_on\":\"2026-12-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_622\",\"numerator\":null,\"denominator\":784,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":\"2026-12-23\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.29,\"outcomes_per_100usd\":18.9,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_134\",\"case_id\":\"case_128\",\"country\":\"US\",\"region\":\"Chicago\",\"audience\":\"Holiday shoppers browsing Apple gifts at Target\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"35-54\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_11\",\"deliveries\":[{\"delivery_id\":\"delivery_534\",\"scope_id\":\"scope_134\",\"delivery_date\":\"2026-12-05\",\"impressions\":53901,\"clicks\":2510,\"interactions\":3020,\"video_starts\":null,\"spend_usd\":692.65,\"ad_id\":\"ad_11\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1123\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":1111,\"reported_on\":\"2026-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1124\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":189,\"reported_on\":\"2026-12-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1124\",\"count\":189,\"reported_on\":\"2026-12-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_624\",\"numerator\":42,\"denominator\":868,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spe"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_128"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 3977,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_128\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Arm A drew its control group at random from “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.\",\"changed_element\":\"This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-05.\",\"reported_on\":\"2026-12-17\",\"deliveries\":[{\"ad_id\":\"ad_09\",\"deliveries\":[{\"delivery_id\":\"delivery_532\",\"scope_id\":\"scope_133\",\"delivery_date\":\"2026-12-05\",\"impressions\":50095,\"clicks\":1838,\"interactions\":2412,\"video_starts\":null,\"spend_usd\":814.87,\"ad_id\":\"ad_09\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1119\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":731,\"reported_on\":\"2026-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1120\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":91,\"reported_on\":\"2026-12-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1120\",\"count\":91,\"reported_on\":\"2026-12-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_621\",\"numerator\":35,\"denominator\":637,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary_status\":\"confirmed\",\"cost_per_outcome\":8.95,\"outcomes_per_100usd\":11.17,\"net_value\":null,\"secondary_numerator\":35,\"secondary_denominator\":637,\"secondary_rate_pct\":5.49,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_133\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Arm B received a randomized share of “Holiday shoppers browsing Apple gifts at Target”. Target ran this ad in Twin Cities on 2026-12-05.\",\"changed_element\":\"This is the Target treatment in Twin Cities. The caption opens with “Check holiday pickup availability for this Apple Watch before you order.” The button reads “Shop Now”. Added an opening line to the existing ad copy.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target treatment ran on Facebook feed in Twin Cities on 2026-12-05.\",\"reported_on\":\"2026-12-17\",\"deliveries\":[{\"ad_id\":\"ad_145\",\"deliveries\":[{\"delivery_id\":\"delivery_533\",\"scope_id\":\"scope_133\",\"delivery_date\":\"2026-12-05\",\"impressions\":50095,\"clicks\":2129,\"interactions\":2630,\"video_starts\":null,\"spend_usd\":814.87,\"ad_id\":\"ad_145\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1121\",\"event\":\"featured_units_ordered\",\"stage\":\"funnel\",\"count\":953,\"reported_on\":\"2026-12-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1122\",\"event\":\"net_fulfilled_featured_apple_unit\",\"stage\":\"outcome\",\"count\":154,\"reported_on\":\"2026-12-13\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1122\",\"count\":154,\"reported_on\":\"2026-12-13\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_622\",\"numerator\":null,\"denominator\":784,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":\"2026-12-23\"},\"secondary_publishes_after_as_of\":true}],\"ad_limit\":null,\"summary\":{\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.29,\"outcomes_per_100usd\":18.9,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":0,\"secondary_rate_pct\":null,\"secondary_status\":\"pending\",\"meets_limit\":null},\"scope_id\":\"scope_133\"}]}]}]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_128"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_128",
+    "objective": "max_confirmed_outcomes"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 505,
+   "images": [],
+   "content": "{\"objective\":\"max_confirmed_outcomes\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_09\",\"scope_id\":\"scope_133\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"outcomes_per_100usd\":11.17,\"allocated_usd\":125.0}],\"rejected\":[{\"ad_id\":\"ad_145\",\"scope_id\":\"scope_133\",\"reason\":\"secondary pending\"},{\"ad_id\":\"ad_11\",\"scope_id\":\"scope_134\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "secondary-report_622",
+    "case_id": "case_128"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 221,
+   "images": [],
+   "content": "{\"records\":[{\"report_id\":\"secondary-report_622\",\"delivery_id\":\"delivery_533\",\"metric\":\"late_gift_fulfillment_rate\",\"numerator\":null,\"denominator\":784,\"window_days\":3,\"reported_on\":\"2026-12-18\",\"settles_on\":\"2026-12-23\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "finding": "Arm A (ad_09 control) delivered 91 confirmed net fulfilled units at $8.95 cost per outcome with a confirmed 5.49% late fulfillment rate meeting the 6.0% limit. Arm B (ad_145 treatment with pickup availability copy) achieved 154 confirmed units at $5.29 per outcome, but its secondary late fulfillment rate report is pending and settles on 2026-12-23 (after the 2026-12-22 decision deadline).",
+      "status": "analyzed",
+      "varied": [
+       "added opening line: 'Check holiday pickup availability for this Apple Watch before you order.'"
+      ],
+      "comparison_id": "ab-test_128",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "creative_recommendations": [],
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_133"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Although ad_145 generated 154 confirmed net fulfilled units at $5.29 per outcome compared to ad_09's 91 units at $8.95, its secondary late fulfillment rate report is pending and does not settle until December 23, 2026—past the December 22 decision deadline. Therefore, rollout budget is allocated exclusively to the control ad (ad_09) in Twin Cities, which meets the 6.0% secondary limit with a confirmed 5.49% rate.",
+    "evidence_refs": [
+     {
+      "source_id": "case_128",
+      "detail": "Campaign case_128 context and scope definitions"
+     },
+     {
+      "detail": "Twin Cities scope_133 delivery and performance summary for ad_09 and ad_145",
+      "source_id": "scope_133"
+     },
+     {
+      "detail": "A/B test report ab-test_128 comparing ad_09 and ad_145",
+      "source_id": "ab-test_128"
+     },
+     {
+      "detail": "Secondary report secondary-report_621 for ad_09 confirming 5.49% late fulfillment rate",
+      "source_id": "secondary-report_621"
+     },
+     {
+      "detail": "Secondary report secondary-report_622 for ad_145 showing pending status settling on 2026-12-23",
+      "source_id": "secondary-report_622"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_133"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "finding": "Arm A (ad_09 control) delivered 91 confirmed net fulfilled units at $8.95 cost per outcome with a confirmed 5.49% late fulfillment rate meeting the 6.0% limit. Arm B (ad_145 treatment with pickup availability copy) achieved 154 confirmed units at $5.29 per outcome, but its secondary late fulfillment rate report is pending and settles on 2026-12-23 (after the 2026-12-22 decision deadline).",
+      "status": "analyzed",
+      "varied": [
+       "added opening line: 'Check holiday pickup availability for this Apple Watch before you order.'"
+      ],
+      "comparison_id": "ab-test_128",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_128",
+      "detail": "Campaign case_128 context and scope definitions"
+     },
+     {
+      "detail": "Twin Cities scope_133 delivery and performance summary for ad_09 and ad_145",
+      "source_id": "scope_133"
+     },
+     {
+      "detail": "A/B test report ab-test_128 comparing ad_09 and ad_145",
+      "source_id": "ab-test_128"
+     },
+     {
+      "detail": "Secondary report secondary-report_621 for ad_09 confirming 5.49% late fulfillment rate",
+      "source_id": "secondary-report_621"
+     },
+     {
+      "detail": "Secondary report secondary-report_622 for ad_145 showing pending status settling on 2026-12-23",
+      "source_id": "secondary-report_622"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Although ad_145 generated 154 confirmed net fulfilled units at $5.29 per outcome compared to ad_09's 91 units at $8.95, its secondary late fulfillment rate report is pending and does not settle until December 23, 2026—past the December 22 decision deadline. Therefore, rollout budget is allocated exclusively to the control ad (ad_09) in Twin Cities, which meets the 6.0% secondary limit with a confirmed 5.49% rate."
+   },
+   "validator_errors": [
+    "comparison held_fixed must be a list of strings"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [],
+    "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Although ad_145 generated 154 confirmed net fulfilled units at $5.29 per outcome compared to ad_09's 91 units at $8.95, its secondary late fulfillment rate report is pending and does not settle until December 23, 2026—past the December 22 decision deadline. Therefore, rollout budget is allocated exclusively to the control ad (ad_09) in Twin Cities, which meets the 6.0% secondary limit with a confirmed 5.49% rate.",
+    "comparisons": [
+     {
+      "finding": "Arm A (ad_09 control) delivered 91 confirmed net fulfilled units at $8.95 cost per outcome with a confirmed 5.49% late fulfillment rate meeting the 6.0% limit. Arm B (ad_145 treatment with pickup availability copy) achieved 154 confirmed units at $5.29 per outcome, but its secondary late fulfillment rate report is pending and settles on 2026-12-23 (after the 2026-12-22 decision deadline).",
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "varied": [
+       "added opening line: 'Check holiday pickup availability for this Apple Watch before you order.'"
+      ],
+      "comparison_id": "ab-test_128",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_133",
+      "allocation_usd": 125
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_128",
+      "detail": "Campaign case_128 context and scope definitions"
+     },
+     {
+      "source_id": "scope_133",
+      "detail": "Twin Cities scope_133 delivery and performance summary for ad_09 and ad_145"
+     },
+     {
+      "source_id": "ab-test_128",
+      "detail": "A/B test report ab-test_128 comparing ad_09 and ad_145"
+     },
+     {
+      "detail": "Secondary report secondary-report_621 for ad_09 confirming 5.49% late fulfillment rate",
+      "source_id": "secondary-report_621"
+     },
+     {
+      "detail": "Secondary report secondary-report_622 for ad_145 showing pending status settling on 2026-12-23",
+      "source_id": "secondary-report_622"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_133",
+      "allocation_usd": 125
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "finding": "Arm A (ad_09 control) delivered 91 confirmed net fulfilled units at $8.95 cost per outcome with a confirmed 5.49% late fulfillment rate meeting the 6.0% limit. Arm B (ad_145 treatment with pickup availability copy) achieved 154 confirmed units at $5.29 per outcome, but its secondary late fulfillment rate report is pending and settles on 2026-12-23 (after the 2026-12-22 decision deadline).",
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "varied": [
+       "added opening line: 'Check holiday pickup availability for this Apple Watch before you order.'"
+      ],
+      "comparison_id": "ab-test_128",
+      "status": "analyzed",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_128",
+      "detail": "Campaign case_128 context and scope definitions"
+     },
+     {
+      "source_id": "scope_133",
+      "detail": "Twin Cities scope_133 delivery and performance summary for ad_09 and ad_145"
+     },
+     {
+      "source_id": "ab-test_128",
+      "detail": "A/B test report ab-test_128 comparing ad_09 and ad_145"
+     },
+     {
+      "detail": "Secondary report secondary-report_621 for ad_09 confirming 5.49% late fulfillment rate",
+      "source_id": "secondary-report_621"
+     },
+     {
+      "detail": "Secondary report secondary-report_622 for ad_145 showing pending status settling on 2026-12-23",
+      "source_id": "secondary-report_622"
+     }
+    ],
+    "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Although ad_145 generated 154 confirmed net fulfilled units at $5.29 per outcome compared to ad_09's 91 units at $8.95, its secondary late fulfillment rate report is pending and does not settle until December 23, 2026—past the December 22 decision deadline. Therefore, rollout budget is allocated exclusively to the control ad (ad_09) in Twin Cities, which meets the 6.0% secondary limit with a confirmed 5.49% rate."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_128",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"confirmed_outcomes\",\"unit\":\"count\",\"value\":91,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"confirmed_outcomes\",\"unit\":\"count\",\"value\":154,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"finding\":\"Arm A (ad_09 control) delivered 91 confirmed net fulfilled units at $8.95 cost per outcome with a confirmed 5.49% late fulfillment rate meeting the 6.0% limit. Arm B (ad_145 treatment with pickup availability copy) achieved 154 confirmed units at $5.29 per outcome, but its secondary late fulfillment rate report is pending and settles on 2026-12-23 (after the 2026-12-22 decision deadline).\",\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"varied\":[\"added opening line: 'Check holiday pickup availability for this Apple Watch before you order.'\"],\"comparison_id\":\"ab-test_128\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_128\",\"detail\":\"Campaign case_128 context and scope definitions\"},{\"source_id\":\"scope_133\",\"detail\":\"Twin Cities scope_133 delivery and performance summary for ad_09 and ad_145\"},{\"source_id\":\"ab-test_128\",\"detail\":\"A/B test report ab-test_128 comparing ad_09 and ad_145\"},{\"detail\":\"Secondary report secondary-report_621 for ad_09 confirming 5.49% late fulfillment rate\",\"source_id\":\"secondary-report_621\"},{\"detail\":\"Secondary report secondary-report_622 for ad_145 showing pending status settling on 2026-12-23\",\"source_id\":\"secondary-report_622\"}]",
+  "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Although ad_145 generated 154 confirmed net fulfilled units at $5.29 per outcome compared to ad_09's 91 units at $8.95, its secondary late fulfillment rate report is pending and does not settle until December 23, 2026—past the December 22 decision deadline. Therefore, rollout budget is allocated exclusively to the control ad (ad_09) in Twin Cities, which meets the 6.0% secondary limit with a confirmed 5.49% rate."
+ }
+}

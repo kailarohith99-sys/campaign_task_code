@@ -1,0 +1,423 @@
+{
+ "case_id": "case_123",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_123"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4860,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_123\",\"campaign_id\":\"campaign_22\",\"question\":\"The account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-25\",\"decision_deadline\":\"2026-07-27\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:chagee\",\"text\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\"},\"scopes\":[{\"scope_id\":\"scope_217\",\"case_id\":\"case_123\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_218\",\"case_id\":\"case_123\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_101\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_102\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_103\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_104\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_105\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media_path\":\"media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg\",\"ad_source\":\"peer\",\"brand\":\"Gong cha Vietnam\"},{\"ad_id\":\"ad_106\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\",\"cta\":\"Learn More\",\"media_path\":\"media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\\nmedia/chagee/tir"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_123"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4362,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_217\",\"case_id\":\"case_123\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":135.0},\"ads\":[{\"ad_id\":\"ad_102\",\"deliveries\":[{\"delivery_id\":\"delivery_660\",\"scope_id\":\"scope_217\",\"delivery_date\":\"2026-07-12\",\"impressions\":39277,\"clicks\":1470,\"interactions\":1968,\"video_starts\":null,\"spend_usd\":606.06,\"ad_id\":\"ad_102\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1375\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":459,\"reported_on\":\"2026-07-13\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1376\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-07-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1376\",\"count\":78,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_755\",\"numerator\":28,\"denominator\":424,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.77,\"outcomes_per_100usd\":12.87,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":424,\"secondary_rate_pct\":6.6,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_176\",\"deliveries\":[{\"delivery_id\":\"delivery_661\",\"scope_id\":\"scope_217\",\"delivery_date\":\"2026-07-12\",\"impressions\":39277,\"clicks\":1566,\"interactions\":1964,\"video_starts\":null,\"spend_usd\":606.06,\"ad_id\":\"ad_176\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1377\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1378\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-07-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1378\",\"count\":162,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_756\",\"numerator\":36,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.74,\"outcomes_per_100usd\":26.73,\"net_value\":null,\"secondary_numerator\":36,\"secondary_denominator\":480,\"secondary_rate_pct\":7.5,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_218\",\"case_id\":\"case_123\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Customers near participating shops browsing tiramisu tea\",\"platform\":\"Instagram\",\"channel\":\"instagram_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_101\",\"deliveries\":[{\"delivery_id\":\"delivery_662\",\"scope_id\":\"scope_218\",\"delivery_date\":\"2026-07-12\",\"impressions\":41523,\"clicks\":1884,\"interactions\":2374,\"video_starts\":null,\"spend_usd\":515.16,\"ad_id\":\"ad_101\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1379\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":629,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1380\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":192,\"reported_on\":\"2026-07-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1380\",\"count\":192,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_757\",\"numerator\":42,\"denominator\":606,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"settles_on\":null},\"s"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_123"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 4104,
+   "images": [],
+   "content": "[{\"comparison_id\":\"ab-test_123\",\"completed_by_as_of\":true,\"arms\":[{\"arm_id\":\"arm_01\",\"assignment_method\":\"Arm A drew its control group at random from “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.\",\"changed_element\":\"This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.\",\"reported_on\":\"2026-07-21\",\"deliveries\":[{\"ad_id\":\"ad_102\",\"deliveries\":[{\"delivery_id\":\"delivery_660\",\"scope_id\":\"scope_217\",\"delivery_date\":\"2026-07-12\",\"impressions\":39277,\"clicks\":1470,\"interactions\":1968,\"video_starts\":null,\"spend_usd\":606.06,\"ad_id\":\"ad_102\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1375\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":459,\"reported_on\":\"2026-07-13\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1376\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":78,\"reported_on\":\"2026-07-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1376\",\"count\":78,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_755\",\"numerator\":28,\"denominator\":424,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.77,\"outcomes_per_100usd\":12.87,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":424,\"secondary_rate_pct\":6.6,\"secondary_status\":\"confirmed\",\"meets_limit\":true},\"scope_id\":\"scope_217\"}]},{\"arm_id\":\"arm_02\",\"assignment_method\":\"Arm B received a randomized share of “Customers near participating shops browsing tiramisu tea”. CHAGEE ran this ad in Los Angeles on 2026-07-12.\",\"changed_element\":\"This is the CHAGEE treatment in Los Angeles. The caption opens with “Picking up one tiramisu tea? Check which drinks your shop has available.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE treatment ran on Instagram feed in Los Angeles on 2026-07-12.\",\"reported_on\":\"2026-07-21\",\"deliveries\":[{\"ad_id\":\"ad_176\",\"deliveries\":[{\"delivery_id\":\"delivery_661\",\"scope_id\":\"scope_217\",\"delivery_date\":\"2026-07-12\",\"impressions\":39277,\"clicks\":1566,\"interactions\":1964,\"video_starts\":null,\"spend_usd\":606.06,\"ad_id\":\"ad_176\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1377\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":480,\"reported_on\":\"2026-07-14\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1378\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":162,\"reported_on\":\"2026-07-15\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1378\",\"count\":162,\"reported_on\":\"2026-07-15\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_756\",\"numerator\":36,\"denominator\":480,\"window_days\":3,\"reported_on\":\"2026-07-22\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.74,\"outcomes_per_100usd\":26.73,\"net_value\":null,\"secondary_numerator\":36,\"secondary_denominator\":480,"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_123"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_102"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1283,
+   "images": [
+    "ad_102 image"
+   ],
+   "content": "{\"ad_id\":\"ad_102\",\"brand\":\"CHAGEE\",\"ad_source\":\"campaign\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"duration_s\":null,\"media_description\":\"This is a still ad creative for CHAGEE featuring the \\\"tearamisu Da Hong Pao Milk tea with Cap.\\\"\\n\\n**Subject & Product Presentation:**\\n*   A stylized polaroid photo featuring a tall, light-brown beverage cup labeled \\\"CHAGEE\\\" with a flat, dark brown, textured cap resembling cocoa powder or tiramisu dust.\\n*   A smaller, overlapping polaroid photo showing a close-up swirl of amber-colored liquid (\\\"Da Hong Pao tea\\\").\\n\\n**Background:**\\n*   A textured light grey/off-white paper background.\\n\\n**On-Screen Text (quoted exactly):**\\n*   Top center logo: **CHAGEE** (with an icon of a traditional Chinese opera figure).\\n*   Handwritten text annotations with arrows:\\n    *   Top left: `layered, creamy, indulgent`\\n    *   Right: `silky cap & cocoa dusting`\\n    *   Bottom left of main photo: `tiramisu Base`\\n    *   Bottom right of second photo: `Da Hong Pao tea`\\n*   Main title at bottom: `tearamisu Da Hong Pao Milk tea with Cap`\\n\\n**Offers or Badges:**\\n*   None visible.\"}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_176"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1365,
+   "images": [
+    "ad_176 image"
+   ],
+   "content": "{\"ad_id\":\"ad_176\",\"brand\":\"CHAGEE\",\"ad_source\":\"campaign\",\"ad_copy\":\"Picking up one tiramisu tea? Check which drinks your shop has available.\\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":\"Learn More\",\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"duration_s\":null,\"media_description\":\"This is a still ad creative for CHAGEE featuring the \\\"tearamisu Da Hong Pao Milk tea with Cap.\\\"\\n\\n**Subject & Product Presentation:**\\n*   A stylized polaroid photo featuring a tall, light-brown beverage cup labeled \\\"CHAGEE\\\" with a flat, dark brown, textured cap resembling cocoa powder or tiramisu dust.\\n*   A smaller, overlapping polaroid photo showing a close-up swirl of amber-colored liquid (\\\"Da Hong Pao tea\\\").\\n\\n**Background:**\\n*   A textured light grey/off-white paper background.\\n\\n**On-Screen Text (quoted exactly):**\\n*   Top center logo: **CHAGEE** (with an icon of a traditional Chinese opera figure).\\n*   Handwritten text annotations with arrows:\\n    *   Top left: `layered, creamy, indulgent`\\n    *   Right: `silky cap & cocoa dusting`\\n    *   Bottom left of main photo: `tiramisu Base`\\n    *   Bottom right of second photo: `Da Hong Pao tea`\\n*   Main title at bottom: `tearamisu Da Hong Pao Milk tea with Cap`\\n\\n**Offers or Badges:**\\n*   None visible.\"}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_123"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 570,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":135.0,\"ranked_candidates\":[{\"ad_id\":\"ad_176\",\"scope_id\":\"scope_217\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.74,\"allocated_usd\":135.0},{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_217\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.77,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_218\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "value_per_outcome_by_ad": {},
+    "comparisons": [
+     {
+      "varied": [
+       "opening caption line and CTA button („Learn More”)"
+      ],
+      "held_fixed": [
+       "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_123",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm B (ad_176), featuring the caption opening “Picking up one tiramisu tea? Check which drinks your shop has available.” and “Learn More” CTA button, achieved a cost per fulfilled paid featured-tiramisu drink order of $3.74 (162 orders for $606.06 spend) with a 7.50% paid pickup cancellation rate, compared to Arm A (ad_102) at $7.77 per order (78 orders for $606.06 spend) with a 6.60% cancellation rate. Both met the <=8.0% secondary limit."
+     }
+    ],
+    "allocations": [
+     {
+      "scope_id": "scope_217",
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_176"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The A/B test in Los Angeles demonstrated that these edits more than halved the cost per fulfilled paid featured-tiramisu drink order (from $7.77 to $3.74) while keeping the cancellation rate (7.50%) safely below the 8.0% limit.",
+      "reference": "ab-test_123",
+      "proposed_change": "Add the opening line „Picking up one tiramisu tea? Check which drinks your shop has available.” and set the CTA button to „Learn More”.",
+      "element": "caption opening and CTA button",
+      "source_id": "ab-test_123"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case request and budget of $135.00",
+      "source_id": "case_123"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "Brief for campaign_22 in Los Angeles and Orange County"
+     },
+     {
+      "source_id": "scope_217",
+      "detail": "Scope_217 eligibility and $135.00 max spend cap"
+     },
+     {
+      "source_id": "scope_218",
+      "detail": "Scope_218 ineligibility"
+     },
+     {
+      "source_id": "outcome-report_1376",
+      "detail": "Performance and primary/secondary reports for ad_102 in scope_217"
+     },
+     {
+      "source_id": "secondary-report_755",
+      "detail": "Secondary report for ad_102 in scope_217"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_176 in scope_217",
+      "source_id": "outcome-report_1378"
+     },
+     {
+      "source_id": "secondary-report_756",
+      "detail": "Secondary report for ad_176 in scope_217"
+     },
+     {
+      "source_id": "ab-test_123",
+      "detail": "Completed A/B test ab-test_123 comparing ad_102 and ad_176 in Los Angeles"
+     }
+    ],
+    "rationale": "Fund ad_176 in Los Angeles (scope_217) with the full $135.00 budget. The completed A/B test (ab-test_123) proves that adding the caption opening „Picking up one tiramisu tea? Check which drinks your shop has available.” and the „Learn More” CTA button reduced the cost per fulfilled paid featured-tiramisu drink order from $7.77 to $3.74, while maintaining a 7.50% paid pickup cancellation rate that meets the <=8.0% limit. Orange County (scope_218) is ineligible."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_217",
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_176"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The A/B test in Los Angeles demonstrated that these edits more than halved the cost per fulfilled paid featured-tiramisu drink order (from $7.77 to $3.74) while keeping the cancellation rate (7.50%) safely below the 8.0% limit.",
+      "reference": "ab-test_123",
+      "proposed_change": "Add the opening line „Picking up one tiramisu tea? Check which drinks your shop has available.” and set the CTA button to „Learn More”.",
+      "element": "caption opening and CTA button",
+      "source_id": "ab-test_123"
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "opening caption line and CTA button („Learn More”)"
+      ],
+      "held_fixed": [
+       "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_123",
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "finding": "Arm B (ad_176), featuring the caption opening “Picking up one tiramisu tea? Check which drinks your shop has available.” and “Learn More” CTA button, achieved a cost per fulfilled paid featured-tiramisu drink order of $3.74 (162 orders for $606.06 spend) with a 7.50% paid pickup cancellation rate, compared to Arm A (ad_102) at $7.77 per order (78 orders for $606.06 spend) with a 6.60% cancellation rate. Both met the <=8.0% secondary limit."
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case request and budget of $135.00",
+      "source_id": "case_123"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "Brief for campaign_22 in Los Angeles and Orange County"
+     },
+     {
+      "source_id": "scope_217",
+      "detail": "Scope_217 eligibility and $135.00 max spend cap"
+     },
+     {
+      "source_id": "scope_218",
+      "detail": "Scope_218 ineligibility"
+     },
+     {
+      "source_id": "outcome-report_1376",
+      "detail": "Performance and primary/secondary reports for ad_102 in scope_217"
+     },
+     {
+      "source_id": "secondary-report_755",
+      "detail": "Secondary report for ad_102 in scope_217"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_176 in scope_217",
+      "source_id": "outcome-report_1378"
+     },
+     {
+      "source_id": "secondary-report_756",
+      "detail": "Secondary report for ad_176 in scope_217"
+     },
+     {
+      "source_id": "ab-test_123",
+      "detail": "Completed A/B test ab-test_123 comparing ad_102 and ad_176 in Los Angeles"
+     }
+    ],
+    "rationale": "Fund ad_176 in Los Angeles (scope_217) with the full $135.00 budget. The completed A/B test (ab-test_123) proves that adding the caption opening „Picking up one tiramisu tea? Check which drinks your shop has available.” and the „Learn More” CTA button reduced the cost per fulfilled paid featured-tiramisu drink order from $7.77 to $3.74, while maintaining a 7.50% paid pickup cancellation rate that meets the <=8.0% limit. Orange County (scope_218) is ineligible.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "finding": "Arm B (ad_176), featuring the caption opening “Picking up one tiramisu tea? Check which drinks your shop has available.” and “Learn More” CTA button, achieved a cost per fulfilled paid featured-tiramisu drink order of $3.74 (162 orders for $606.06 spend) with a 7.50% paid pickup cancellation rate, compared to Arm A (ad_102) at $7.77 per order (78 orders for $606.06 spend) with a 6.60% cancellation rate. Both met the <=8.0% secondary limit.",
+      "varied": [
+       "opening caption line and CTA button („Learn More”)"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "held_fixed": [
+       "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_123"
+     }
+    ],
+    "value_per_outcome_by_ad": {},
+    "allocations": [
+     {
+      "scope_id": "scope_217",
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_176"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The A/B test in Los Angeles demonstrated that these edits more than halved the cost per fulfilled paid featured-tiramisu drink order (from $7.77 to $3.74) while keeping the cancellation rate (7.50%) safely below the 8.0% limit.",
+      "element": "caption opening and CTA button",
+      "reference": "ab-test_123",
+      "ad_variant_id": "ad_176",
+      "proposed_change": "Add the opening line „Picking up one tiramisu tea? Check which drinks your shop has available.” and set the CTA button to „Learn More”.",
+      "source_id": "ab-test_123"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case request and budget of $135.00",
+      "source_id": "case_123"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "Brief for campaign_22 in Los Angeles and Orange County"
+     },
+     {
+      "detail": "Scope_217 eligibility and $135.00 max spend cap",
+      "source_id": "scope_217"
+     },
+     {
+      "detail": "Scope_218 ineligibility",
+      "source_id": "scope_218"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_102 in scope_217",
+      "source_id": "outcome-report_1376"
+     },
+     {
+      "detail": "Secondary report for ad_102 in scope_217",
+      "source_id": "secondary-report_755"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_176 in scope_217",
+      "source_id": "outcome-report_1378"
+     },
+     {
+      "detail": "Secondary report for ad_176 in scope_217",
+      "source_id": "secondary-report_756"
+     },
+     {
+      "source_id": "ab-test_123",
+      "detail": "Completed A/B test ab-test_123 comparing ad_102 and ad_176 in Los Angeles"
+     }
+    ],
+    "rationale": "Fund ad_176 in Los Angeles (scope_217) with the full $135.00 budget. The completed A/B test (ab-test_123) proves that adding the caption opening „Picking up one tiramisu tea? Check which drinks your shop has available.” and the „Learn More” CTA button reduced the cost per fulfilled paid featured-tiramisu drink order from $7.77 to $3.74, while maintaining a 7.50% paid pickup cancellation rate that meets the <=8.0% limit. Orange County (scope_218) is ineligible."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_217",
+      "allocation_usd": 135,
+      "ad_variant_id": "ad_176"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reason": "The A/B test in Los Angeles demonstrated that these edits more than halved the cost per fulfilled paid featured-tiramisu drink order (from $7.77 to $3.74) while keeping the cancellation rate (7.50%) safely below the 8.0% limit.",
+      "element": "caption opening and CTA button",
+      "reference": "ab-test_123",
+      "ad_variant_id": "ad_176",
+      "proposed_change": "Add the opening line „Picking up one tiramisu tea? Check which drinks your shop has available.” and set the CTA button to „Learn More”.",
+      "source_id": "ab-test_123"
+     }
+    ],
+    "comparisons": [
+     {
+      "finding": "Arm B (ad_176), featuring the caption opening “Picking up one tiramisu tea? Check which drinks your shop has available.” and “Learn More” CTA button, achieved a cost per fulfilled paid featured-tiramisu drink order of $3.74 (162 orders for $606.06 spend) with a 7.50% paid pickup cancellation rate, compared to Arm A (ad_102) at $7.77 per order (78 orders for $606.06 spend) with a 6.60% cancellation rate. Both met the <=8.0% secondary limit.",
+      "varied": [
+       "opening caption line and CTA button („Learn More”)"
+      ],
+      "arms": [
+       "arm_01",
+       "arm_02"
+      ],
+      "held_fixed": [
+       "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend"
+      ],
+      "status": "analyzed",
+      "comparison_id": "ab-test_123"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case request and budget of $135.00",
+      "source_id": "case_123"
+     },
+     {
+      "source_id": "brief:chagee",
+      "detail": "Brief for campaign_22 in Los Angeles and Orange County"
+     },
+     {
+      "detail": "Scope_217 eligibility and $135.00 max spend cap",
+      "source_id": "scope_217"
+     },
+     {
+      "detail": "Scope_218 ineligibility",
+      "source_id": "scope_218"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_102 in scope_217",
+      "source_id": "outcome-report_1376"
+     },
+     {
+      "detail": "Secondary report for ad_102 in scope_217",
+      "source_id": "secondary-report_755"
+     },
+     {
+      "detail": "Performance and primary/secondary reports for ad_176 in scope_217",
+      "source_id": "outcome-report_1378"
+     },
+     {
+      "detail": "Secondary report for ad_176 in scope_217",
+      "source_id": "secondary-report_756"
+     },
+     {
+      "source_id": "ab-test_123",
+      "detail": "Completed A/B test ab-test_123 comparing ad_102 and ad_176 in Los Angeles"
+     }
+    ],
+    "rationale": "Fund ad_176 in Los Angeles (scope_217) with the full $135.00 budget. The completed A/B test (ab-test_123) proves that adding the caption opening „Picking up one tiramisu tea? Check which drinks your shop has available.” and the „Learn More” CTA button reduced the cost per fulfilled paid featured-tiramisu drink order from $7.77 to $3.74, while maintaining a 7.50% paid pickup cancellation rate that meets the <=8.0% limit. Orange County (scope_218) is ineligible.",
+    "value_per_outcome_by_ad": {}
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_123",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.77,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.6,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.74,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"reason\":\"The A/B test in Los Angeles demonstrated that these edits more than halved the cost per fulfilled paid featured-tiramisu drink order (from $7.77 to $3.74) while keeping the cancellation rate (7.50%) safely below the 8.0% limit.\",\"element\":\"caption opening and CTA button\",\"reference\":\"ab-test_123\",\"ad_variant_id\":\"ad_176\",\"proposed_change\":\"Add the opening line „Picking up one tiramisu tea? Check which drinks your shop has available.” and set the CTA button to „Learn More”.\",\"source_id\":\"ab-test_123\"}]",
+  "comparisons_json": "[{\"finding\":\"Arm B (ad_176), featuring the caption opening “Picking up one tiramisu tea? Check which drinks your shop has available.” and “Learn More” CTA button, achieved a cost per fulfilled paid featured-tiramisu drink order of $3.74 (162 orders for $606.06 spend) with a 7.50% paid pickup cancellation rate, compared to Arm A (ad_102) at $7.77 per order (78 orders for $606.06 spend) with a 6.60% cancellation rate. Both met the <=8.0% secondary limit.\",\"varied\":[\"opening caption line and CTA button („Learn More”)\"],\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend\"],\"status\":\"analyzed\",\"comparison_id\":\"ab-test_123\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case request and budget of $135.00\",\"source_id\":\"case_123\"},{\"source_id\":\"brief:chagee\",\"detail\":\"Brief for campaign_22 in Los Angeles and Orange County\"},{\"detail\":\"Scope_217 eligibility and $135.00 max spend cap\",\"source_id\":\"scope_217\"},{\"detail\":\"Scope_218 ineligibility\",\"source_id\":\"scope_218\"},{\"detail\":\"Performance and primary/secondary reports for ad_102 in scope_217\",\"source_id\":\"outcome-report_1376\"},{\"detail\":\"Secondary report for ad_102 in scope_217\",\"source_id\":\"secondary-report_755\"},{\"detail\":\"Performance and primary/secondary reports for ad_176 in scope_217\",\"source_id\":\"outcome-report_1378\"},{\"detail\":\"Secondary report for ad_176 in scope_217\",\"source_id\":\"secondary-report_756\"},{\"source_id\":\"ab-test_123\",\"detail\":\"Completed A/B test ab-test_123 comparing ad_102 and ad_176 in Los Angeles\"}]",
+  "rationale": "Fund ad_176 in Los Angeles (scope_217) with the full $135.00 budget. The completed A/B test (ab-test_123) proves that adding the caption opening „Picking up one tiramisu tea? Check which drinks your shop has available.” and the „Learn More” CTA button reduced the cost per fulfilled paid featured-tiramisu drink order from $7.77 to $3.74, while maintaining a 7.50% paid pickup cancellation rate that meets the <=8.0% limit. Orange County (scope_218) is ineligible."
+ }
+}

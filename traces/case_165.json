@@ -1,0 +1,443 @@
+{
+ "case_id": "case_165",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_165"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5098,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_165\",\"campaign_id\":\"campaign_29\",\"question\":\"The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-06\",\"decision_deadline\":\"2026-10-09\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:cursor\",\"text\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1388\",\"case_id\":\"case_165\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1389\",\"case_id\":\"case_165\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0}],\"ads\":[{\"ad_id\":\"ad_135\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_136\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_137\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_138\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_185\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\""
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_165"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 3584,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1388\",\"case_id\":\"case_165\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_135\",\"deliveries\":[{\"delivery_id\":\"delivery_2385\",\"scope_id\":\"scope_1388\",\"delivery_date\":\"2026-08-26\",\"impressions\":43318,\"clicks\":1123,\"interactions\":1417,\"video_starts\":15852,\"spend_usd\":438.06,\"ad_id\":\"ad_135\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_5005\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":506,\"reported_on\":\"2026-08-27\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5006\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":96,\"reported_on\":\"2026-08-30\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_5006\",\"count\":96,\"reported_on\":\"2026-08-30\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2396\",\"numerator\":46,\"denominator\":506,\"window_days\":3,\"reported_on\":\"2026-08-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_504\",\"scope_id\":\"scope_1388\",\"ad_id\":\"ad_135\",\"max_spend_usd\":125.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-10\",\"reported_on\":\"2026-10-06\",\"reason\":\"Next allocation window after the current booking closes.\"},\"summary\":{\"spend_usd\":438.06,\"qualifying_outcomes\":96,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.56,\"outcomes_per_100usd\":21.91,\"net_value\":null,\"secondary_numerator\":46,\"secondary_denominator\":506,\"secondary_rate_pct\":9.09,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1389\",\"case_id\":\"case_165\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers setting up the assigned Cursor starter repo\",\"platform\":\"LinkedIn\",\"channel\":\"linkedin_feed\",\"device\":\"desktop\",\"os\":\"macOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_136\",\"deliveries\":[{\"delivery_id\":\"delivery_2386\",\"scope_id\":\"scope_1389\",\"delivery_date\":\"2026-08-26\",\"impressions\":22282,\"clicks\":622,\"interactions\":869,\"video_starts\":11904,\"spend_usd\":438.06,\"ad_id\":\"ad_136\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_5007\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":258,\"reported_on\":\"2026-08-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_5008\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-08-30\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_5008\",\"count\":60,\"reported_on\":\"2026-08-30\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2397\",\"numerator\":27,\"denominator\":258,\"window_days\":3,\"reported_on\":\"2026-08-29\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_503\",\"scope_id\":\"scope_1389\",\"ad_id\":\"ad_136\",\"max_spend_usd\":53.0,\"remaining_capacity\":null,\"effective_on\":\"2026-10-05\",\"reported_on\":\"2026-10-05\",\"reason\":\"Current signed spend clearance for this placement.\"},\"summary\":{\"spend_usd\":438.06,\"qualifying_outcomes\":60,\"primary_status\":\"confirmed\",\"cost_per_outcome\":7.3,\"outcomes_per_100usd\":13.7,\"net_value\":null,\"secondary_numerator\":27,\"secondary_denominator\":258,\"secondary_rate_pct\":10.47,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]}]"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_165"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_165"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_165",
+    "only_ads": [
+     "ad_135",
+     "ad_136"
+    ],
+    "only_scopes": [
+     "scope_1388",
+     "scope_1389"
+    ]
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 522,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1388\",\"scope_cap\":125.0,\"ad_limit_usd\":125.0,\"ad_limit_id\":\"ad-limit_504\",\"cost_per_outcome\":4.56,\"allocated_usd\":125.0},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1389\",\"scope_cap\":125.0,\"ad_limit_usd\":53.0,\"ad_limit_id\":\"ad-limit_503\",\"cost_per_outcome\":7.3,\"allocated_usd\":0.0}],\"rejected\":[],\"allocations\":[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1388",
+      "ad_variant_id": "ad_135",
+      "allocation_usd": 125
+     }
+    ],
+    "rationale": "With $125 budget, we prioritize ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136's $7.30 CPA. Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for immediate rollout elsewhere, but this maintains the lowest cost per outcome. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief.",
+    "evidence_refs": [
+     {
+      "detail": "The budget is $125.00, shared cap for ad_135 and ad_136 is $125.00. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case:case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome with 9.09% failure rate. ad_136 (scope_1389) cost $7.30 per outcome with 10.47% failure rate. Both pass the 12% secondary limit.",
+      "source_id": "outcome-report_5006, outcome-report_5008, secondary-report_2396, secondary-report_2397"
+     },
+     {
+      "source_id": "ad-limit_504, ad-limit_503",
+      "detail": "ad_135 limit is $125.00. ad_136 has a clearance limit of $53.00, but we prioritize the lower CPA (ad_135)."
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ],
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ],
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "status": "proposed"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "case:case_165",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "reference": "draft creative question: 'should the ad show a passing test result before the demo preview?'",
+      "element": "ad creative structure",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "ad_variant_id": null
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1388",
+      "ad_variant_id": "ad_135",
+      "allocation_usd": 125
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "source_id": "case:case_165",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "reference": "draft creative question: 'should the ad show a passing test result before the demo preview?'",
+      "element": "ad creative structure",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "ad_variant_id": null
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ],
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ],
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "status": "proposed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "The budget is $125.00, shared cap for ad_135 and ad_136 is $125.00. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case:case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome with 9.09% failure rate. ad_136 (scope_1389) cost $7.30 per outcome with 10.47% failure rate. Both pass the 12% secondary limit.",
+      "source_id": "outcome-report_5006, outcome-report_5008, secondary-report_2396, secondary-report_2397"
+     },
+     {
+      "source_id": "ad-limit_504, ad-limit_503",
+      "detail": "ad_135 limit is $125.00. ad_136 has a clearance limit of $53.00, but we prioritize the lower CPA (ad_135)."
+     }
+    ],
+    "rationale": "With $125 budget, we prioritize ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136's $7.30 CPA. Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for immediate rollout elsewhere, but this maintains the lowest cost per outcome. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+   },
+   "validator_errors": [
+    "evidence_ref case:case_165: unrecognized id format (cutoff 2026-10-06)",
+    "evidence_ref outcome-report_5006, outcome-report_5008, secondary-report_2396, secondary-report_2397: unknown id (cutoff 2026-10-06)",
+    "evidence_ref ad-limit_504, ad-limit_503: unknown id (cutoff 2026-10-06)"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [
+     {
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "status": "proposed",
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ],
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Budget of $125.00 available. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome; secondary_report_2396 shows 9.09% failure rate (<=12%).",
+      "source_id": "outcome-report_5006"
+     },
+     {
+      "source_id": "outcome-report_5008",
+      "detail": "ad_136 (scope_1389) cost $7.30 per outcome; secondary_report_2397 shows 10.47% failure rate (<=12%)."
+     },
+     {
+      "detail": "ad-limit_504 set for ad_135, ad-limit_503 set for ad_136.",
+      "source_id": "ad-limit_504"
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "Draft creative question in client brief",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "element": "ad creative structure",
+      "source_id": "brief:cursor"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1388",
+      "allocation_usd": 125
+     }
+    ],
+    "rationale": "With $125 budget, we allocate all funds to ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136 ($7.30 CPA). Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for additional rollout. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1388",
+      "allocation_usd": 125
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "reference": "Draft creative question in client brief",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "element": "ad creative structure",
+      "source_id": "brief:cursor"
+     }
+    ],
+    "comparisons": [
+     {
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "status": "proposed",
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ],
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Budget of $125.00 available. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome; secondary_report_2396 shows 9.09% failure rate (<=12%).",
+      "source_id": "outcome-report_5006"
+     },
+     {
+      "source_id": "outcome-report_5008",
+      "detail": "ad_136 (scope_1389) cost $7.30 per outcome; secondary_report_2397 shows 10.47% failure rate (<=12%)."
+     },
+     {
+      "detail": "ad-limit_504 set for ad_135, ad-limit_503 set for ad_136.",
+      "source_id": "ad-limit_504"
+     }
+    ],
+    "rationale": "With $125 budget, we allocate all funds to ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136 ($7.30 CPA). Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for additional rollout. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+   },
+   "validator_errors": [
+    "creative recommendation needs ad_variant_id (or null), element and proposed_change"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "detail": "Budget of $125.00 available. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome; secondary_report_2396 shows 9.09% failure rate (<=12%).",
+      "source_id": "outcome-report_5006"
+     },
+     {
+      "detail": "ad_136 (scope_1389) cost $7.30 per outcome; secondary_report_2397 shows 10.47% failure rate (<=12%).",
+      "source_id": "outcome-report_5008"
+     },
+     {
+      "detail": "ad-limit_504 set for ad_135, ad-limit_503 set for ad_136.",
+      "source_id": "ad-limit_504"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1388",
+      "allocation_usd": 125
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "source_id": "brief:cursor",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "reference": "Draft creative question in client brief",
+      "element": "ad creative structure"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ],
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "status": "proposed",
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ]
+     }
+    ],
+    "rationale": "With $125 budget, we allocate all funds to ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136 ($7.30 CPA). Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for additional rollout. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1388",
+      "allocation_usd": 125
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "source_id": "brief:cursor",
+      "proposed_change": "Create a variant showing the passing test result screen before the demo preview.",
+      "reason": "The client requested a test of this specific creative adjustment.",
+      "reference": "Draft creative question in client brief",
+      "element": "ad creative structure"
+     }
+    ],
+    "comparisons": [
+     {
+      "held_fixed": [
+       "audience (US Northeast/West Coast)",
+       "placement (LinkedIn)",
+       "CTA (Open the starter exercise)",
+       "budget (remaining balance)"
+      ],
+      "decision_rule": "Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.",
+      "varied": [
+       "ad creative showing passing test result before demo preview"
+      ],
+      "status": "proposed",
+      "arms": [
+       "show demo preview only (current)",
+       "show passing test result first (proposed)"
+      ]
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Budget of $125.00 available. scope_1388 and scope_1389 are eligible.",
+      "source_id": "case_165"
+     },
+     {
+      "detail": "ad_135 (scope_1388) cost $4.56 per outcome; secondary_report_2396 shows 9.09% failure rate (<=12%).",
+      "source_id": "outcome-report_5006"
+     },
+     {
+      "detail": "ad_136 (scope_1389) cost $7.30 per outcome; secondary_report_2397 shows 10.47% failure rate (<=12%).",
+      "source_id": "outcome-report_5008"
+     },
+     {
+      "detail": "ad-limit_504 set for ad_135, ad-limit_503 set for ad_136.",
+      "source_id": "ad-limit_504"
+     }
+    ],
+    "rationale": "With $125 budget, we allocate all funds to ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136 ($7.30 CPA). Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for additional rollout. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_165",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"spend_usd\":438.06,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.56,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"spend_usd\":438.06,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.47,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"source_id\":\"brief:cursor\",\"proposed_change\":\"Create a variant showing the passing test result screen before the demo preview.\",\"reason\":\"The client requested a test of this specific creative adjustment.\",\"reference\":\"Draft creative question in client brief\",\"element\":\"ad creative structure\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience (US Northeast/West Coast)\",\"placement (LinkedIn)\",\"CTA (Open the starter exercise)\",\"budget (remaining balance)\"],\"decision_rule\":\"Switch if the variant with the passing test result shows a lower cost per first submitted review of a passing agent change while maintaining a first-exercise test failure rate at or below 12%.\",\"varied\":[\"ad creative showing passing test result before demo preview\"],\"status\":\"proposed\",\"arms\":[\"show demo preview only (current)\",\"show passing test result first (proposed)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of $125.00 available. scope_1388 and scope_1389 are eligible.\",\"source_id\":\"case_165\"},{\"detail\":\"ad_135 (scope_1388) cost $4.56 per outcome; secondary_report_2396 shows 9.09% failure rate (<=12%).\",\"source_id\":\"outcome-report_5006\"},{\"detail\":\"ad_136 (scope_1389) cost $7.30 per outcome; secondary_report_2397 shows 10.47% failure rate (<=12%).\",\"source_id\":\"outcome-report_5008\"},{\"detail\":\"ad-limit_504 set for ad_135, ad-limit_503 set for ad_136.\",\"source_id\":\"ad-limit_504\"}]",
+  "rationale": "With $125 budget, we allocate all funds to ad_135 in the Northeast scope at $4.56 per review, which is more efficient than ad_136 ($7.30 CPA). Both ads currently meet the 12% failure rate limit. Given the full allocation to ad_135, $0 remains for additional rollout. A proposed test comparing the current demo-focused creative against a version showing passing test results first should be implemented to address the client's creative brief."
+ }
+}

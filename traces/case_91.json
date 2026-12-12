@@ -1,0 +1,366 @@
+{
+ "case_id": "case_91",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_91"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3896,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_91\",\"campaign_id\":\"campaign_13\",\"question\":\"Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\",\"as_of\":\"2026-04-07\",\"decision_deadline\":\"2026-04-10\",\"budget_usd\":174.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_confirmed_two_channel_cross_post\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"two_channel_publication_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:fanout\",\"text\":\"# Fanout · Publish the first cross-post\\n\\n- **Campaign ID** `campaign_13`\\n\\n## What the campaign is about\\n\\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first confirmed cross-post.\\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\\n\\n## Budget\\n\\n- **Total budget** USD 560.\\n- **Testing allowance** Up to USD 280 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\\n\"},\"scopes\":[{\"scope_id\":\"scope_313\",\"case_id\":\"case_91\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":101.0},{\"scope_id\":\"scope_314\",\"case_id\":\"case_91\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":64.0}],\"ads\":[{\"ad_id\":\"ad_162\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_163\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the calendar\",\"cta\":\"Learn More\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_58\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_59\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_60\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the scheduled post preview\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_61\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"},{\"ad_id\":\"ad_62\",\"campaign_id\":\"campaign_13\",\"ad_copy\":\"Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\",\"cta\":\"Schedule a test post\",\"media_path\":\"\",\"ad_source\":\"campaign\",\"brand\":\"Fanout\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_91"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 4516,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_313\",\"case_id\":\"case_91\",\"country\":\"US\",\"region\":\"US Eastern\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":101.0},\"ads\":[{\"ad_id\":\"ad_58\",\"deliveries\":[{\"delivery_id\":\"delivery_789\",\"scope_id\":\"scope_313\",\"delivery_date\":\"2026-03-27\",\"impressions\":7945,\"clicks\":222,\"interactions\":256,\"video_starts\":null,\"spend_usd\":109.0,\"ad_id\":\"ad_58\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1578\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":53,\"reported_on\":\"2026-03-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1577\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":26,\"reported_on\":\"2026-03-30\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1577\",\"count\":26,\"reported_on\":\"2026-03-30\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_858\",\"numerator\":5,\"denominator\":53,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":{\"limit_id\":\"ad-limit_49\",\"scope_id\":\"scope_313\",\"ad_id\":\"ad_58\",\"max_spend_usd\":83.0,\"remaining_capacity\":null,\"effective_on\":\"2026-04-06\",\"reported_on\":\"2026-04-06\",\"reason\":\"Signed placement clearance for the current rollout.\"},\"summary\":{\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.19,\"outcomes_per_100usd\":23.85,\"net_value\":null,\"secondary_numerator\":5,\"secondary_denominator\":53,\"secondary_rate_pct\":9.43,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_61\",\"deliveries\":[{\"delivery_id\":\"delivery_791\",\"scope_id\":\"scope_313\",\"delivery_date\":\"2026-03-27\",\"impressions\":8765,\"clicks\":300,\"interactions\":334,\"video_starts\":null,\"spend_usd\":109.0,\"ad_id\":\"ad_61\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1582\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":61,\"reported_on\":\"2026-03-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1581\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":33,\"reported_on\":\"2026-03-30\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1581\",\"count\":33,\"reported_on\":\"2026-03-30\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_860\",\"numerator\":9,\"denominator\":61,\"window_days\":3,\"reported_on\":\"2026-03-30\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.3,\"outcomes_per_100usd\":30.28,\"net_value\":null,\"secondary_numerator\":9,\"secondary_denominator\":61,\"secondary_rate_pct\":14.75,\"secondary_status\":\"confirmed\",\"meets_limit\":false}}],\"future_limits\":\"some ad-limit records are published after as_of (hidden)\"},{\"scope\":{\"scope_id\":\"scope_314\",\"case_id\":\"case_91\",\"country\":\"US\",\"region\":\"US Pacific\",\"audience\":\"eligible small marketing workspaces\",\"platform\":\"Fanout\",\"channel\":\"workspace_prompt\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":64.0},\"ads\":[{\"ad_id\":\"ad_61\",\"deliveries\":[{\"delivery_id\":\"delivery_790\",\"scope_id\":\"scope_314\",\"delivery_date\":\"2026-03-27\",\"impressions\":8355,\"clicks\":261,\"interactions\":295,\"video_starts\":null,\"spend_usd\":109.0,\"ad_id\":\"ad_61\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_1580\",\"event\":\"announcement_scheduled\",\"stage\":\"funnel\",\"count\":50,\"reported_on\":\"2026-03-28\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_1579\",\"event\":\"first_confirmed_two_channel_cross_post\",\"stage\":\"outcome\",\"count\":20,\"reported_on\":\"2026-03-30\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_1579\",\"count\":20,\"reported_on\":\"2026-03-30\",\"settles_on"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_91"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_91"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_91",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 665,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":174.0,\"ranked_candidates\":[{\"ad_id\":\"ad_58\",\"scope_id\":\"scope_313\",\"scope_cap\":101.0,\"ad_limit_usd\":83.0,\"ad_limit_id\":\"ad-limit_49\",\"cost_per_outcome\":4.19,\"allocated_usd\":83.0},{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_314\",\"scope_cap\":64.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.45,\"allocated_usd\":64.0}],\"rejected\":[{\"ad_id\":\"ad_61\",\"scope_id\":\"scope_313\",\"reason\":\"secondary 14.75% fails <= 12.0\"}],\"allocations\":[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}],\"unallocated_budget_usd\":27}"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "case_id": "case_91",
+    "record_id": "ad-limit_49"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 244,
+   "images": [],
+   "content": "{\"records\":[{\"limit_id\":\"ad-limit_49\",\"scope_id\":\"scope_313\",\"ad_id\":\"ad_58\",\"max_spend_usd\":83.0,\"remaining_capacity\":null,\"effective_on\":\"2026-04-06\",\"reported_on\":\"2026-04-06\",\"reason\":\"Signed placement clearance for the current rollout.\"}]}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "creative_recommendations": [],
+    "rationale": "Fund ad_58 in US Eastern ($83.00, capped by ad-limit_49) and ad_61 in US Pacific ($64.00, scope cap). ad_61 in US Eastern fails the secondary failure rate limit (14.75% > 12.0%). The remaining $27.00 balance from the $174.00 budget supports a test slot (e.g., $24.00 total for two arms of $12.00 each) comparing text variants by April 10.",
+    "evidence_refs": [
+     {
+      "detail": "Case request and brief for case_91",
+      "source_id": "case_91"
+     },
+     {
+      "detail": "Scope 313 eligible and cap $101.0",
+      "source_id": "scope_313"
+     },
+     {
+      "source_id": "scope_314",
+      "detail": "Scope 314 eligible and cap $64.0"
+     },
+     {
+      "source_id": "delivery_789",
+      "detail": "ad_58 performance in scope_313 (cost $4.19, failure rate 9.43% meets <=12%)"
+     },
+     {
+      "source_id": "ad-limit_49",
+      "detail": "ad-limit_49 for ad_58 in scope_313 max spend $83.0"
+     },
+     {
+      "source_id": "delivery_790",
+      "detail": "ad_61 performance in scope_314 (cost $5.45, failure rate 10.00% meets <=12%)"
+     },
+     {
+      "source_id": "delivery_791",
+      "detail": "ad_61 performance in scope_313 (failure rate 14.75% fails <=12%)"
+     }
+    ],
+    "allocations": [
+     {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_313",
+      "allocation_usd": 83
+     },
+     {
+      "scope_id": "scope_314",
+      "ad_variant_id": "ad_61",
+      "allocation_usd": 64
+     }
+    ],
+    "comparisons": [
+     {
+      "fits_budget": true,
+      "decision_rule": "Switch if ad_61 or a text-only variant achieves a lower cost per confirmed two-channel cross-post while keeping the failure rate at or below 12% in US Eastern after settling.",
+      "arms": [
+       "ad_58",
+       "ad_61"
+      ],
+      "status": "proposed",
+      "estimated_cost_usd": 48,
+      "fits_deadline": true
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_313",
+      "allocation_usd": 83
+     },
+     {
+      "scope_id": "scope_314",
+      "ad_variant_id": "ad_61",
+      "allocation_usd": 64
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "fits_budget": true,
+      "decision_rule": "Switch if ad_61 or a text-only variant achieves a lower cost per confirmed two-channel cross-post while keeping the failure rate at or below 12% in US Eastern after settling.",
+      "arms": [
+       "ad_58",
+       "ad_61"
+      ],
+      "status": "proposed",
+      "estimated_cost_usd": 48,
+      "fits_deadline": true
+     }
+    ],
+    "evidence_refs": [
+     {
+      "detail": "Case request and brief for case_91",
+      "source_id": "case_91"
+     },
+     {
+      "detail": "Scope 313 eligible and cap $101.0",
+      "source_id": "scope_313"
+     },
+     {
+      "source_id": "scope_314",
+      "detail": "Scope 314 eligible and cap $64.0"
+     },
+     {
+      "source_id": "delivery_789",
+      "detail": "ad_58 performance in scope_313 (cost $4.19, failure rate 9.43% meets <=12%)"
+     },
+     {
+      "source_id": "ad-limit_49",
+      "detail": "ad-limit_49 for ad_58 in scope_313 max spend $83.0"
+     },
+     {
+      "source_id": "delivery_790",
+      "detail": "ad_61 performance in scope_314 (cost $5.45, failure rate 10.00% meets <=12%)"
+     },
+     {
+      "source_id": "delivery_791",
+      "detail": "ad_61 performance in scope_313 (failure rate 14.75% fails <=12%)"
+     }
+    ],
+    "rationale": "Fund ad_58 in US Eastern ($83.00, capped by ad-limit_49) and ad_61 in US Pacific ($64.00, scope cap). ad_61 in US Eastern fails the secondary failure rate limit (14.75% > 12.0%). The remaining $27.00 balance from the $174.00 budget supports a test slot (e.g., $24.00 total for two arms of $12.00 each) comparing text variants by April 10."
+   },
+   "validator_errors": [
+    "comparison varied must be a list of strings",
+    "comparison held_fixed must be a list of strings",
+    "the request prices the test: proposed comparison needs available_for_test_usd"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_313",
+      "ad_variant_id": "ad_58",
+      "allocation_usd": 83
+     },
+     {
+      "scope_id": "scope_314",
+      "ad_variant_id": "ad_61",
+      "allocation_usd": 64
+     }
+    ],
+    "comparisons": [
+     {
+      "arms": [
+       "ad_58",
+       "ad_61"
+      ],
+      "estimated_cost_usd": 48,
+      "fits_budget": false,
+      "available_for_test_usd": 27,
+      "varied": [
+       "text-only workspace prompt variations"
+      ],
+      "decision_rule": "Switch if ad_61 or a text-only variant achieves a lower cost per confirmed two-channel cross-post while keeping the failure rate at or below 12% in US Eastern after settling.",
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy/CTA",
+       "spend per arm"
+      ],
+      "fits_deadline": true,
+      "status": "proposed"
+     }
+    ],
+    "creative_recommendations": [],
+    "rationale": "Fund ad_58 in US Eastern ($83.00, capped by ad-limit_49) and ad_61 in US Pacific ($64.00, scope cap). ad_61 in US Eastern fails the secondary failure rate limit (14.75% > 12.0%). The remaining $27.00 balance leaves unallocated budget because a $48 test exceeds the available balance.",
+    "evidence_refs": [
+     {
+      "source_id": "case_91",
+      "detail": "Case request and brief for case_91"
+     },
+     {
+      "detail": "Scope 313 eligible and cap $101.0",
+      "source_id": "scope_313"
+     },
+     {
+      "detail": "Scope 314 eligible and cap $64.0",
+      "source_id": "scope_314"
+     },
+     {
+      "source_id": "delivery_789",
+      "detail": "ad_58 performance in scope_313 (cost $4.19, failure rate 9.43% meets <=12%)"
+     },
+     {
+      "detail": "ad-limit_49 for ad_58 in scope_313 max spend $83.0",
+      "source_id": "ad-limit_49"
+     },
+     {
+      "detail": "ad_61 performance in scope_314 (cost $5.45, failure rate 10.00% meets <=12%)",
+      "source_id": "delivery_790"
+     },
+     {
+      "detail": "ad_61 performance in scope_313 (failure rate 14.75% fails <=12%)",
+      "source_id": "delivery_791"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_313",
+      "ad_variant_id": "ad_58",
+      "allocation_usd": 83
+     },
+     {
+      "scope_id": "scope_314",
+      "ad_variant_id": "ad_61",
+      "allocation_usd": 64
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "arms": [
+       "ad_58",
+       "ad_61"
+      ],
+      "estimated_cost_usd": 48,
+      "fits_budget": false,
+      "available_for_test_usd": 27,
+      "varied": [
+       "text-only workspace prompt variations"
+      ],
+      "decision_rule": "Switch if ad_61 or a text-only variant achieves a lower cost per confirmed two-channel cross-post while keeping the failure rate at or below 12% in US Eastern after settling.",
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy/CTA",
+       "spend per arm"
+      ],
+      "fits_deadline": true,
+      "status": "proposed"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_91",
+      "detail": "Case request and brief for case_91"
+     },
+     {
+      "detail": "Scope 313 eligible and cap $101.0",
+      "source_id": "scope_313"
+     },
+     {
+      "detail": "Scope 314 eligible and cap $64.0",
+      "source_id": "scope_314"
+     },
+     {
+      "source_id": "delivery_789",
+      "detail": "ad_58 performance in scope_313 (cost $4.19, failure rate 9.43% meets <=12%)"
+     },
+     {
+      "detail": "ad-limit_49 for ad_58 in scope_313 max spend $83.0",
+      "source_id": "ad-limit_49"
+     },
+     {
+      "detail": "ad_61 performance in scope_314 (cost $5.45, failure rate 10.00% meets <=12%)",
+      "source_id": "delivery_790"
+     },
+     {
+      "detail": "ad_61 performance in scope_313 (failure rate 14.75% fails <=12%)",
+      "source_id": "delivery_791"
+     }
+    ],
+    "rationale": "Fund ad_58 in US Eastern ($83.00, capped by ad-limit_49) and ad_61 in US Pacific ($64.00, scope cap). ad_61 in US Eastern fails the secondary failure rate limit (14.75% > 12.0%). The remaining $27.00 balance leaves unallocated budget because a $48 test exceeds the available balance."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_91",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}]",
+  "unallocated_budget_usd": 27,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.43,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":14.75,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.45,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"ad_58\",\"ad_61\"],\"estimated_cost_usd\":48,\"fits_budget\":false,\"available_for_test_usd\":27,\"varied\":[\"text-only workspace prompt variations\"],\"decision_rule\":\"Switch if ad_61 or a text-only variant achieves a lower cost per confirmed two-channel cross-post while keeping the failure rate at or below 12% in US Eastern after settling.\",\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy/CTA\",\"spend per arm\"],\"fits_deadline\":true,\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_91\",\"detail\":\"Case request and brief for case_91\"},{\"detail\":\"Scope 313 eligible and cap $101.0\",\"source_id\":\"scope_313\"},{\"detail\":\"Scope 314 eligible and cap $64.0\",\"source_id\":\"scope_314\"},{\"source_id\":\"delivery_789\",\"detail\":\"ad_58 performance in scope_313 (cost $4.19, failure rate 9.43% meets <=12%)\"},{\"detail\":\"ad-limit_49 for ad_58 in scope_313 max spend $83.0\",\"source_id\":\"ad-limit_49\"},{\"detail\":\"ad_61 performance in scope_314 (cost $5.45, failure rate 10.00% meets <=12%)\",\"source_id\":\"delivery_790\"},{\"detail\":\"ad_61 performance in scope_313 (failure rate 14.75% fails <=12%)\",\"source_id\":\"delivery_791\"}]",
+  "rationale": "Fund ad_58 in US Eastern ($83.00, capped by ad-limit_49) and ad_61 in US Pacific ($64.00, scope cap). ad_61 in US Eastern fails the secondary failure rate limit (14.75% > 12.0%). The remaining $27.00 balance leaves unallocated budget because a $48 test exceeds the available balance."
+ }
+}

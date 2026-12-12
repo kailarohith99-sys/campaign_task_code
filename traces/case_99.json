@@ -1,0 +1,150 @@
+{
+ "case_id": "case_99",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 3887,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_99\",\"campaign_id\":\"campaign_15\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2004 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.\",\"as_of\":\"2026-12-20\",\"decision_deadline\":\"2026-12-23\",\"budget_usd\":145.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_featured_multipack_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"stock_related_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:red-bull\",\"text\":\"# Red Bull · Get Red Bull into the festive shop\\n\\n- **Campaign ID** `campaign_15`\\n\\n## What the campaign is about\\n\\nSell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified multipack order.\\n- **Qualifying outcome** Count a paid, fulfilled order for the featured pack once.\\n\\n## Budget\\n\\n- **Total budget** USD 720.\\n- **Testing allowance** Up to USD 360 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1110\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1111\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},{\"scope_id\":\"scope_1112\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"West Midlands\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_166\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Check participating retailers for the featured multipack before the holidays.\\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_67\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_68\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_69\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},{\"ad_id\":\"ad_70\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"}]}"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6070,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1110\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_67\",\"deliveries\":[{\"delivery_id\":\"delivery_2004\",\"scope_id\":\"scope_1110\",\"delivery_date\":\"2026-11-18\",\"impressions\":112336,\"clicks\":2338,\"interactions\":4620,\"video_starts\":32228,\"spend_usd\":1328.46,\"ad_id\":\"ad_67\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4210\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-11-19\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-11-12 through 2026-11-18.\"},{\"report_id\":\"outcome-report_4211\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9492,\"reported_on\":\"2026-11-19\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1328.46,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1111\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":145.0},\"ads\":[{\"ad_id\":\"ad_67\",\"deliveries\":[{\"delivery_id\":\"delivery_2001\",\"scope_id\":\"scope_1111\",\"delivery_date\":\"2026-12-09\",\"impressions\":108052,\"clicks\":1988,\"interactions\":2618,\"video_starts\":38094,\"spend_usd\":1406.72,\"ad_id\":\"ad_67\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4209\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1988,\"reported_on\":\"2026-12-10\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.\"},{\"report_id\":\"outcome-report_4203\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":630,\"reported_on\":\"2026-12-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4204\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":252,\"reported_on\":\"2026-12-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4204\",\"count\":252,\"reported_on\":\"2026-12-14\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2065\",\"numerator\":28,\"denominator\":630,\"window_days\":3,\"reported_on\":\"2026-12-14\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":1406.72,\"qualifying_outcomes\":252,\"primary_status\":\"confirmed\",\"cost_per_outcome\":5.58,\"outcomes_per_100usd\":17.91,\"net_value\":null,\"secondary_numerator\":28,\"secondary_denominator\":630,\"secondary_rate_pct\":4.44,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_68\",\"deliveries\":[{\"delivery_id\":\"delivery_2002\",\"scope_id\":\"scope_1111\",\"delivery_date\":\"2026-12-09\",\"impressions\":102842,\"clicks\":2688,\"interactions\":3738,\"video_starts\":36330,\"spend_usd\":1406.72,\"ad_id\":\"ad_68\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4205\",\"event\":\"retailer_order_started\",\"stage\":\"funnel\",\"count\":658,\"reported_on\":\"2026-12-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4206\",\"event\":\"fulfilled_featured_multipack_order\",\"stage\":\"outcome\",\"count\":196,\"reported_on\":\"2026-12-14\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4206\",\"count\":196,\"reported_on\":\"2026-12-14\",\"settles_on\":null},\"secondar"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_2004",
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1455,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_2004\",\"scope_id\":\"scope_1110\",\"delivery_date\":\"2026-11-18\",\"impressions\":112336,\"clicks\":2338,\"interactions\":4620,\"video_starts\":32228,\"spend_usd\":1328.46,\"ad_id\":\"ad_67\"}],\"scope\":[{\"scope_id\":\"scope_1110\",\"case_id\":\"case_99\",\"country\":\"GB\",\"region\":\"Greater London\",\"audience\":\"Hosts checking multipack stock at participating retailers\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-GB\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_67\",\"campaign_id\":\"campaign_15\",\"ad_copy\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"cta\":\"Learn more\",\"media_path\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Red Bull\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4210\",\"delivery_id\":\"delivery_2004\",\"event\":\"landing_engaged_session\",\"stage\":\"funnel\",\"count\":322,\"reported_on\":\"2026-11-19\",\"settles_on\":null,\"measurement_definition\":\"Engaged sessions. The final day is a partial export. Reporting window 2026-11-12 through 2026-11-18.\"},{\"report_id\":\"outcome-report_4211\",\"delivery_id\":\"delivery_2004\",\"event\":\"landing_page_session\",\"stage\":\"funnel\",\"count\":9492,\"reported_on\":\"2026-11-19\",\"settles_on\":null,\"measurement_definition\":\"Session denominator for this dashboard. The final day is incomplete.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_99"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 642,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":145.0,\"ranked_candidates\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1111\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":5.58,\"allocated_usd\":145.0},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1111\",\"scope_cap\":145.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.18,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_67\",\"scope_id\":\"scope_1110\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_68\",\"scope_id\":\"scope_1112\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"allocation_usd\":145}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_99",
+      "detail": "Scope scope_1111 is eligible with a max spend cap of USD 145.0."
+     },
+     {
+      "source_id": "outcome-report_4204",
+      "detail": "Ad ad_67 in scope_1111 achieved 252 qualifying outcomes at $5.58 per outcome with a 4.44% secondary cancellation rate (meeting the <= 8.0% limit)."
+     },
+     {
+      "source_id": "delivery_2004",
+      "detail": "Reference extract delivery_2004 (scope_1110) lacks primary outcome data and has an ineligible status (eligible=0), making it an unusable performance benchmark for this client."
+     }
+    ],
+    "creative_recommendations": [],
+    "rationale": "Reference extract delivery_2004 cannot serve as a usable benchmark because scope_1110 is ineligible (eligible=0) and lacks primary outcome data. Spend the $145.0 budget entirely on ad_67 in the sole eligible scope_1111, which achieves the lowest cost per fulfilled featured multipack order at $5.58 and a 4.44% stock-related cancellation rate (well below the 8.0% ceiling). ad_68 is less efficient at $7.18 per outcome.",
+    "comparisons": [],
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_67",
+      "scope_id": "scope_1111"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "ad_variant_id": "ad_67",
+      "scope_id": "scope_1111"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_99",
+      "detail": "Scope scope_1111 is eligible with a max spend cap of USD 145.0."
+     },
+     {
+      "source_id": "outcome-report_4204",
+      "detail": "Ad ad_67 in scope_1111 achieved 252 qualifying outcomes at $5.58 per outcome with a 4.44% secondary cancellation rate (meeting the <= 8.0% limit)."
+     },
+     {
+      "source_id": "delivery_2004",
+      "detail": "Reference extract delivery_2004 (scope_1110) lacks primary outcome data and has an ineligible status (eligible=0), making it an unusable performance benchmark for this client."
+     }
+    ],
+    "rationale": "Reference extract delivery_2004 cannot serve as a usable benchmark because scope_1110 is ineligible (eligible=0) and lacks primary outcome data. Spend the $145.0 budget entirely on ad_67 in the sole eligible scope_1111, which achieves the lowest cost per fulfilled featured multipack order at $5.58 and a 4.44% stock-related cancellation rate (well below the 8.0% ceiling). ad_68 is less efficient at $7.18 per outcome."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_99",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"spend_usd\":1406.72,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.58,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1111\"},\"spend_usd\":1406.72,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.18,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_99\",\"detail\":\"Scope scope_1111 is eligible with a max spend cap of USD 145.0.\"},{\"source_id\":\"outcome-report_4204\",\"detail\":\"Ad ad_67 in scope_1111 achieved 252 qualifying outcomes at $5.58 per outcome with a 4.44% secondary cancellation rate (meeting the <= 8.0% limit).\"},{\"source_id\":\"delivery_2004\",\"detail\":\"Reference extract delivery_2004 (scope_1110) lacks primary outcome data and has an ineligible status (eligible=0), making it an unusable performance benchmark for this client.\"}]",
+  "rationale": "Reference extract delivery_2004 cannot serve as a usable benchmark because scope_1110 is ineligible (eligible=0) and lacks primary outcome data. Spend the $145.0 budget entirely on ad_67 in the sole eligible scope_1111, which achieves the lowest cost per fulfilled featured multipack order at $5.58 and a 4.44% stock-related cancellation rate (well below the 8.0% ceiling). ad_68 is less efficient at $7.18 per outcome."
+ }
+}

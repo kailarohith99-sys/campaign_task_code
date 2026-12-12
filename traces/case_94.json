@@ -1,0 +1,137 @@
+{
+ "case_id": "case_94",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_94"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 4330,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_94\",\"campaign_id\":\"campaign_16\",\"question\":\"Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\",\"as_of\":\"2026-05-22\",\"decision_deadline\":\"2026-05-24\",\"budget_usd\":150.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"verified_eligible_in_store_purchase\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"invalid_campaign_code_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":10.0},\"brief\":{\"source_id\":\"brief:amul\",\"text\":\"# Amul · Bring people to a new Amul parlour\\n\\n- **Campaign ID** `campaign_16`\\n\\n## What the campaign is about\\n\\nBring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per verified in-store purchase.\\n- **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\\n\\n## Budget\\n\\n- **Total budget** USD 450.\\n- **Testing allowance** Up to USD 220 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion.\\n\"},\"scopes\":[{\"scope_id\":\"scope_689\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_690\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},{\"scope_id\":\"scope_691\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_692\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0}],\"ads\":[{\"ad_id\":\"ad_167\",\"campaign_id\":\"campaign_16\",\"ad_copy\":\"Visit the Panchvati parlour in Nashik for this campaign.\\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media_path\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Amul\"},{\"ad_id\":\"ad_188\",\"campaign_id\":\"campaign_16\",\"ad_copy\":\"पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\",\"cta\":\"Learn more\",\"media_path\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Amul\"},{\"ad_id\":\"ad_71\",\"campaign_id\":\"campaign_16\",\"ad_copy\":\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"cta\":\"Learn more\",\"media_path\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Amul\"},{\"ad_id\":\"ad_72\",\"campaign_id\":\"campaign_16\",\"ad_copy\":\"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\",\"cta\":\"Learn more\",\"media_path\":\"media/amul/parbhani-parlour-1705825387657865.jpg\",\"ad_source\":\"campaign\",\"brand\":\"Amul\"},{\"ad_id\":\"ad_73\",\"campaign_id\":\"campaign_16\",\"ad_copy\":\"Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\",\"cta\":\"Learn more\",\"media_path\":\"media/amul/parbhani-parlour-1705825387657865.jpg\",\"ad_source\":\"campaign\",\"br"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_94"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 6154,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_689\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_72\",\"deliveries\":[{\"delivery_id\":\"delivery_1370\",\"scope_id\":\"scope_689\",\"delivery_date\":\"2026-03-08\",\"impressions\":87545,\"clicks\":2751,\"interactions\":3378,\"video_starts\":null,\"spend_usd\":492.75,\"ad_id\":\"ad_72\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2884\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":395,\"reported_on\":\"2026-03-10\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2885\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":80,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2885\",\"count\":80,\"reported_on\":\"2026-03-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1439\",\"numerator\":30,\"denominator\":395,\"window_days\":3,\"reported_on\":\"2026-03-11\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":492.75,\"qualifying_outcomes\":80,\"primary_status\":\"confirmed\",\"cost_per_outcome\":6.16,\"outcomes_per_100usd\":16.24,\"net_value\":null,\"secondary_numerator\":30,\"secondary_denominator\":395,\"secondary_rate_pct\":7.59,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_690\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Parbhani\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":1,\"max_spend_usd\":150.0},\"ads\":[{\"ad_id\":\"ad_72\",\"deliveries\":[{\"delivery_id\":\"delivery_1371\",\"scope_id\":\"scope_690\",\"delivery_date\":\"2026-03-08\",\"impressions\":88484,\"clicks\":2171,\"interactions\":2673,\"video_starts\":null,\"spend_usd\":492.75,\"ad_id\":\"ad_72\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2886\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":430,\"reported_on\":\"2026-03-09\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2887\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":40,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_2887\",\"count\":40,\"reported_on\":\"2026-03-11\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_1440\",\"numerator\":35,\"denominator\":430,\"window_days\":3,\"reported_on\":\"2026-03-13\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":492.75,\"qualifying_outcomes\":40,\"primary_status\":\"confirmed\",\"cost_per_outcome\":12.32,\"outcomes_per_100usd\":8.12,\"net_value\":null,\"secondary_numerator\":35,\"secondary_denominator\":430,\"secondary_rate_pct\":8.14,\"secondary_status\":\"confirmed\",\"meets_limit\":true}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_691\",\"case_id\":\"case_94\",\"country\":\"IN\",\"region\":\"Nashik\",\"audience\":\"Nearby customers who opened the Amul parlour menu\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-IN\",\"age_band\":\"25-34\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_71\",\"deliveries\":[{\"delivery_id\":\"delivery_1372\",\"scope_id\":\"scope_691\",\"delivery_date\":\"2026-03-08\",\"impressions\":99389,\"clicks\":1745,\"interactions\":2335,\"video_starts\":null,\"spend_usd\":492.75,\"ad_id\":\"ad_71\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_2888\",\"event\":\"parlour_directions_tap\",\"stage\":\"funnel\",\"count\":370,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_2889\",\"event\":\"verified_eligible_in_store_purchase\",\"stage\":\"outcome\",\"count\":55,\"reported_on\":\"2026-03-11\",\"settles_on\":null,\"measurement_definition\":null}],\"primar"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_94"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_94"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "case_id": "case_94",
+    "objective": "cost_per_outcome"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 638,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":150.0,\"ranked_candidates\":[{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_692\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":7.04,\"allocated_usd\":150.0},{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_690\",\"scope_cap\":150.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":12.32,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_72\",\"scope_id\":\"scope_689\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_71\",\"scope_id\":\"scope_691\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"allocation_usd\":150}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "evidence_refs": [
+     {
+      "source_id": "case_94",
+      "detail": "Case request context and brief for case_94"
+     },
+     {
+      "detail": "Performance summary for scope_692 showing cost per outcome of $7.04 and secondary rate of 7.84% (meets limit <= 10.0%)",
+      "source_id": "outcome-report_2891"
+     },
+     {
+      "source_id": "outcome-report_2887",
+      "detail": "Performance summary for scope_690 showing cost per outcome of $12.32 and secondary rate of 8.14%"
+     }
+    ],
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "scope_id": "scope_692",
+      "ad_variant_id": "ad_71"
+     }
+    ],
+    "comparisons": [],
+    "creative_recommendations": [],
+    "rationale": "Allocate the full $150 budget to scope_692 (Nashik desktop web) with ad_71. It achieves the lowest cost per verified in-store purchase at $7.04 with a 7.84% invalid campaign code rate, easily meeting the <=10.0% secondary limit. Scope_690 (Parbhani desktop web) is less efficient at $12.32 per outcome, while mobile scopes are ineligible."
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "scope_id": "scope_692",
+      "ad_variant_id": "ad_71"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_94",
+      "detail": "Case request context and brief for case_94"
+     },
+     {
+      "detail": "Performance summary for scope_692 showing cost per outcome of $7.04 and secondary rate of 7.84% (meets limit <= 10.0%)",
+      "source_id": "outcome-report_2891"
+     },
+     {
+      "source_id": "outcome-report_2887",
+      "detail": "Performance summary for scope_690 showing cost per outcome of $12.32 and secondary rate of 8.14%"
+     }
+    ],
+    "rationale": "Allocate the full $150 budget to scope_692 (Nashik desktop web) with ad_71. It achieves the lowest cost per verified in-store purchase at $7.04 with a 7.84% invalid campaign code rate, easily meeting the <=10.0% secondary limit. Scope_690 (Parbhani desktop web) is less efficient at $12.32 per outcome, while mobile scopes are ineligible."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_94",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_690\"},\"spend_usd\":492.75,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":12.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.14,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"spend_usd\":492.75,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.04,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_94\",\"detail\":\"Case request context and brief for case_94\"},{\"detail\":\"Performance summary for scope_692 showing cost per outcome of $7.04 and secondary rate of 7.84% (meets limit <= 10.0%)\",\"source_id\":\"outcome-report_2891\"},{\"source_id\":\"outcome-report_2887\",\"detail\":\"Performance summary for scope_690 showing cost per outcome of $12.32 and secondary rate of 8.14%\"}]",
+  "rationale": "Allocate the full $150 budget to scope_692 (Nashik desktop web) with ad_71. It achieves the lowest cost per verified in-store purchase at $7.04 with a 7.84% invalid campaign code rate, easily meeting the <=10.0% secondary limit. Scope_690 (Parbhani desktop web) is less efficient at $12.32 per outcome, while mobile scopes are ineligible."
+ }
+}

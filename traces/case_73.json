@@ -1,0 +1,178 @@
+{
+ "case_id": "case_73",
+ "backend": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5031,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_73\",\"campaign_id\":\"campaign_29\",\"question\":\"A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_1988 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"as_of\":\"2026-10-10\",\"decision_deadline\":\"2026-10-13\",\"budget_usd\":125.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"first_submitted_review_of_passing_agent_change\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"first_exercise_test_failure_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":12.0},\"brief\":{\"source_id\":\"brief:cursor\",\"text\":\"# Cursor · Get developers to review their first Cursor agent change\\n\\n- **Campaign ID** `campaign_29`\\n\\n## What the campaign is about\\n\\nGet developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per first verified agent-change review.\\n- **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\\n\\n## Budget\\n\\n- **Total budget** USD 660.\\n- **Testing allowance** Up to USD 330 of the total.\\n- **Decision deadline** Within three days of the reporting cutoff and after the verification window.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1099\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1100\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},{\"scope_id\":\"scope_1101\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"West Coast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_135\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_136\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_137\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_138\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Sign Up\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},{\"ad_id\":\"ad_185\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agen"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5774,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1099\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_135\",\"deliveries\":[{\"delivery_id\":\"delivery_1988\",\"scope_id\":\"scope_1099\",\"delivery_date\":\"2026-09-08\",\"impressions\":31320,\"clicks\":888,\"interactions\":1224,\"video_starts\":5196,\"spend_usd\":352.28,\"ad_id\":\"ad_135\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4178\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":888,\"reported_on\":\"2026-09-09\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":352.28,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1100\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":125.0},\"ads\":[{\"ad_id\":\"ad_135\",\"deliveries\":[{\"delivery_id\":\"delivery_1985\",\"scope_id\":\"scope_1100\",\"delivery_date\":\"2026-09-29\",\"impressions\":36416,\"clicks\":744,\"interactions\":1044,\"video_starts\":11884,\"spend_usd\":373.04,\"ad_id\":\"ad_135\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4177\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":744,\"reported_on\":\"2026-09-30\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-23 through 2026-09-29.\"},{\"report_id\":\"outcome-report_4171\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":160,\"reported_on\":\"2026-09-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4172\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":76,\"reported_on\":\"2026-10-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4172\",\"count\":76,\"reported_on\":\"2026-10-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2050\",\"numerator\":16,\"denominator\":160,\"window_days\":3,\"reported_on\":\"2026-10-03\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":373.04,\"qualifying_outcomes\":76,\"primary_status\":\"confirmed\",\"cost_per_outcome\":4.91,\"outcomes_per_100usd\":20.37,\"net_value\":null,\"secondary_numerator\":16,\"secondary_denominator\":160,\"secondary_rate_pct\":10.0,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_136\",\"deliveries\":[{\"delivery_id\":\"delivery_1986\",\"scope_id\":\"scope_1100\",\"delivery_date\":\"2026-09-29\",\"impressions\":23618,\"clicks\":643,\"interactions\":840,\"video_starts\":6376,\"spend_usd\":373.04,\"ad_id\":\"ad_136\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4173\",\"event\":\"starter_review_opened\",\"stage\":\"funnel\",\"count\":204,\"reported_on\":\"2026-09-30\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4174\",\"event\":\"first_submitted_review_of_passing_agent_change\",\"stage\":\"outcome\",\"count\":60,\"reported_on\":\"2026-10-03\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4174\",\"count\":60,\"reported_on\":\"2026-10-03\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2051\",\"numerator\":20,\"denominator\":204,\"window_days\":3,\"reported_on\":\"2026-10-02\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":373.04,\"qualifying_outcomes\":60,\"primary_status\":\"confirmed\",\"cos"
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "lookup_record",
+   "args": {
+    "record_id": "delivery_1988",
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "lookup_record",
+   "chars": 1181,
+   "images": [],
+   "content": "{\"records\":[{\"delivery_id\":\"delivery_1988\",\"scope_id\":\"scope_1099\",\"delivery_date\":\"2026-09-08\",\"impressions\":31320,\"clicks\":888,\"interactions\":1224,\"video_starts\":5196,\"spend_usd\":352.28,\"ad_id\":\"ad_135\"}],\"scope\":[{\"scope_id\":\"scope_1099\",\"case_id\":\"case_73\",\"country\":\"US\",\"region\":\"Northeast\",\"audience\":\"Developers preparing their first tested agent change\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"desktop\",\"os\":\"web\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ad\":{\"ad_id\":\"ad_135\",\"campaign_id\":\"campaign_29\",\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"cta\":\"Open the starter exercise\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"ad_source\":\"campaign\",\"brand\":\"Cursor\"},\"outcome_reports\":[{\"report_id\":\"outcome-report_4178\",\"delivery_id\":\"delivery_1988\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":888,\"reported_on\":\"2026-09-09\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08.\"}],\"secondary_reports\":[],\"video_segments\":[]}"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "objective": "cost_per_outcome",
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 647,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":125.0,\"ranked_candidates\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1100\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.91,\"allocated_usd\":125.0},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1100\",\"scope_cap\":125.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":6.22,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_135\",\"scope_id\":\"scope_1099\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_136\",\"scope_id\":\"scope_1101\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"allocation_usd\":125}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "get_peer_evidence",
+   "args": {
+    "case_id": "case_73"
+   }
+  },
+  {
+   "tool_result": "get_peer_evidence",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "rationale": "Delivery 1988 (in scope_1099) lacks primary qualifying outcomes and is in an ineligible scope, so it does not provide a usable benchmark for this campaign. Allocate the full $125.0 budget to ad_135 in eligible scope_1100 (Northeast), which achieves the lowest cost per outcome at $4.91 with a 10.0% secondary failure rate (meeting the <= 12.0% limit). Ad_136 is less efficient at $6.22 per outcome.",
+    "allocations": [
+     {
+      "scope_id": "scope_1100",
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_135"
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_73",
+      "detail": "Request case context for case_73 with budget $125.0, objective cost_per_outcome, success_event first_submitted_review_of_passing_agent_change, secondary limit 12.0%."
+     },
+     {
+      "source_id": "scope_1100",
+      "detail": "Scope scope_1100 is eligible with max spend $125.0."
+     },
+     {
+      "source_id": "delivery_1988",
+      "detail": "Delivery 1988 reference extract in scope_1099 (ineligible scope, no qualifying outcome reported)."
+     },
+     {
+      "source_id": "outcome-report_4172",
+      "detail": "Performance summary for ad_135 in scope_1100: cost per outcome $4.91, 76 outcomes, secondary rate 10.0% (meets limit <= 12.0%)."
+     },
+     {
+      "source_id": "outcome-report_4174",
+      "detail": "Performance summary for ad_136 in scope_1100: cost per outcome $6.22, 60 outcomes, secondary rate 9.8% (meets limit <= 12.0%)."
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": []
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "scope_id": "scope_1100",
+      "allocation_usd": 125,
+      "ad_variant_id": "ad_135"
+     }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_73",
+      "detail": "Request case context for case_73 with budget $125.0, objective cost_per_outcome, success_event first_submitted_review_of_passing_agent_change, secondary limit 12.0%."
+     },
+     {
+      "source_id": "scope_1100",
+      "detail": "Scope scope_1100 is eligible with max spend $125.0."
+     },
+     {
+      "source_id": "delivery_1988",
+      "detail": "Delivery 1988 reference extract in scope_1099 (ineligible scope, no qualifying outcome reported)."
+     },
+     {
+      "source_id": "outcome-report_4172",
+      "detail": "Performance summary for ad_135 in scope_1100: cost per outcome $4.91, 76 outcomes, secondary rate 10.0% (meets limit <= 12.0%)."
+     },
+     {
+      "source_id": "outcome-report_4174",
+      "detail": "Performance summary for ad_136 in scope_1100: cost per outcome $6.22, 60 outcomes, secondary rate 9.8% (meets limit <= 12.0%)."
+     }
+    ],
+    "rationale": "Delivery 1988 (in scope_1099) lacks primary qualifying outcomes and is in an ineligible scope, so it does not provide a usable benchmark for this campaign. Allocate the full $125.0 budget to ad_135 in eligible scope_1100 (Northeast), which achieves the lowest cost per outcome at $4.91 with a 10.0% secondary failure rate (meeting the <= 12.0% limit). Ad_136 is less efficient at $6.22 per outcome."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_73",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.91,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.22,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.8,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_73\",\"detail\":\"Request case context for case_73 with budget $125.0, objective cost_per_outcome, success_event first_submitted_review_of_passing_agent_change, secondary limit 12.0%.\"},{\"source_id\":\"scope_1100\",\"detail\":\"Scope scope_1100 is eligible with max spend $125.0.\"},{\"source_id\":\"delivery_1988\",\"detail\":\"Delivery 1988 reference extract in scope_1099 (ineligible scope, no qualifying outcome reported).\"},{\"source_id\":\"outcome-report_4172\",\"detail\":\"Performance summary for ad_135 in scope_1100: cost per outcome $4.91, 76 outcomes, secondary rate 10.0% (meets limit <= 12.0%).\"},{\"source_id\":\"outcome-report_4174\",\"detail\":\"Performance summary for ad_136 in scope_1100: cost per outcome $6.22, 60 outcomes, secondary rate 9.8% (meets limit <= 12.0%).\"}]",
+  "rationale": "Delivery 1988 (in scope_1099) lacks primary qualifying outcomes and is in an ineligible scope, so it does not provide a usable benchmark for this campaign. Allocate the full $125.0 budget to ad_135 in eligible scope_1100 (Northeast), which achieves the lowest cost per outcome at $4.91 with a 10.0% secondary failure rate (meeting the <= 12.0% limit). Ad_136 is less efficient at $6.22 per outcome."
+ }
+}

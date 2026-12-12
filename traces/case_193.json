@@ -1,0 +1,167 @@
+{
+ "case_id": "case_193",
+ "backend": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "effort": "medium",
+ "steps": [
+  {
+   "tool_call": "get_case_context",
+   "args": {
+    "case_id": "case_193"
+   }
+  },
+  {
+   "tool_result": "get_case_context",
+   "chars": 5318,
+   "images": [],
+   "content": "{\"request\":{\"case_id\":\"case_193\",\"campaign_id\":\"campaign_22\",\"question\":\"Can we use Gong cha Vietnam to set an engagement target for the next creative test? Which client spend still makes sense for fulfilled paid featured-drink orders? Use delivery_2078 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.\",\"as_of\":\"2026-07-26\",\"decision_deadline\":\"2026-07-28\",\"budget_usd\":135.0,\"objective\":\"cost_per_outcome\",\"success_event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"outcome_value_usd\":null,\"incentive_cost_usd\":null,\"secondary_metric\":\"paid_pickup_cancellation_rate\",\"secondary_operator\":\"<=\",\"secondary_limit_pct\":8.0},\"brief\":{\"source_id\":\"brief:chagee\",\"text\":\"# CHAGEE · Sell the new tiramisu teas\\n\\n- **Campaign ID** `campaign_22`\\n\\n## What the campaign is about\\n\\nSell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\\n\\n## Success criteria\\n\\n- **Primary metric** Cost per fulfilled featured-drink order.\\n- **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID.\\n\\n## Budget\\n\\n- **Total budget** USD 480.\\n- **Testing allowance** Up to USD 240 of the total.\\n- **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins.\\n\"},\"scopes\":[{\"scope_id\":\"scope_1163\",\"case_id\":\"case_193\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers choosing between the oolong and matcha pickup drinks\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},{\"scope_id\":\"scope_1164\",\"case_id\":\"case_193\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers choosing between the oolong and matcha pickup drinks\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":135.0},{\"scope_id\":\"scope_1165\",\"case_id\":\"case_193\",\"country\":\"US\",\"region\":\"Orange County\",\"audience\":\"Customers choosing between the oolong and matcha pickup drinks\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"Android\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null}],\"ads\":[{\"ad_id\":\"ad_101\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_102\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_103\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_104\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\",\"cta\":null,\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg\",\"ad_source\":\"campaign\",\"brand\":\"CHAGEE\"},{\"ad_id\":\"ad_105\",\"campaign_id\":\"campaign_22\",\"ad_copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series"
+  },
+  {
+   "tool_call": "get_performance",
+   "args": {
+    "case_id": "case_193"
+   }
+  },
+  {
+   "tool_result": "get_performance",
+   "chars": 5834,
+   "images": [],
+   "content": "[{\"scope\":{\"scope_id\":\"scope_1163\",\"case_id\":\"case_193\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers choosing between the oolong and matcha pickup drinks\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":0,\"max_spend_usd\":null},\"ads\":[{\"ad_id\":\"ad_102\",\"deliveries\":[{\"delivery_id\":\"delivery_2078\",\"scope_id\":\"scope_1163\",\"delivery_date\":\"2026-06-24\",\"impressions\":44880,\"clicks\":1408,\"interactions\":1768,\"video_starts\":null,\"spend_usd\":563.2,\"ad_id\":\"ad_102\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4366\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":1408,\"reported_on\":\"2026-06-25\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-06-18 through 2026-06-24.\"}],\"primary_report\":null,\"secondary_report\":null,\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":563.2,\"qualifying_outcomes\":null,\"primary_status\":\"unavailable\",\"cost_per_outcome\":null,\"outcomes_per_100usd\":null,\"net_value\":null,\"secondary_numerator\":null,\"secondary_denominator\":null,\"secondary_rate_pct\":null,\"secondary_status\":\"unavailable\",\"meets_limit\":null}}],\"future_limits\":[]},{\"scope\":{\"scope_id\":\"scope_1164\",\"case_id\":\"case_193\",\"country\":\"US\",\"region\":\"Los Angeles\",\"audience\":\"Customers choosing between the oolong and matcha pickup drinks\",\"platform\":\"Facebook\",\"channel\":\"facebook_feed\",\"device\":\"mobile\",\"os\":\"iOS\",\"language\":\"en-US\",\"age_band\":\"18+\",\"eligible\":1,\"max_spend_usd\":135.0},\"ads\":[{\"ad_id\":\"ad_102\",\"deliveries\":[{\"delivery_id\":\"delivery_2075\",\"scope_id\":\"scope_1164\",\"delivery_date\":\"2026-07-15\",\"impressions\":34952,\"clicks\":560,\"interactions\":704,\"video_starts\":null,\"spend_usd\":596.32,\"ad_id\":\"ad_102\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4359\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":299,\"reported_on\":\"2026-07-16\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4365\",\"event\":\"outbound_click\",\"stage\":\"funnel\",\"count\":560,\"reported_on\":\"2026-07-16\",\"settles_on\":null,\"measurement_definition\":\"Paid outbound clicks. Reporting window 2026-07-09 through 2026-07-15.\"},{\"report_id\":\"outcome-report_4360\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":152,\"reported_on\":\"2026-07-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4360\",\"count\":152,\"reported_on\":\"2026-07-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2128\",\"numerator\":13,\"denominator\":299,\"window_days\":3,\"reported_on\":\"2026-07-20\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":596.32,\"qualifying_outcomes\":152,\"primary_status\":\"confirmed\",\"cost_per_outcome\":3.92,\"outcomes_per_100usd\":25.49,\"net_value\":null,\"secondary_numerator\":13,\"secondary_denominator\":299,\"secondary_rate_pct\":4.35,\"secondary_status\":\"confirmed\",\"meets_limit\":true}},{\"ad_id\":\"ad_101\",\"deliveries\":[{\"delivery_id\":\"delivery_2076\",\"scope_id\":\"scope_1164\",\"delivery_date\":\"2026-07-15\",\"impressions\":48939,\"clicks\":1495,\"interactions\":1860,\"video_starts\":null,\"spend_usd\":596.32,\"ad_id\":\"ad_101\",\"funnel_and_outcomes\":[{\"report_id\":\"outcome-report_4361\",\"event\":\"featured_drink_order_placed\",\"stage\":\"funnel\",\"count\":432,\"reported_on\":\"2026-07-16\",\"settles_on\":null,\"measurement_definition\":null},{\"report_id\":\"outcome-report_4362\",\"event\":\"fulfilled_paid_featured_tiramisu_drink_order\",\"stage\":\"outcome\",\"count\":120,\"reported_on\":\"2026-07-18\",\"settles_on\":null,\"measurement_definition\":null}],\"primary_report\":{\"report_id\":\"outcome-report_4362\",\"count\":120,\"reported_on\":\"2026-07-18\",\"settles_on\":null},\"secondary_report\":{\"report_id\":\"secondary-report_2129\",\"numerator\":24,\"denominator\":432,\"window_days\":3,\"reported_on\":\"2026-07-20\",\"settles_on\":null},\"secondary_publishes_after_as_of\":false}],\"ad_limit\":null,\"summary\":{\"spend_usd\":596.32,\"qualifying_outcomes\""
+  },
+  {
+   "tool_call": "get_ab_tests",
+   "args": {
+    "case_id": "case_193"
+   }
+  },
+  {
+   "tool_result": "get_ab_tests",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "get_video_segments",
+   "args": {
+    "case_id": "case_193"
+   }
+  },
+  {
+   "tool_result": "get_video_segments",
+   "chars": 2,
+   "images": [],
+   "content": "[]"
+  },
+  {
+   "tool_call": "compute_allocation",
+   "args": {
+    "only_scopes": [
+     "scope_1164"
+    ],
+    "objective": "cost_per_outcome",
+    "case_id": "case_193"
+   }
+  },
+  {
+   "tool_result": "compute_allocation",
+   "chars": 647,
+   "images": [],
+   "content": "{\"objective\":\"cost_per_outcome\",\"budget_usd\":135.0,\"ranked_candidates\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_1164\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":3.92,\"allocated_usd\":135.0},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1164\",\"scope_cap\":135.0,\"ad_limit_usd\":null,\"ad_limit_id\":null,\"cost_per_outcome\":4.97,\"allocated_usd\":0.0}],\"rejected\":[{\"ad_id\":\"ad_102\",\"scope_id\":\"scope_1163\",\"reason\":\"scope not eligible\"},{\"ad_id\":\"ad_101\",\"scope_id\":\"scope_1165\",\"reason\":\"scope not eligible\"}],\"allocations\":[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135}],\"unallocated_budget_usd\":0}"
+  },
+  {
+   "tool_call": "inspect_creative",
+   "args": {
+    "ad_id": "ad_105"
+   }
+  },
+  {
+   "tool_result": "inspect_creative",
+   "chars": 1763,
+   "images": [
+    "ad_105 image"
+   ],
+   "content": "{\"ad_id\":\"ad_105\",\"brand\":\"Gong cha Vietnam\",\"ad_source\":\"peer\",\"ad_copy\":\"🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\",\"cta\":null,\"media_path\":\"media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg\",\"duration_s\":null,\"media_description\":\"This is a high-resolution, still image advertisement featuring a mint-themed drink collection.\\n\\n**Subject and Product Presentation**\\n*   Three distinct mint-colored beverages are presented on a smooth, light blue surface.\\n*   **Left-center:** A tall, slender glass filled with a light mint-colored liquid, topped with a layer of white foam and crushed dark cookie crumbles.\\n*   **Right-center:** A wider, shorter glass featuring a mint and white swirl, topped with whipped cream and crushed dark cookie crumbles.\\n*   **Bottom-left:** A short, round glass containing a mint-colored beverage with ice and dark tapioca pearls (boba).\\n\\n**Background and Setting**\\n*   The background is a solid, clean, light-blue studio backdrop. \\n*   **Props:** A stack of chocolate sandwich cookies (with one separated to show the white filling) sits on the left. A small sprig of fresh mint leaves is at the bottom left. A red paper fan decoration (resembling a tree) is on the top right. A glittery blue sphere ornament and a blue star-shaped ornament are present, alongside a red bauble ornament at the bottom right. A red ribbon segment is visible near the cookies.\\n\\n**On-Screen Text**\\n*   The word \\\"Mint\\\" is written in a large, stylized, blue script font in the upper center, with a small red star icon replacing the dot of the \\\"i\\\".\\n\\n**Offers or Badges**\\n*   There are no specific offers, price tags, or promotional badges visible in the image.\"}"
+  },
+  {
+   "assistant_text": [
+    "thought\n"
+   ]
+  },
+  {
+   "tool_call": "submit_plan",
+   "args": {
+    "comparisons": [],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "image composition",
+      "source_id": "ad_105",
+      "reason": "The Gong cha peer ad effectively showcases an entire product series in one cohesive shot, which can help customers better visualize their choice between the tiramisu teas.",
+      "proposed_change": "Adopt a multi-product 'collection' shot featuring both matcha and oolong tiramisu drinks grouped together."
+     }
+    ],
+    "rationale": "In scope_1164, ad_102 is the most efficient choice with a cost per fulfilled order of $3.92, well within the 8% cancellation limit (at 4.35%). Ad_101, also in scope_1164, is less efficient at $4.97 per order. Gong cha Vietnam's ad provides a strong model for future creative tests by showcasing a product range together to help customer decision-making, which is recommended for the tiramisu teas.",
+    "allocations": [
+     {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_1164",
+      "allocation_usd": 135
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "case_193",
+      "detail": "scope_1164 is the only eligible scope for Los Angeles."
+     },
+     {
+      "detail": "outcome-report_4360 and secondary-report_2128 confirm ad_102's performance.",
+      "source_id": "scope_1164"
+     }
+    ]
+   }
+  },
+  {
+   "submit": {
+    "allocations": [
+     {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_1164",
+      "allocation_usd": 135
+     }
+    ],
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "image composition",
+      "source_id": "ad_105",
+      "reason": "The Gong cha peer ad effectively showcases an entire product series in one cohesive shot, which can help customers better visualize their choice between the tiramisu teas.",
+      "proposed_change": "Adopt a multi-product 'collection' shot featuring both matcha and oolong tiramisu drinks grouped together."
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "case_193",
+      "detail": "scope_1164 is the only eligible scope for Los Angeles."
+     },
+     {
+      "detail": "outcome-report_4360 and secondary-report_2128 confirm ad_102's performance.",
+      "source_id": "scope_1164"
+     }
+    ],
+    "rationale": "In scope_1164, ad_102 is the most efficient choice with a cost per fulfilled order of $3.92, well within the 8% cancellation limit (at 4.35%). Ad_101, also in scope_1164, is less efficient at $4.97 per order. Gong cha Vietnam's ad provides a strong model for future creative tests by showcasing a product range together to help customer decision-making, which is recommended for the tiramisu teas."
+   },
+   "validator_errors": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_193",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.97,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"image composition\",\"source_id\":\"ad_105\",\"reason\":\"The Gong cha peer ad effectively showcases an entire product series in one cohesive shot, which can help customers better visualize their choice between the tiramisu teas.\",\"proposed_change\":\"Adopt a multi-product 'collection' shot featuring both matcha and oolong tiramisu drinks grouped together.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_193\",\"detail\":\"scope_1164 is the only eligible scope for Los Angeles.\"},{\"detail\":\"outcome-report_4360 and secondary-report_2128 confirm ad_102's performance.\",\"source_id\":\"scope_1164\"}]",
+  "rationale": "In scope_1164, ad_102 is the most efficient choice with a cost per fulfilled order of $3.92, well within the 8% cancellation limit (at 4.35%). Ad_101, also in scope_1164, is less efficient at $4.97 per order. Gong cha Vietnam's ad provides a strong model for future creative tests by showcasing a product range together to help customer decision-making, which is recommended for the tiramisu teas."
+ }
+}
